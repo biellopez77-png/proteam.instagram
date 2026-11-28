@@ -4,7 +4,8 @@ Música real (Epidemic: «Musical, Loop, Soft Piano, Strings, Calm, Intro, Logo 
 La voz llega ya abierta (voz_open.wav): 0,2 s en 4,16; 0,45 s en 11,44; 0,4 s en 17,08 y 0,6 s en 22,27 (pausas de los viajes).
 En el cierre (desde 27,09 s, fundido a negro de 0,5 s) se suma el audio de tools/reel_v6/outro/outro2.mp4 y «Musical, Loop, Logo, Calm, Piano 01» bajo (0,22);
 la música de la historia va bajando.
-python3 mix.py voz_open.wav outro2.mp4 out.wav   (necesita words.json)"""
+python3 mix.py voz_open.wav outro2.mp4 out.wav   (necesita words.json)
+Después: ffmpeg -i out.wav -af "volume=1.2dB,alimiter=limit=0.84:level=false" mix2.wav  (final −16,6 LUFS, pico −1,5 dBTP)."""
 import sys, json, subprocess, numpy as np
 SR = 48000
 W = json.load(open('words.json')); T = lambda k: W[k][1]; E = lambda k: W[k][2]
