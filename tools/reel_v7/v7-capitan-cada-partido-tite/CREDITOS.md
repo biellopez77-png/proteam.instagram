@@ -1,0 +1,22 @@
+# v7-capitan-cada-partido-tite · «Un capitán cada partido» (historia con fotos)
+Guion: agencia/fabrica-v7/guiones/v7-capitan-cada-partido-tite.md (Dani A, 44/50). Montaje v7: Marta A (02), 28/11/2026.
+
+Voz (27,40 s, 63 palabras, texto del guion sin cambios): «Tite cambiaba el brazalete de capitán de brazo casi cada partido. Brasil, septiembre de 2016. Primero Miranda, en Quito. Luego Dani Alves, Fernandinho, Renato Augusto. En marzo de 2018, Alisson fue el capitán número quince en dieciocho partidos. ¿Y quién mandaba? La idea era tener once líderes, no uno. Lo mantuvo hasta en el Mundial... Un brazalete señala a uno. Tú necesitas once.»
+ElevenLabs eleven_v4, voz Mateo (gpMzl7dbkfC9dIxAqQZT), una toma (470 créditos). En el prompt, las lecturas del guion: «Chíchi», «dos mil dieciséis», «dos mil dieciocho», «Dani Álves», «Fernandiño», «Álison». Tiempos por palabra: faster-whisper small (words.json / words.js); están las 63 palabras (whisper escribe «Chichi» y «Allison», que es como se pronuncian). El mp3 no tiene silencio final: el fin de «once» se fija a 27,40 s. Es más larga que los ~23 s del guion (Mateo lee despacio y con pausas); se monta tal cual.
+
+Datos y fuentes: Goal (22/03/2017, 22/09/2017, 22/03/2018), Goal Brasil (03/10/2017), Gazeta Esportiva y Tribuna PR (22/03/2018), Reuters (05/07/2018), Sports Illustrated y Sky Sports (07/09/2018) (ver el guion). Los cuatro capitanes del Mundial se dibujan como cuatro «C» sin nombres.
+
+Fotos (Wikimedia Commons, descargadas el 28/11/2026 desde el sandbox de Higgsfield; autor y licencia comprobados en la API de Commons):
+- Tite 2016.jpg (Quito, 01/09/2016) — Agencia de Noticias ANDES — CC BY-SA 2.0 — recortada con rembg (u2net_human_seg) de cintura para arriba y graduada (B/N con el azul) en ficha «TITE · SELECCIONADOR». Marcada «modificada».
+- 2018 Russia vs. Brazil - João Miranda de Souza Filho.jpg (23/03/2018) — Voltmetro — CC BY-SA 3.0 — escudo y «BRASIL» del pecho difuminados, recortada y graduada en ficha «MIRANDA · 1.º». Marcada «modificada».
+- Alisson in 2018.jpg (10/06/2018) — Granada — CC BY-SA 4.0 — recortada sin el escudo del pie y graduada en ficha «ALISSON · 15.º». Marcada «modificada».
+- 20180610 FIFA Friendly Match Austria vs. Brazil Gruppenfoto Brasilien 850 0016.jpg — Granada — CC BY-SA 4.0 — enmarcada, banderín y escudos de las camisetas difuminados, graduada; once «C» dibujadas encima («recreación»). Marcada «modificada».
+Preparación: cut.py. Ninguna foto da a entender que Tite, los jugadores, la selección ni la CBF apoyen a ProTeam (sin logo de ProTeam encima).
+Dibujados y rotulados: brazos («dibujo»), brazalete, franja de campo, marcador ECU 0 · 3 BRA, fichas de Dani Alves, Fernandinho y Renato Augusto, contador 4 → 15 con 18 casillas, polaroid «RUSIA 2018» con cuatro «C» («recreación»).
+
+Ultravioleta #8B5CF6 una sola vez: «ONCE.» del remate. Re-hook en «¿Y quién mandaba?»: zoom de respiración ×0,92 sobre el brazalete solo. Remate quieto desde 26,8 s («ONCE») hasta el fundido. Cierre: fundido a negro de 0,5 s desde 28,0 s (0,6 s después de la voz) al cierre común tools/reel_v6/outro/outro2.mp4; la voz del cierre entra a 28,3 s. Render: render.py (capturas JPEG por tubería a ffmpeg, 30 fps) + xfade fadeblack; vídeo mudo a 4 Mb/s.
+
+Música y efectos (Epidemic Sound, vía Higgsfield): «Musical, Loop, Piano, Sentimental, Fast 01» → «… Fast 02», encadenadas con un fundido de 1,4 s (distinta de la del último v7 de Marta A, «Calm Piano, Dreamy, Intro 01/02/03»); «Swooshes, Whoosh, Soft, Clean»; «Paper, Friction, Sheet, Laminated, Slide On Wooden Table»; «Communications, Camera, KMZ Zenit 12XP Camera, Shutter 03»; «Playing Card, Single, Place Down On Table 04»; «Mechanical, Relay, Medium, Ramp Up, Number Counter 02»; «Objects, Writing, Marker On Whiteboard»; «Rubber, Impact, Rubber Band, Stretch And Release» (muy baja, el brazalete que salta); en el cierre, «Musical, Loop, Logo, Calm, Piano 01» bajo (0,22). Mezcla: mix.py (voz −19,0, música −33,6 con ducking, sfx −39,3, pico 0,86); final −16,0 LUFS integrados (con el cierre).
+
+Vídeo final: https://d2ol7oe51mr4n9.cloudfront.net/user_3M2z7lIyzIPYtjNHcxRWFNk6wi7/4f1bf516-fee5-4c95-9117-9b5552887bda.mp4 (32,0 s: historia hasta 28,5 s con fundido desde 28,0 s al cierre outro2, sin app). Comprobado con whisper: se oye la voz entera y «Dale like y síguenos para más vídeos como este».
+Caption: la del guion; el bloque de fuentes y los hashtags van antes para que termine con «¿Te ha servido? Dale like y síguenos para más vídeos como este.».
