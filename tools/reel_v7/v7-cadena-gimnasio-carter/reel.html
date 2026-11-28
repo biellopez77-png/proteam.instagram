@@ -11,7 +11,7 @@
 @font-face{font-family:J;font-weight:800;font-style:italic;src:url(fonts/plus-jakarta-sans-latin-800-italic.woff2)}
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{width:1080px;height:1920px;overflow:hidden;background:#02050F}
-#cam{position:absolute;left:0;top:0;width:2320px;height:4400px;transform-origin:0 0;background:#02050F url(wall2.jpg) 0 0/3440px 8467px no-repeat}
+#cam{position:absolute;left:0;top:0;width:3480px;height:4400px;transform-origin:0 0;background:#02050F url(wall2.jpg) 0 0/3440px 8467px no-repeat}
 .sc{position:absolute;width:1080px;height:1920px}
 .a{position:absolute}
 .serif{font-family:S;color:#F4F7FB;white-space:nowrap;line-height:1}
@@ -29,14 +29,19 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#02050F}
 .cred{font:500 17px J;color:#5d6888;letter-spacing:.04em;line-height:1.5}
 .tag{position:absolute;font:800 20px J;letter-spacing:.2em;color:#02050F;background:#B9E0FF;padding:6px 12px;border-radius:6px}
 svg .dr{fill:none;stroke-linecap:round;stroke-linejoin:round}
+#blk{position:absolute;inset:0;width:1080px;height:1920px;background:#000;opacity:0;pointer-events:none}
 #grain{position:absolute;inset:0;width:1080px;height:1920px;mix-blend-mode:screen;opacity:.09;pointer-events:none;image-rendering:pixelated}
 </style></head><body><div id="cam">
 
 <!-- A · Richmond, California. Enero del 99. (540,960) -->
 <div class="sc" style="left:0;top:0">
- <div class="a serif c" id="l0a" style="top:300px;font-size:96px"></div>
+ <div class="a serif c" id="l0a" style="top:330px;font-size:70px"></div>
  <div class="a mat" id="matA" style="left:90px;top:450px;width:900px"><div style="position:relative"><img src="img/richmond_g.jpg" style="display:block;width:100%">
-  <div class="tag" id="hoy" style="right:18px;top:18px">HOY</div></div>
+  <div class="tag" id="hoy" style="right:18px;top:18px">HOY</div>
+  <svg id="hchain" style="position:absolute;left:0;top:0;width:100%;height:100%" viewBox="0 0 868 539" preserveAspectRatio="none"><g id="links"></g>
+   <g id="lock" transform="translate(434 300)"><path d="M-46 -20 V-62 A46 46 0 0 1 46 -62 V-20" fill="none" stroke="#0b0f1a" stroke-width="26"/><path d="M-46 -20 V-62 A46 46 0 0 1 46 -62 V-20" fill="none" stroke="#C9D3E2" stroke-width="16"/>
+    <rect x="-74" y="-26" width="148" height="122" rx="16" fill="#C9D3E2" stroke="#0b0f1a" stroke-width="6"/><circle cx="0" cy="26" r="13" fill="#0b0f1a"/><rect x="-5" y="30" width="10" height="34" rx="3" fill="#0b0f1a"/></g></svg>
+  <div id="h130" style="position:absolute;left:24px;top:24px;padding:10px 26px 14px;background:#02050F;border:4px solid #6AA8FF;border-radius:14px;font:800 128px/1 J;color:#F4F7FB;letter-spacing:-.02em;white-space:nowrap">13 <span style="color:#6AA8FF;font-style:italic">– 0</span></div></div>
   <small style="bottom:30px;font:800 24px J;color:#0b0f1a;letter-spacing:.12em">RICHMOND HIGH · CALIFORNIA</small>
   <small style="bottom:10px;font-size:13px">FOTO (2023): MX. GRANGER · CC0</small>
  </div>
@@ -74,6 +79,11 @@ svg .dr{fill:none;stroke-linecap:round;stroke-linejoin:round}
  <div class="a" id="games" style="left:170px;top:1230px;width:740px;height:250px"></div>
  <div class="a serif c" id="l5a" style="top:1530px;font-size:84px"></div>
  <div class="a serif c" id="l5b" style="top:1640px;font-size:84px"></div>
+</div>
+
+<!-- F · Pero el contrato se cumple (2860,960): viaje corto desde el 13–0, sin cruzar la pared -->
+<div class="sc" id="scF" style="left:2320px;top:0">
+ <div class="a cred" id="credF" style="left:90px;width:900px;text-align:center;top:1440px;font-size:18px;opacity:0">Fotos: Mx. Granger (CC0), TropicAces (CC BY-SA 3.0, modificada), Annatsach (CC BY-SA 4.0, modificada; ilustración), vía Wikimedia Commons.<br>Calendario, marcador, cartel, biblioteca, fichas y contrato: recreación.</div>
 </div>
 
 <!-- C · Ken Carter pone una cadena en la puerta del gimnasio y un cartel: os espero en la biblioteca (1700,2880) -->
@@ -139,11 +149,10 @@ svg .dr{fill:none;stroke-linecap:round;stroke-linejoin:round}
   <div id="stamp" style="position:absolute;left:50px;top:450px;padding:16px 34px 12px;border:10px solid #8B5CF6;border-radius:14px;white-space:nowrap;font-size:104px;line-height:1;opacity:0;background:rgba(233,228,214,.55)"></div>
  </div>
  <div class="a serif c" id="l8" style="top:1690px;font-size:84px"></div>
- <div class="a cred" id="credD" style="left:110px;width:860px;text-align:center;top:1800px;font-size:16px;opacity:0">Fotos: Mx. Granger (CC0), TropicAces (CC BY-SA 3.0, modificada), Annatsach (CC BY-SA 4.0, modificada; ilustración), vía Wikimedia Commons.<br>Calendario, marcador, cartel, biblioteca, fichas y contrato: recreación.</div>
-</div>
+ </div>
 
 </div>
-<canvas id="grain" width="360" height="640"></canvas>
+<div id="blk"></div><canvas id="grain" width="360" height="640"></canvas>
 <script src="gsap.min.js"></script>
 <script src="words.js"></script>
 <script>
@@ -163,6 +172,11 @@ line('l3a',[28,29,30,31,32],[28]); line('l3b',[33,34,35,36,37]);
 line('r1',[38],[],'',false); line('r2',[39],[],'',false); line('r3',[40,41,42,43],[],'',false);
 line('l5a',[44,45,46]); line('l5b',[47,48,49],[49]);
 line('l8',[50,51,52]); line('stamp',[53,54],[53,54],'uv',false);
+{const c2=$('con').cloneNode(true);c2.id='conF';c2.querySelectorAll('[id]').forEach(e=>{if(e.id=='stamp')e.remove();else e.removeAttribute('id')});
+ c2.querySelectorAll('[stroke-dashoffset]').forEach(e=>e.setAttribute('stroke-dashoffset',0));c2.querySelectorAll('g[opacity]').forEach(e=>e.setAttribute('opacity',1));
+ c2.querySelectorAll('span').forEach(e=>{e.style.opacity=1;e.style.transform='none';e.style.filter='none'});
+ c2.style.left='140px';c2.style.top='640px';c2.appendChild($('stamp'));$('scF').appendChild(c2);
+ const l8=$('l8');l8.style.top='500px';$('scF').appendChild(l8);}
 // ----- cámara: un solo plano -----
 const cam={cx:540,cy:960,z:1.0}, tl=gsap.timeline({paused:true});
 const fly=(t,cx,cy,z,d=.9)=>{tl.to(cam,{cx,cy,duration:d,ease:'power2.inOut'},t);tl.to(cam,{keyframes:[{z:z*0.9,duration:d*.5,ease:'sine.out'},{z,duration:d*.5,ease:'sine.inOut'}]},t)};
@@ -173,11 +187,13 @@ tl.to(cam,{cy:3010,duration:1.0,ease:'power2.inOut'},9.2); tl.to(cam,{z:1.04,dur
 fly(11.08,540,2860,1.0); tl.to(cam,{z:1.02,duration:3.1,ease:'sine.out'},11.98);
 tl.to(cam,{cy:3000,z:1.03,duration:1.0,ease:'power2.inOut'},15.06); tl.to(cam,{z:1.05,duration:2.0,ease:'sine.out'},16.06);
 fly(18.08,1700,1000,1.0); tl.to(cam,{z:1.03,duration:1.4,ease:'sine.out'},18.98);
-fly(20.37,540,3110,1.0); tl.to(cam,{z:1.03,cy:3120,duration:2.6,ease:'sine.inOut'},21.27);
+fly(20.37,2860,980,1.0); tl.to(cam,{z:1.025,duration:.9,ease:'sine.out'},21.27);   // desde 22,17 la cámara queda parada hasta el negro
 function camAt(t){tl.seek(t,false);return [cam.cx,cam.cy,cam.z]}
 // ----- elementos dibujados -----
 const NS='http://www.w3.org/2000/svg', mk=(tag,at,par)=>{const e=document.createElementNS(NS,tag);for(const k in at)e.setAttribute(k,at[k]);par.appendChild(e);return e};
 for(let i=0;i<14;i++)mk('rect',{x:(i%7)*44,y:Math.floor(i/7)*44,width:30,height:30,rx:4},$('days'));
+for(let i=0;i<13;i++){const x=20+i*68,y=40+i*(18.5),a=Math.atan2(18.5,68)*180/Math.PI;const gq=mk('g',{transform:`translate(${x} ${y}) rotate(${a})`},$('links'));
+ const o={x:-40,y:i%2?-11:-20,width:80,height:i%2?22:40,rx:i%2?11:20,fill:'none'};mk('rect',{...o,stroke:'#0b0f1a','stroke-width':16},gq);mk('rect',{...o,stroke:'#C9D3E2','stroke-width':9},gq)}
 // 13 marcas de tiza: grupos de cinco (cuatro palos y el tachón)
 const TM=[];[0,1,2].forEach(g=>{const x0=60+g*180,n=g<2?5:3;for(let i=0;i<Math.min(4,n);i++)TM.push(mk('path',{d:`M${x0+i*34} ${150+((i*7)%5)} L${x0+i*34+4} ${400}`,pathLength:100,'stroke-dasharray':100,'stroke-dashoffset':100},$('tally')));if(n==5)TM.push(mk('path',{d:`M${x0-22} ${360} L${x0+128} ${190}`,pathLength:100,'stroke-dasharray':100,'stroke-dashoffset':100},$('tally')))});
 // dos partidos tachados
@@ -201,12 +217,12 @@ window.frame=function(tt){t=tt;
  for(const [s,t0] of L){const p=eo(P(t,t0-.04,t0+.32));s.style.opacity=p;s.style.transform=`translateX(${(1-p)*28}px)`;s.style.filter=`blur(${(1-p)*6}px)`}
  for(const [s,t0,d] of WR){const p=P(t,t0-.02,t0+d*.9);s.style.clipPath=`inset(-10px ${100-100*p}% -10px -10px)`}
  // A · instituto y hoja de calendario
- const pa=inn($('matA'),0,50,.6);$('matA').style.transform+=` rotate(${(1-pa)*-2}deg)`;
+ const pa=eo(P(t,0,1.2));$('matA').style.opacity=1;$('matA').style.transform=`scale(${1.03-.03*pa}) rotate(${(1-pa)*-1}deg)`;
  $('hoy').style.opacity=P(t,.7,1.0);
  const pc=P(t,T(2)-.15,T(2)+.45);$('cal').style.opacity=cl(pc*3);$('cal').style.transform=`translateY(${(1-eo(pc))*-90}px) rotate(${Math.sin(pc*Math.PI*2.2)*(1-pc)*6}deg)`;
  $('pins').style.opacity=P(t,T(2)+.35,T(2)+.5);
  // B · 13–0 en tiza
- inn($('board'),3.75,40,.5); $('recB').style.opacity=P(t,4.0,4.4);
+ inn($('board'),3.95,40,.35); $('recB').style.opacity=P(t,4.0,4.4);
  TM.forEach((m,i)=>dash(m,T(8)-.08+i*.065,T(8)+.06+i*.065));
  $('zero').setAttribute('opacity',P(t,T(9),T(9)+.2));
  // vuelta · dos partidos y el invicto
@@ -224,7 +240,7 @@ window.frame=function(tt){t=tt;
  ['bk1','bk2','bk3','bk4'].forEach((b,i)=>{const p=eo(P(t,T(27)-.05+i*.08,T(27)+.25+i*.08));$(b).setAttribute('opacity',p);$(b).setAttribute('transform',`translate(0 ${(1-p)*-40})`)});
  $('recC').style.opacity=P(t,T(27)+.3,T(27)+.6);
  // D · 45 jugadores, 15 apagados, contrato
- CH.forEach(([gq,ci],i)=>{const p=eo(P(t,T(31)-.1+i*.008,T(31)+.2+i*.008));gq.setAttribute('opacity',p);
+ CH.forEach(([gq,ci],i)=>{const p=eo(P(t,11.30+i*.012,11.60+i*.012));gq.setAttribute('opacity',p);
   const o=OFF.indexOf(i);const q=o<0?0:es(P(t,T(33)+o*.075,T(33)+o*.075+.2));ci.setAttribute('fill',q>0?`rgb(${106-68*q},${168-117*q},${255-165*q})`:'#6AA8FF');gq.setAttribute('transform',`translate(${50+(i%9)*100} ${50+Math.floor(i/9)*100}) scale(${1-.12*q}) translate(${-50-(i%9)*100} ${-50-Math.floor(i/9)*100})`)});
  $('gridl').style.opacity=P(t,T(34)+.4,T(34)+.8);
  inn($('con'),T(36)-.1,40,.45);
@@ -232,10 +248,11 @@ window.frame=function(tt){t=tt;
  dash('ck1',T(38)-.02,T(38)+.2);dash('ck2',T(39)-.02,T(39)+.2);dash('ck3',T(40)-.02,T(40)+.2);
  $('ic1').setAttribute('opacity',P(t,T(38),T(38)+.25));$('ic2').setAttribute('opacity',P(t,T(39),T(39)+.25));$('ic3').setAttribute('opacity',P(t,T(40),T(40)+.25));
  $('ich').setAttribute('transform',`rotate(${360*es(P(t,T(39),T(39)+.8))} 163 280)`);
- const dim=1-es(P(t,20.4,21.0));$('l3a').style.opacity=dim;$('l3b').style.opacity=dim;$('grid').style.opacity=.3+.7*dim;$('gridl').style.opacity=Math.min(dim,P(t,T(34)+.4,T(34)+.8));
+ 
  const st=P(t,T(53)-.1,T(53)+.12);$('stamp').style.opacity=st>0?1:0;$('stamp').style.transform=`rotate(-8deg) scale(${1.45-.45*eo(st)})`;
  $('stamp').style.boxShadow=`0 0 ${40*P(t,T(54),T(54)+.5)}px rgba(139,92,246,.45)`;
- $('credD').style.opacity=P(t,T(54)+.1,T(54)+.5)*.9;
+ $('credF').style.opacity=P(t,20.9,21.3)*.9;
+ $('blk').style.opacity=es(P(t,23.30,23.80));   // remate quieto ≥1 s tras «cumple» (22,28) y fundido a negro
 };
 document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>{i.onload=r;i.onerror=r})))).then(()=>{frame(0);window.ready=true});
 </script></body></html>
