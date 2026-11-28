@@ -1,0 +1,260 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- v7 · «La hoja de jugadas» (Bill Walsh, San Francisco 49ers, diciembre de 1981). Base: v7-devolver-el-gol-bielsa-2019 / wooden.
+     Un solo plano sobre la pared; cada cosa que dice la voz se anima en su palabra. Gancho: el primer fotograma ya tiene
+     «20 JUGADAS», la hoja con los primeros renglones escritos y a Walsh con su ficha; los 20 renglones se escriben en «primeras veinte jugadas».
+     Viajes 0,9 s power2.inOut en las pausas, zoom ×0,9, blur ≤ 4 px, sin destellos; cada escena se apaga al empezar su viaje.
+     La voz acaba en 25,88 s; remate entero y quieto de ~25,7 a 26,9 s (cámara parada desde 25,5 s);
+     fundido a negro 26,9–27,4 s; outro2 desde 27,4 s. Hoja, carpeta, copias, marcador, lámpara y reloj: recreación. -->
+<style>
+@font-face{font-family:S;src:url(fonts/instrument-serif-latin-400-normal.woff2)}
+@font-face{font-family:SI;src:url(fonts/instrument-serif-latin-400-italic.woff2)}
+@font-face{font-family:J;font-weight:500;src:url(fonts/plus-jakarta-sans-latin-500-normal.woff2)}
+@font-face{font-family:J;font-weight:700;src:url(fonts/plus-jakarta-sans-latin-700-normal.woff2)}
+@font-face{font-family:J;font-weight:800;src:url(fonts/plus-jakarta-sans-latin-800-normal.woff2)}
+@font-face{font-family:J;font-weight:800;font-style:italic;src:url(fonts/plus-jakarta-sans-latin-800-italic.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#02050F}
+#cam{position:absolute;left:0;top:0;width:2600px;height:6400px;transform-origin:0 0;background:url(wall2.jpg)}
+.a{position:absolute}
+.sc{position:absolute;left:0;top:0}
+.serif{font-family:S;color:#F4F7FB;white-space:nowrap;line-height:1}
+.bold{font-family:J;font-weight:800;color:#F4F7FB;white-space:nowrap;letter-spacing:-.02em;line-height:1}
+.acc{font-family:J;font-weight:800;font-style:italic;color:#6AA8FF}
+.w{display:inline-block;margin-right:.24em}
+.mat{background:#E9EEF6;padding:16px 16px 54px;border:5px solid #0b0f1a;box-shadow:0 30px 70px rgba(0,0,0,.6)}
+.mat img{display:block;width:100%}
+.mat .cap{position:absolute;left:20px;bottom:15px;font:700 19px J;color:#3b4660;letter-spacing:.08em;white-space:nowrap}
+.panel{background:#0C1323;border:1px solid #26335a;border-radius:22px;box-shadow:0 40px 90px rgba(0,0,0,.6)}
+.press{background:#E9EEF6;border-radius:6px;padding:14px 22px;box-shadow:0 20px 40px rgba(0,0,0,.5);font:800 34px J;color:#0b0f1a;letter-spacing:.06em;white-space:nowrap}
+.press small{display:block;font:700 18px J;color:#5d6888;letter-spacing:.14em;margin-bottom:6px}
+.lab{font:800 22px J;letter-spacing:.16em;color:#8f9bb8;white-space:nowrap}
+.cred{font:500 18px J;color:#7d88a6;letter-spacing:.04em;white-space:nowrap}
+.card{background:#E9EEF6;border-radius:8px;box-shadow:0 40px 80px rgba(0,0,0,.65);color:#0b0f1a}
+.paper{background:#E9EEF6;border-radius:6px;box-shadow:0 34px 70px rgba(0,0,0,.6);overflow:hidden}
+.sb{background:#070b16;border:3px solid #26335a;border-radius:18px;box-shadow:0 30px 70px rgba(0,0,0,.6)}
+.pl{position:absolute;background:#0f1830;border:2px solid #26335a;border-radius:10px;overflow:hidden}
+.pl b{position:absolute;left:0;width:100%;text-align:center;font-family:J;font-weight:800;color:#F4F7FB}
+#grain{position:absolute;inset:0;width:1080px;height:1920px;mix-blend-mode:screen;opacity:.10;pointer-events:none;image-rendering:pixelated}
+#black{position:absolute;inset:0;background:#000;opacity:0}
+</style></head><body><div id="cam">
+
+<!-- A · GANCHO · Bill Walsh decidía sus primeras veinte jugadas antes del partido -->
+<div class="sc" id="sA">
+<div class="a bold" style="left:60px;top:120px;font-size:132px">20 <span class="acc">JUGADAS</span></div>
+<div class="a paper" id="shA" style="left:420px;top:330px;width:600px;height:1110px;transform:rotate(1.2deg)"><svg id="svA" width="600" height="1110" style="position:absolute;left:0;top:0"></svg></div>
+<img class="a" id="wA" src="img/walsh_g.png" style="-webkit-mask-image:linear-gradient(#000 70%,transparent 96%);left:10px;top:560px;width:420px;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))">
+<div class="a press" id="pA" style="left:40px;top:1150px;transform:rotate(-2deg)"><small>ENTRENADOR</small>B. WALSH</div>
+<div class="a cred" id="credA" style="left:44px;top:1290px">Foto: Sjsualum · dominio público</div>
+<div class="a serif" id="l1" style="left:420px;top:1490px;font-size:96px"></div>
+</div>
+
+<!-- B · San Francisco 49ers, diciembre de 1981 -->
+<div class="sc" id="sB">
+<div class="a bold" id="l2a" style="left:1230px;top:170px;font-size:104px"></div>
+<div class="a bold" id="l2b" style="left:1230px;top:292px;font-size:104px"></div>
+<div class="a mat" id="mB" style="left:1240px;top:450px;width:820px"><img src="img/candle_g.jpg" style="height:590px;object-fit:cover"><div class="cap">CANDLESTICK PARK · SAN FRANCISCO</div></div>
+<div class="a cred" id="credB" style="left:1244px;top:1135px">Foto: rulenumberone2 (2014) · CC BY 2.0</div>
+<div class="a card" id="cal" style="left:1640px;top:1190px;width:420px;height:290px">
+  <div class="a" id="calH" style="left:0;top:0;width:420px;height:78px;background:#636DFF;border-radius:8px 8px 0 0;font:800 38px J;color:#F4F7FB;letter-spacing:.18em;text-align:center;padding-top:19px">DICIEMBRE</div>
+  <div class="a" id="calY" style="left:0;width:420px;text-align:center;top:100px;font:800 140px J;letter-spacing:-.03em;color:#0b0f1a">1981</div>
+</div>
+</div>
+
+<!-- C · Las llevaba escritas en una hoja -->
+<div class="sc" id="sC">
+<div class="a serif" id="l3a" style="left:94px;top:2010px;font-size:78px"></div>
+<div class="a bold" id="l3b" style="left:90px;top:2105px;font-size:118px"></div>
+<div class="a" id="cbC" style="left:150px;top:2290px;width:780px;height:1180px;background:#1a2440;border:3px solid #26335a;border-radius:26px;box-shadow:0 40px 90px rgba(0,0,0,.6)">
+  <div class="a paper" style="left:37px;top:90px;width:700px;height:1050px;box-shadow:0 6px 14px rgba(0,0,0,.4)"><svg id="svC" width="700" height="1050" style="position:absolute;left:0;top:0"></svg></div>
+  <svg class="a" id="clip" width="300" height="140" viewBox="0 0 300 140" style="left:237px;top:-30px">
+    <rect x="20" y="40" width="260" height="90" rx="16" fill="#8f9bb8" stroke="#0b0f1a" stroke-width="4"/>
+    <rect x="40" y="58" width="220" height="16" rx="8" fill="#B9E0FF" opacity=".55"/>
+    <path d="M110 40 V18 Q110 6 122 6 H178 Q190 6 190 18 V40" fill="none" stroke="#8f9bb8" stroke-width="12"/>
+  </svg>
+</div>
+</div>
+
+<!-- D · Los jugadores las repasaban la noche antes -->
+<div class="sc" id="sD">
+<div class="a serif" id="l4a" style="left:1232px;top:2010px;font-size:72px"></div>
+<div class="a bold" id="l4b" style="left:1228px;top:2100px;font-size:98px"></div>
+<svg class="a" id="lamp" width="560" height="760" viewBox="0 0 560 760" style="left:1200px;top:2260px;overflow:visible">
+  <polygon id="cone" points="150,250 330,250 560,760 -40,760" fill="#B9E0FF" opacity="0"/>
+  <path d="M60 760 L60 700 L150 600 L120 330" fill="none" stroke="#8f9bb8" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="20" y="740" width="90" height="22" rx="8" fill="#8f9bb8"/>
+  <path d="M120 330 L60 200 Q180 120 330 250 Z" fill="#0C1323" stroke="#B9E0FF" stroke-width="6" stroke-linejoin="round"/>
+  <circle id="bulb" cx="232" cy="252" r="22" fill="#26335a"/>
+</svg>
+<svg class="a" id="clk" width="300" height="300" viewBox="0 0 300 300" style="left:1880px;top:2300px">
+  <circle cx="150" cy="150" r="126" fill="#0C1323" stroke="#B9E0FF" stroke-width="7"/>
+  <g id="ticks"></g>
+  <line id="hh" x1="150" y1="150" x2="150" y2="90" stroke="#F4F7FB" stroke-width="10" stroke-linecap="round"/>
+  <line id="mh" x1="150" y1="150" x2="150" y2="56" stroke="#6AA8FF" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="150" cy="150" r="10" fill="#F4F7FB"/>
+</svg>
+<svg class="a" id="moon" width="110" height="110" viewBox="0 0 110 110" style="left:2110px;top:2620px"><path d="M70 10 A46 46 0 1 0 100 78 A38 38 0 1 1 70 10 Z" fill="#B9E0FF"/></svg>
+<div class="a" id="copies" style="left:1480px;top:2900px;width:560px;height:560px"></div>
+<div class="a" style="left:1200px;top:3500px;width:1060px;height:6px;background:#26335a;border-radius:3px"></div>
+<div class="a lab" id="rD" style="left:1230px;top:3530px;font-size:17px;color:#5d6888">HOJA, LÁMPARA Y RELOJ · RECREACIÓN</div>
+</div>
+
+<!-- E · RE-HOOK · ¿Y si el partido cambiaba? Se salía de la lista. Así decidía en calma, sin el marcador encima -->
+<div class="sc" id="sE">
+<div class="a bold" id="l5a" style="left:90px;top:3950px;font-size:112px"></div>
+<div class="a serif" id="l6a" style="left:94px;top:3940px;font-size:80px"></div>
+<div class="a bold" id="l6b" style="left:90px;top:4030px;font-size:104px"></div>
+<div class="a paper" id="shE" style="left:140px;top:4180px;width:620px;height:1040px"><svg id="svE" width="620" height="1040" style="position:absolute;left:0;top:0;overflow:visible"></svg></div>
+<svg class="a" id="exitE" width="1080" height="1300" style="left:0;top:4180px;overflow:visible"></svg>
+<div class="a sb" id="sbE" style="left:690px;top:4110px;width:340px;height:170px">
+  <div class="pl" style="left:28px;top:24px;width:120px;height:122px"><b id="dg1" style="font-size:96px;line-height:122px">0</b></div>
+  <div class="a" style="left:160px;top:50px;font:800 50px J;color:#5d6888">·</div>
+  <div class="pl" style="left:190px;top:24px;width:120px;height:122px"><b id="dg2" style="font-size:96px;line-height:122px">0</b></div>
+</div>
+<div class="a lab" id="rE" style="left:694px;top:4292px;font-size:16px;color:#7d88a6">MARCADOR · RECREACIÓN</div>
+<div class="a bold" id="l5b" style="left:90px;top:5290px;font-size:78px"></div>
+<div class="a serif" id="l6c" style="left:94px;top:5290px;font-size:78px"></div>
+</div>
+
+<!-- G · Aquella temporada ganaron su primera Super Bowl -->
+<div class="sc" id="sG">
+<div class="a serif" id="l7a" style="left:1232px;top:3950px;font-size:72px"></div>
+<div class="a bold" id="l7b" style="left:1228px;top:4040px;font-size:104px"></div>
+<div class="a bold" id="l7c" style="left:1228px;top:4155px;font-size:116px"></div>
+<div class="a mat" id="mG" style="left:1290px;top:4330px;width:770px"><div style="position:relative;overflow:hidden"><img src="img/ring_g.jpg"><div id="glint" style="position:absolute;top:-20%;left:-60%;width:40%;height:140%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.0) 20%,rgba(255,255,255,.32) 50%,rgba(255,255,255,0) 80%,transparent);mix-blend-mode:screen;transform:rotate(12deg)"></div></div><div class="cap">SUPER BOWL XVI · 1982</div></div>
+<div class="a press" id="pG" style="left:1300px;top:5100px;transform:rotate(-1.5deg);font-size:30px"><small>24/01/1982 · FINAL</small>49ERS 26 · 21 BENGALS</div>
+<div class="a cred" id="credG" style="left:1304px;top:5250px">Foto: Cards84664 (2021) · CC BY-SA 4.0</div>
+</div>
+
+<!-- H · REMATE · Decide en frío. En caliente, solo ajusta. -->
+<div class="a" id="dH" style="left:600px;top:4380px;width:1500px;height:2020px;background:#02050F;opacity:0"></div>
+<div class="sc" id="sH">
+<div class="a serif" id="l8a" style="left:760px;width:1080px;text-align:center;top:4890px;font-size:124px"></div>
+<div class="a bold" id="l8b" style="left:760px;width:1080px;text-align:center;top:5030px;font-size:176px"></div>
+<div class="a serif" id="l8c" style="left:760px;width:1080px;text-align:center;top:5300px;font-size:100px"></div>
+<div class="a bold" id="l8d" style="left:760px;width:1080px;text-align:center;top:5420px;font-size:112px"></div>
+<div class="a cred" id="credH" style="left:760px;width:1080px;text-align:center;top:6150px;font-size:16px;line-height:1.5;white-space:normal;padding:0 70px">Fotos: Sjsualum (dominio público), rulenumberone2 (CC BY 2.0), Cards84664 (CC BY-SA 4.0), vía Wikimedia Commons. Hoja, marcador y reloj: recreación.</div>
+</div>
+
+</div>
+<canvas id="grain" width="360" height="640"></canvas>
+<div id="black"></div>
+<script src="gsap.min.js"></script>
+<script src="words.js"></script>
+<script>
+const $=i=>document.getElementById(i), cl=x=>Math.min(1,Math.max(0,x)), P=(t,a,b)=>cl((t-a)/(b-a)), eo=x=>1-Math.pow(1-x,3), es=x=>x*x*(3-2*x), lerp=(a,b,k)=>a+(b-a)*k;
+const W=window.WORDS, T=k=>W[k][1], E=k=>W[k][2], OUT=26.9;
+const L=[];
+function line(id,ks,acc=[],txt={}){const el=$(id);for(const k of ks){const s=document.createElement('span');s.className='w'+(acc.includes(k)?' acc':'');s.textContent=txt[k]!==undefined?txt[k]:W[k][0];el.appendChild(s);L.push([s,T(k),id])}}
+line('l1',[7,8,9],[7],{7:'ANTES',9:'partido.'});
+line('l2a',[10,11],[],{10:'SAN',11:'FRANCISCO'}); line('l2b',[12],[12],{12:'49ERS'});
+line('l3a',[16,17,18]); line('l3b',[19,20,21],[21],{19:'EN',20:'UNA',21:'HOJA'});
+line('l4a',[22,23,24,25]); line('l4b',[26,27,28],[27],{26:'LA',27:'NOCHE',28:'ANTES'});
+line('l5a',[29,30,33],[33],{29:'¿Y',30:'SI',33:'CAMBIA?'}); line('l5b',[35,36,37,38],[38],{35:'SALIRSE',36:'DE',37:'LA',38:'LISTA'});
+line('l6a',[39,40]); line('l6b',[41,42],[42],{41:'EN',42:'CALMA'}); line('l6c',[43,44,45,46],[],{46:'encima.'});
+line('l7a',[47,48,49,50]); line('l7b',[51],[],{51:'PRIMERA'}); line('l7c',[52,53],[52,53],{52:'SUPER',53:'BOWL'});
+line('l8a',[54]); line('l8b',[55,56],[],{55:'EN',56:'FRÍO.'}); line('l8c',[57,58],[],{58:'caliente,'}); line('l8d',[59,60],[],{59:'solo',60:'ajusta.'});
+for(const s of $('l8b').children)s.style.color='#8B5CF6';
+// ----- cámara: un solo plano -----
+const cam={cx:540,cy:960,z:1.0}, tl=gsap.timeline({paused:true});
+const fly=(t,cx,cy,z,d=.9)=>{tl.to(cam,{cx,cy,duration:d,ease:'power2.inOut'},t);tl.to(cam,{keyframes:[{z:z*0.9,duration:d*.5,ease:'sine.out'},{z,duration:d*.5,ease:'sine.inOut'}]},t)};
+const FL=[3.55,7.85,10.3,12.95,19.1,22.0];
+tl.set(cam,{cx:540,cy:960,z:1.0},0).to(cam,{z:1.03,cy:950,duration:3.5,ease:'sine.out'},0);
+fly(FL[0],1700,960,1.0); tl.to(cam,{z:1.03,duration:3.4,ease:'sine.out'},FL[0]+.9);
+fly(FL[1],540,2830,1.0); tl.to(cam,{z:1.05,cy:2850,duration:1.5,ease:'sine.out'},FL[1]+.9);
+fly(FL[2],1700,2830,1.0); tl.to(cam,{z:1.03,duration:1.7,ease:'sine.out'},FL[2]+.9);
+fly(FL[3],540,4750,1.0); tl.to(cam,{z:1.02,duration:2.4,ease:'sine.out'},FL[3]+.9);
+tl.to(cam,{cx:450,cy:4730,z:1.07,duration:2.5,ease:'sine.inOut'},16.4);                      // «en calma»: la hoja queda sola y centrada
+fly(FL[4],1700,4750,1.0); tl.to(cam,{z:1.03,duration:2.0,ease:'sine.out'},FL[4]+.9);
+fly(FL[5],1300,5440,1.0); tl.to(cam,{z:1.03,duration:2.6,ease:'sine.inOut'},FL[5]+.9);   // quieta desde 25,5 s
+// ----- dibujos -----
+const NS='http://www.w3.org/2000/svg', mk=(tag,at,par)=>{const e=document.createElementNS(NS,tag);for(const k in at)e.setAttribute(k,at[k]);par.appendChild(e);return e};
+const PEN='#2c3f73', RULE='#c9d3e6';
+let sd2=7;const RR=()=>(sd2=(sd2*16807)%2147483647)/2147483647;
+// garabato de jugada (sin texto): círculos, flecha y una X, a escala s, ocupa ~w px
+function play(svg,x,y,w,s=1){const g=mk('g',{transform:`translate(${x} ${y})`},svg);const parts=[];
+ const n=1+Math.floor(RR()*2);for(let i=0;i<n;i++){const cx=10*s+i*26*s;parts.push(mk('circle',{cx,cy:0,r:9*s,fill:'none',stroke:PEN,'stroke-width':3*s},g))}
+ const x0=n*26*s+6*s, x1=w-24*s, up=(RR()-.5)*26*s;
+ parts.push(mk('path',{d:`M${x0} ${4*s} Q${(x0+x1)/2} ${up-14*s} ${x1} ${up*.5}`,fill:'none',stroke:PEN,'stroke-width':3*s,'stroke-linecap':'round'},g));
+ parts.push(mk('path',{d:`M${x1-10*s} ${up*.5-9*s} L${x1+2*s} ${up*.5} L${x1-10*s} ${up*.5+9*s}`,fill:'none',stroke:PEN,'stroke-width':3*s,'stroke-linecap':'round','stroke-linejoin':'round'},g));
+ if(RR()>.5){parts.push(mk('path',{d:`M${x1+12*s} ${-8*s} l${14*s} ${14*s} m0 ${-14*s} l${-14*s} ${14*s}`,stroke:PEN,'stroke-width':3*s,'stroke-linecap':'round'},g))}
+ parts.forEach(p=>{const n=p.getTotalLength?p.getTotalLength():60;p.dataset.n=n;p.style.strokeDasharray=n;p.style.strokeDashoffset=n});
+ return parts}
+const drawParts=(parts,k)=>parts.forEach(p=>p.style.strokeDashoffset=p.dataset.n*(1-k));
+function sheet(svg,w,rows,rh,top,s,lab){const R=[];
+ mk('line',{x1:70*s,y1:0,x2:70*s,y2:5000,stroke:'#e7a3a3','stroke-width':2,opacity:.6},svg);
+ for(let i=0;i<rows;i++){const y=top+i*rh;mk('line',{x1:0,y1:y+rh*.5,x2:w,y2:y+rh*.5,stroke:RULE,'stroke-width':2},svg);
+  const num=mk('text',{x:56*s,y:y+rh*.5-8,'text-anchor':'end','font-family':'J','font-weight':800,'font-size':22*s,fill:'#3b4660'},svg);num.textContent=i+1;
+  R.push({num,y:y+rh*.5-16,parts:play(svg,90*s,y+rh*.5-20,w-130*s-RR()*120*s,s)})}
+ if(lab){const t=mk('text',{x:w-18,y:svg.getAttribute('height')-18,'text-anchor':'end','font-family':'J','font-weight':800,'font-size':15,fill:'#8f9bb8','letter-spacing':3},svg);t.textContent=lab}
+ return R}
+// A · la hoja del gancho: 20 renglones
+const RA=sheet($('svA'),600,20,51,28,1,'RECREACIÓN');
+// C · la carpeta: 8 renglones grandes
+const RC=sheet($('svC'),700,8,124,20,1.6,'RECREACIÓN');
+// D · copias que se reparten
+const CP=[];for(let i=0;i<5;i++){const d=document.createElement('div');d.className='a paper';d.style.cssText=`left:150px;top:40px;width:260px;height:360px;transform-origin:50% 100%`;
+ const sv=mk('svg',{width:260,height:360},d);for(let r=0;r<9;r++){mk('line',{x1:14,y1:40+r*36,x2:246,y2:40+r*36,stroke:RULE,'stroke-width':2},sv);const nt=mk('text',{x:28,y:36+r*36,'text-anchor':'end','font-family':'J','font-weight':800,'font-size':13,fill:'#3b4660'},sv);nt.textContent=r+1;
+  mk('path',{d:`M38 ${30+r*36} q${40+RR()*60} ${-14} ${110+RR()*90} ${-2}`,fill:'none',stroke:PEN,'stroke-width':2.5},sv)}
+ $('copies').appendChild(d);CP.push(d)}
+for(let i=0;i<12;i++){const a=i*Math.PI/6;mk('line',{x1:150+104*Math.sin(a),y1:150-104*Math.cos(a),x2:150+(i%3?112:96)*Math.sin(a),y2:150-(i%3?112:96)*Math.cos(a),stroke:'#8f9bb8','stroke-width':i%3?4:7,'stroke-linecap':'round'},$('ticks'))}
+// E · la hoja del re-hook: 10 renglones; la salida y las tachaduras
+const RE=sheet($('svE'),620,10,98,20,1.25,'RECREACIÓN');
+RE.forEach(r=>drawParts(r.parts,1));
+const ex=$('exitE'), r7=RE[6].y-4;   // coordenadas del svg de salida = hoja + 140 px
+const exP=mk('path',{d:`M${140+560} ${r7} C${140+700} ${r7} ${140+760} ${r7+60} ${140+820} ${r7+170}`,fill:'none',stroke:'#6AA8FF','stroke-width':9,'stroke-linecap':'round'},ex);
+const exH=mk('path',{d:'M-20 -13 L4 0 L-20 13',fill:'none',stroke:'#6AA8FF','stroke-width':9,'stroke-linecap':'round','stroke-linejoin':'round',opacity:0},ex);
+const exC=mk('ellipse',{cx:140+600,cy:r7-6,rx:60,ry:34,fill:'none',stroke:'#6AA8FF','stroke-width':6},ex);
+const strikes=[7,8].map(i=>{const y=RE[i].y-4;return mk('path',{d:`M${140+20} ${y} L${140+600} ${y-4}`,fill:'none',stroke:'#6AA8FF','stroke-width':7,'stroke-linecap':'round'},ex)});
+[exP,exC,...strikes].forEach(p=>{const n=p.getTotalLength();p.dataset.n=n;p.style.strokeDasharray=n;p.style.strokeDashoffset=n});
+const dr=(p,k)=>p.style.strokeDashoffset=p.dataset.n*(1-k);
+// grano
+const g=$('grain').getContext('2d'),gi=g.createImageData(360,640);let sd=1;const R=()=>(sd=(sd*16807)%2147483647)/2147483647;
+function camAt(t){tl.seek(t,false);return [cam.cx,cam.cy,cam.z]}
+let t=0;
+const inn=(el,t0,dy=40,d=.5,rot=0,dx=0)=>{const p=eo(P(t,t0,t0+d));el.style.opacity=p;el.style.transform=`translate(${(1-p)*dx}px,${(1-p)*dy}px) rotate(${rot+(1-p)*rot*1.5}deg)`;return p};
+const off=(id,t0)=>{$(id).style.opacity=1-P(t,t0,t0+.4)};
+window.frame=function(tt){t=tt;
+ sd=1+Math.floor(t*30)*7919;const dd=gi.data;for(let i=0;i<dd.length;i+=4){const v=R()*255;dd[i]=v*.8;dd[i+1]=v*.85;dd[i+2]=v;dd[i+3]=255}g.putImageData(gi,0,0);
+ const p0=camAt(Math.max(0,t-1/30)),p1=camAt(t),sp=Math.hypot(p1[0]-p0[0],p1[1]-p0[1]);
+ $('cam').style.transform=`translate(540px,960px) scale(${p1[2]}) translate(${-p1[0]}px,${-p1[1]}px)`;
+ $('cam').style.filter=sp>14?`blur(${Math.min(4,(sp-14)/30)}px)`:'none';
+ for(const [s,t0] of L){const p=eo(P(t,t0-.04,t0+.32));s.style.opacity=p;s.style.transform=`translateX(${(1-p)*28}px)`;s.style.filter=`blur(${(1-p)*6}px)`}
+ off('sA',FL[0]); off('sB',FL[1]); off('sC',FL[2]); off('sD',FL[3]); off('sE',FL[4]); off('sG',FL[5]);
+ // A · tres renglones ya escritos en el primer fotograma; los 20 se escriben de «primeras» a «jugadas»
+ RA.forEach((r,i)=>{const t0=i<3?-1:lerp(T(4),E(6)-.25,(i-3)/16);const k=eo(P(t,t0,t0+.3));drawParts(r.parts,k);r.num.setAttribute('opacity',i<3?1:P(t,t0-.05,t0+.1))});
+ $('credA').style.opacity=1;
+ // B · polaroid de Candlestick Park y calendario
+ inn($('mB'),FL[0]+.05,50,.6,-2); $('credB').style.opacity=P(t,FL[0]+.9,FL[0]+1.3);
+ inn($('cal'),T(13)-.12,40,.45,3); $('calY').style.opacity=P(t,T(15)-.05,T(15)+.25);
+ // C · la carpeta: los renglones se escriben en «escritas»; la pinza se cierra en «hoja»
+ inn($('cbC'),FL[1]+.05,40,.6);
+ RC.forEach((r,i)=>{const t0=lerp(T(17),T(21),i/8);const k=eo(P(t,t0,t0+.45));drawParts(r.parts,k);r.num.setAttribute('opacity',P(t,t0-.05,t0+.15))});
+ {const k=P(t,T(21)-.05,T(21)+.25);$('clip').style.transform=`translateY(${(1-eo(k))*-60}px)`;$('clip').style.opacity=k>0?1:0}
+ // D · lámpara, reloj y luna; las copias se abren en abanico en «repasaban»; la luz sube en «noche»
+ inn($('lamp'),FL[2]+.1,30,.6); inn($('clk'),FL[2]+.25,30,.6); inn($('moon'),T(27)-.1,20,.5);
+ $('cone').setAttribute('opacity',.03+.11*es(P(t,T(26),T(27)+.3))); $('bulb').setAttribute('fill',t>T(26)+.1?'#B9E0FF':'#26335a');
+ {const a=(t-FL[2])*14;$('mh').setAttribute('transform',`rotate(${a+30} 150 150)`);$('hh').setAttribute('transform',`rotate(${a/12+250} 150 150)`)}
+ {const k=es(P(t,T(25)-.05,T(25)+.6));CP.forEach((d,i)=>{const o=i-2;const p=eo(P(t,FL[2]+.2+i*.05,FL[2]+.7+i*.05));d.style.opacity=p;d.style.transform=`translate(${o*70*k}px,${Math.abs(o)*18*k+(1-p)*40}px) rotate(${o*11*k}deg)`})}
+ $('rD').style.opacity=P(t,FL[2]+.8,FL[2]+1.2);
+ // E · re-hook: el marcador gira, la hoja tiembla; en «salía» la flecha sale del renglón 7; en «lista» se tachan dos renglones
+ inn($('shE'),FL[3]+.05,30,.6);
+ {const sh=Math.sin(Math.PI*P(t,T(33)-.1,T(33)+.7));$('shE').style.transform+=` translate(${sh*4*Math.sin(t*60)}px,${sh*3*Math.cos(t*47)}px) rotate(${sh*.6*Math.sin(t*38)}deg)`}
+ {const p=eo(P(t,T(29)-.1,T(29)+.3)), fade=1-es(P(t,T(43),E(45)+.2));$('sbE').style.opacity=p*fade;$('rE').style.opacity=p*fade;$('sbE').style.transform=`translateY(${(1-p)*-30}px)`;
+  const spin=P(t,T(31),T(33)+.6);const ds=['3','7','0','4','9','1','6','2','8','5'];
+  const f=Math.floor(t*14);$('dg1').textContent=spin>0&&spin<1?ds[f%10]:(spin>=1?'7':'0');$('dg2').textContent=spin>0&&spin<1?ds[(f+5)%10]:(spin>=1?'10':'0');
+  $('dg2').style.fontSize=spin>=1?'70px':'96px';$('dg2').style.color=spin>=1?'#6AA8FF':'#F4F7FB'}
+ {const k=es(P(t,T(35)-.05,T(35)+.55));dr(exC,eo(P(t,T(35)-.15,T(35)+.2)));dr(exP,k);
+  const n=exP.dataset.n, a=exP.getPointAtLength(n*k), b=exP.getPointAtLength(Math.max(0,n*k-6));exH.setAttribute('transform',`translate(${a.x} ${a.y}) rotate(${Math.atan2(a.y-b.y,a.x-b.x)*180/Math.PI})`);exH.setAttribute('opacity',k>.06?1:0)}
+ strikes.forEach((s,i)=>dr(s,eo(P(t,T(38)-.1+i*.15,T(38)+.2+i*.15))));
+ {const o=1-P(t,16.3,16.7);$('l5a').style.opacity=o;$('l5b').style.opacity=o}
+ // B2 · «en calma»: la hoja sola, centrada (marcador fuera arriba)
+ // G · el anillo y el reflejo en «Bowl»
+ inn($('mG'),FL[4]+.05,50,.6,1.5);
+ {const k=es(P(t,T(53)-.05,T(53)+.9));$('glint').style.left=`${lerp(-60,130,k)}%`;$('glint').style.opacity=k>0&&k<1?1:0}
+ inn($('pG'),E(53)+.05,20,.4,-1.5); $('credG').style.opacity=P(t,FL[4]+1.0,FL[4]+1.4);
+ // H · remate sobre fondo oscuro; «EN FRÍO.» en ultravioleta (única vez)
+ $('dH').style.opacity=.94*es(P(t,FL[5]+.1,FL[5]+.8)); $('credH').style.opacity=P(t,FL[5]+1.0,FL[5]+1.4);
+ $('black').style.opacity=P(t,OUT,OUT+.5);
+};
+document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>{i.onload=r;i.onerror=r})))).then(()=>{frame(0);window.ready=true});
+</script></body></html>
