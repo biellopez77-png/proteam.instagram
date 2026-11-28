@@ -1,0 +1,31 @@
+{
+ "numero": "Nº 00",
+ "seccion": "Hasta Donnarumma",
+ "formato": "carrusel",
+ "laminas": [
+  {"tipo": "palabra", "palabra": "DONNARUMMA", "foto": "INSTALACION_ESTADIO_VACIO_FOTO_001",
+   "fig": "Fig. 1 — Wembley, sede de la final de la Euro 2020", "hora": "En la botella del portero rival.",
+   "serif": "Y es portero.", "size": 140, "left": 40},
+  {"tipo": "figuras", "letras": "¿QUIÉN?",
+   "figs": [
+    {"foto": "OBJETO_BALON_LINEA_FOTO_001", "lab": "Fig. 2 — En una tanda\nno sabes quién va a tirar."},
+    {"foto": "JUGADOR_DUELO_FOTO_001", "lab": "Fig. 3 — Puede salir\nel defensa."},
+    {"foto": "JUGADOR_CARRERA_FOTO_001", "lab": "Fig. 4 — Y tu portero,\nsi acaso, conoce al nueve."}
+   ], "size": 200, "left": 40},
+  {"tipo": "portada", "l1": "TOLOI.", "serif": "hasta", "l2": "DONNARUMMA.",
+   "fotos": ["INSTALACION_ESTADIO_VACIO_FOTO_001", "OBJETO_GUANTES_CONO_FOTO_001", "OBJETO_BALON_LINEA_FOTO_001"],
+   "cap": "En la lista de Pickford estaban hasta los que no tiraron.", "size": 130},
+  {"tipo": "frase", "foto": "OBJETO_GUANTES_CONO_FOTO_001", "pos": "50% 50%",
+   "pre": "Paró a Belotti y a Jorginho. Inglaterra perdió igual.", "serif": "Pero su parte\nla llevaba hecha.", "uv": true, "size": 130, "uvW": 560},
+  {"tipo": "dentro", "palabra": "DORSAL", "foto": "JUGADOR_DUELO_FOTO_001",
+   "serif": "y lado.", "cap": "En la ida, apunta cada penalti\ny cada falta del rival.",
+   "size": 250, "top": 420, "serifSize": 130},
+  {"tipo": "final", "cap": "Para llevarte", "serif": "Para tu portero,",
+   "big": "LA TIRA.", "bigLines": 1, "size": 160,
+   "lista": ["En la ida: dorsal y lado de cada penalti y cada falta.", "En la vuelta: a su botella, con cinta.", "No solo el nueve."],
+   "firma": "el que menos esperas también tira."},
+  {"tipo": "cierre", "foto": "INSTALACION_ESTADIO_VACIO_FOTO_001", "pos": "50% 50%",
+   "pre": "Fin de la página", "serif": "¿Te ha servido?", "big": "DALE LIKE",
+   "resto": "y síguenos para más contenido\ncomo este.", "size": 200, "serifSize": 120}
+ ]
+}
