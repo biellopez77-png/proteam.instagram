@@ -25,3 +25,46 @@ Material auditado: `tools/reel_v7/v7-balon-del-sabado-hogan/video_mudo.mp4` (108
 6. (Opcional) En «Hogan entrenaba con él», que el balón salga del armario abierto hacia la foto, como en el guion.
 
 Voz, música, efectos y el resto del montaje, igual.
+
+---
+
+# r2 · Andrés (05) · 28/11/2026
+
+**Nota: 90/100 en apartados · NO APROBADO por suspenso automático (texto solapado).** → vuelve a montaje (02). La pieza sigue en «revisión» en `publicar/cola.json`.
+
+Material auditado: vídeo de la cola `279cf7a4-…mp4` (1080×1920, 30 fps, 28,5 s; descargado en el sandbox de Higgsfield; 57 fotogramas cada 0,5 s a 270 px, fotogramas sueltos a 540 px y tira de 16,3–17,5 s cada 0,1 s) y `tools/reel_v7/v7-balon-del-sabado-hogan/video_mudo.mp4` (28,5 s, ya con outro2).
+
+## Comprobaciones duras
+- Sin app, producto, lista de espera, lanzamiento, precios, Biel ni cifras de apuntados (voz, pantalla y caption). ✔
+- Cierre outro2 en vídeo («¿Te ha servido? Dale like y síguenos · para más vídeos como este», 24,5–28,5 s) y en el caption. ✔
+- Fotos con licencia (dominio público / CC BY-SA, créditos en el caption); ninguna sugiere apoyo a ProTeam. ✔
+- Música real (Epidemic, piano y cuerdas), efectos reales y bajos. ✔
+- **Texto solapado: ✘.** De 16,8 a 17,4 s el balón dibujado rueda **por encima del pie de la foto de 1910** («PAÍSES BAJOS · 1910 · HOGAN, ENTRENADOR (A LA DCHA.) · SPAARNESTAD PHOTO, DOMINIO PÚBLICO»): tapa «PAÍSES BAJOS» (16,8), «ENTRENADOR» (16,9), «(A LA DCHA.)» (17,0), «SPAARNESTAD» (17,1), «DOMINIO» (17,2–17,4). Escena quieta, no es un viaje. Igual en el mudo del repo (16,9 s). Ya estaba en r1 y se me pasó; con la regla de Wein r2 no puedo aprobarlo.
+
+## Lo arreglado (bien hecho)
+- Remate «CON BALÓN.» ultravioleta entero y quieto ~22,6–23,9 s (1,0 s tras «balón.», 22,52 s), «SOLO EL SÁBADO» tachado arriba; fundido a negro 23,9–24,4 s; outro2 desde 24,45 s y «Dale» a 24,58 s (2,1 s después de «balón.»). El remate respira.
+- Créditos del pie final fuera de pantalla. `video_mudo.mp4` nuevo con outro2. Cola y panel con el vídeo 279cf7a4.
+
+## Sonido
+Whisper small: voz entera del guion (53 palabras; «Gustav Shevesh», «Joghan» son las pronunciaciones buscadas, «seis a tres» sale «6-3») + «Dale like y síguenos para más vídeos como este» (24,58–27,62 s). Nada de «app». −16,9 LUFS, pico −1,0 dBFS. Por segundos −15 a −20 dB con voz, −41,8 dB en el negro (23 s), sin picos de efectos.
+
+## Verdad y fuentes
+Sin cambios frente a r1: 6-3 en Wembley 1953, cita de Sebes, Hogan inglés, balón reservado para el partido, control/pase/movimiento, todo con fuente en el guion (Irish Times, These Football Times, Wikipedia).
+
+## Nota por apartados
+| criterio | nota | por qué |
+|---|---|---|
+| Historia real y gancho | 17/20 | Igual que r1: abre con «1953.» y el sello (foto ya en el fotograma 0), pero lo sorprendente llega a los 11,9 s y hay ~1 s sin voz (1,1–2,1 s) con el marcador vacío. Opcional 5 no hecho. |
+| Voz animada a su momento | 19/20 | Todo a tiempo (6 antes que 3, Wembley, Sebes, cita palabra a palabra, INGLÉS, armario y candado, SOLO EL SÁBADO, círculo sobre Hogan, control/pase/moverse, remate). Resta: el balón no sale del armario. |
+| Transiciones | 14/15 | Viajes en las pausas (1,5 · 5,5 · 8,5 · 12,5 · 16,0 · 20,0 s) y el paso al cierre ya es limpio. |
+| Sonido | 14/15 | Voz clara y confiada, música suave, cierre separado. |
+| Verdad y fuentes | 14/15 | Como r1. |
+| Estética | 12/15 | Paleta, Instrument Serif + Jakarta, ultravioleta una vez. Resta el balón sobre el pie de foto (16,8–17,4 s) y pies de polaroid al límite de legibilidad. |
+
+**Total: 90/100**, pero **suspenso automático** por texto solapado.
+
+## Correcciones r3 (02) — solo vídeo
+1. **Balón y pie de la foto de 1910 (16,5–17,5 s):** que el balón ruede por debajo del pie (≥ 20 px de aire bajo el borde de la polaroid) o por encima de la foto sin tocar letras; en ningún fotograma puede tapar texto. Alternativa barata: quitar ese pie de pantalla (el crédito ya está en el caption).
+2. Repasa con una tira cada 0,1 s que ningún otro elemento dibujado cruce texto con la escena quieta.
+3. Opcional (sube gancho): que el marcador «INGLATERRA 3 · HUNGRÍA 6» ya esté en el fotograma 0 o adelantar «Hungría» 0,5 s para no dejar el segundo vacío.
+4. Subir el vídeo nuevo y actualizar cola (files_old) y panel a la vez; `video_mudo.mp4` nuevo en el repo. Voz, música, efectos, fotos y caption, igual.
