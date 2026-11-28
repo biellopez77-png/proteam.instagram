@@ -1,0 +1,211 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- v7 · Jugar para ganar (Rollie Massimino, Villanova–Georgetown, final de la NCAA de 1985). Un solo plano sobre la pared; cada cosa que dice la voz se anima en su palabra.
+     Transiciones según agencia/sistema-v7/FORMATO.md: viajes 0,9 s power2.inOut, zoom ×0,9, blur ≤ 4 px, sin destellos. Base: tools/reel_v7/wooden/reel.html (vía v7-cinco-a-la-vez-grinnell-1993) -->
+<style>
+@font-face{font-family:S;src:url(fonts/instrument-serif-latin-400-normal.woff2)}
+@font-face{font-family:J;font-weight:500;src:url(fonts/plus-jakarta-sans-latin-500-normal.woff2)}
+@font-face{font-family:J;font-weight:700;src:url(fonts/plus-jakarta-sans-latin-700-normal.woff2)}
+@font-face{font-family:J;font-weight:800;src:url(fonts/plus-jakarta-sans-latin-800-normal.woff2)}
+@font-face{font-family:J;font-weight:800;font-style:italic;src:url(fonts/plus-jakarta-sans-latin-800-italic.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#02050F}
+#cam{position:absolute;left:0;top:0;width:2600px;height:6400px;transform-origin:0 0;background:#02050F url(wall2.jpg) no-repeat;background-size:2600px 6400px}
+.a{position:absolute}
+.serif{font-family:S;color:#F4F7FB;white-space:nowrap;line-height:1}
+.bold{font-family:J;font-weight:800;color:#F4F7FB;white-space:nowrap;letter-spacing:-.02em;line-height:1}
+.acc{font-family:J;font-weight:800;font-style:italic;color:#6AA8FF}
+.w{display:inline-block;margin-right:.24em}
+.mat{background:#E9EEF6;padding:20px;border:6px solid #0b0f1a;box-shadow:0 30px 70px rgba(0,0,0,.6)}
+.mat img{display:block;width:100%}
+.panel{background:#0C1323;border:1px solid #26335a;border-radius:22px;box-shadow:0 40px 90px rgba(0,0,0,.6)}
+.lab{font:800 24px J;letter-spacing:.16em;color:#8f9bb8;white-space:nowrap}
+.cred{font:500 19px J;color:#6d789a;letter-spacing:.03em;white-space:nowrap}
+.stamp{padding:10px 22px;border:6px solid #B9E0FF;border-radius:12px;font:800 56px J;letter-spacing:.04em;color:#B9E0FF;white-space:nowrap;background:rgba(2,5,15,.55)}
+#grain{position:absolute;inset:0;width:1080px;height:1920px;mix-blend-mode:screen;opacity:.10;pointer-events:none;image-rendering:pixelated}
+#blk{position:absolute;inset:0;background:#000;opacity:0}
+</style></head><body><div id="cam">
+
+<!-- A · Ganaron al número uno fallando solo seis tiros de campo (primer fotograma ya lleno) -->
+<div class="a serif" id="l1" style="left:0;width:1080px;text-align:center;top:200px;font-size:66px"></div>
+<div class="a bold" id="tA" style="left:0;width:1080px;text-align:center;top:300px;font-size:112px">SOLO <span style="color:#6AA8FF">6</span> FALLOS</div>
+<svg class="a" id="grid" style="left:90px;top:470px" width="900" height="560" viewBox="0 0 900 560"><g id="balls"></g></svg>
+<div class="a serif" id="l1b" style="left:0;width:1080px;text-align:center;top:1070px;font-size:62px"></div>
+<div class="a panel" id="fichaA" style="left:140px;top:1220px;width:800px;height:300px">
+ <div class="a lab" style="left:44px;top:40px">EL RIVAL · FINAL NCAA</div>
+ <div class="a bold" style="left:44px;top:100px;font-size:96px">GEORGETOWN</div>
+ <div class="a lab" style="left:44px;top:224px;color:#B9E0FF">35-2 · CAMPEÓN DEFENSOR</div>
+</div>
+<div class="a stamp" id="n1" style="left:640px;top:1150px">N.º 1</div>
+<div class="a cred" id="credA" style="left:140px;top:1560px">28 tiros de campo · balones y ficha: recreación</div>
+
+<!-- B · Final de la NCAA de 1985: Villanova contra Georgetown -->
+<div class="a serif" id="l2" style="left:1240px;top:190px;font-size:64px"></div>
+<div class="a mat" id="printB" style="left:1240px;top:300px;width:900px"><img src="img/rupp_g.png"></div>
+<div class="a lab" id="rotB" style="left:1240px;top:1130px;color:#B9E0FF">RUPP ARENA · LEXINGTON</div>
+<div class="a cred" id="credB" style="left:1240px;top:1170px">foto: Analogue Kid, CC BY 2.5, modificada</div>
+<div class="a bold" id="vA" style="left:1240px;top:1275px;font-size:80px">VILLANOVA</div>
+<div class="a lab" id="vAs" style="left:1244px;top:1380px">CABEZA DE SERIE N.º 8</div>
+<div class="a serif" id="vC" style="left:1240px;top:1440px;font-size:64px">contra</div>
+<div class="a bold" id="vB" style="left:1240px;top:1535px;font-size:80px">GEORGETOWN</div>
+<div class="a lab" id="vBs" style="left:1244px;top:1640px">CABEZA DE SERIE N.º 1</div>
+<div class="a mat" id="printJ" style="left:1910px;top:1250px;width:290px;padding:12px"><img src="img/jersey_g.png"></div>
+<div class="a cred" id="credJ1" style="left:1910px;top:1680px">camiseta de Ewing,</div>
+<div class="a cred" id="credJ2" style="left:1910px;top:1706px">Hall of Fame</div>
+<div class="a cred" id="credJ3" style="left:1240px;top:1760px">foto: Rudi Riet, CC BY-SA 2.0, modificada</div>
+
+<!-- C · En el vestuario, Rollie Massimino les dio una consigna: jugar para ganar, no para no perder -->
+<div class="a serif" id="l3a" style="left:1240px;top:2130px;font-size:66px"></div>
+<img class="a" id="mass" src="img/mass_g.png" style="left:1230px;top:2230px;width:400px">
+<div class="a panel" id="pressC" style="left:1680px;top:2420px;width:480px;height:330px">
+ <div class="a lab" style="left:36px;top:34px">ENTRENADOR</div>
+ <div class="a bold" id="nm1" style="left:36px;top:90px;font-size:60px">ROLLIE</div>
+ <div class="a bold" id="nm2" style="left:36px;top:160px;font-size:60px">MASSIMINO</div>
+ <div class="a lab" style="left:36px;top:260px;color:#B9E0FF">VILLANOVA · FOTO: 2009</div>
+</div>
+<div class="a cred" id="credC" style="left:1680px;top:2780px">foto: Dealphungo, CC BY-SA 3.0,</div>
+<div class="a cred" id="credC2" style="left:1680px;top:2806px">modificada</div>
+<div class="a bold" id="l3b" style="left:1240px;top:2990px;font-size:100px"></div>
+<svg class="a" id="board" style="left:1240px;top:3130px" width="920" height="540" viewBox="0 0 920 540">
+ <rect x="6" y="6" width="908" height="528" rx="18" fill="#E9EEF6" stroke="#0b0f1a" stroke-width="6"/>
+ <text id="bG" x="460" y="190" text-anchor="middle" font-family="J" font-weight="800" font-size="150" fill="#2f45c9" letter-spacing="-3">GANAR</text>
+ <text id="bNe" x="460" y="300" text-anchor="middle" font-family="J" font-weight="800" font-size="80" fill="#0b1530">≠</text>
+ <text id="bNP" x="460" y="450" text-anchor="middle" font-family="J" font-weight="800" font-size="110" fill="#0b1530" letter-spacing="-2">NO PERDER</text>
+ <path id="bX" d="M150 412 L770 420" fill="none" stroke="#0b1530" stroke-width="12" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/>
+</svg>
+<div class="a cred" id="credC3" style="left:1240px;top:3690px">pizarra: recreación</div>
+
+<!-- D · ¿Y en la segunda parte? Nueve tiros de diez -->
+<div class="a serif" id="l4" style="left:0;width:1080px;text-align:center;top:2130px;font-size:72px"></div>
+<div class="a panel" id="clock" style="left:290px;top:2250px;width:500px;height:250px">
+ <div class="a lab" style="left:0;width:500px;text-align:center;top:30px">PARTE</div>
+ <div class="a bold" id="p1" style="left:0;width:500px;text-align:center;top:80px;font-size:140px;color:#8f9bb8">1.ª</div>
+ <div class="a bold" id="p2" style="left:0;width:500px;text-align:center;top:80px;font-size:140px;color:#6AA8FF">2.ª</div>
+</div>
+<svg class="a" id="hoop" style="left:90px;top:2560px" width="900" height="760" viewBox="0 0 900 760">
+ <rect x="300" y="20" width="300" height="190" rx="8" fill="none" stroke="#B9E0FF" stroke-width="5" opacity=".7"/>
+ <rect x="395" y="100" width="110" height="80" fill="none" stroke="#B9E0FF" stroke-width="4" opacity=".7"/>
+ <g id="net" fill="none" stroke="#F4F7FB" stroke-width="3" opacity=".7"><path d="M392 236 L410 330 M420 238 L428 332 M450 240 L450 334 M480 238 L472 332 M508 236 L490 330 M398 270 H502 M408 304 H492"/></g>
+ <g id="fall"></g>
+ <ellipse cx="450" cy="232" rx="64" ry="14" fill="none" stroke="#F4F7FB" stroke-width="7"/>
+ <g id="boxes"></g>
+</svg>
+<div class="a bold" id="l4b" style="left:0;width:1080px;text-align:center;top:3370px;font-size:150px"></div>
+<div class="a cred" id="credD" style="left:0;width:1080px;text-align:center;top:3570px">2.ª parte: 9 de 10 tiros de campo · aro, balones y reloj: recreación</div>
+
+<!-- E · Sesenta y seis a sesenta y cuatro -->
+<div class="a lab" id="labE" style="left:0;width:1080px;text-align:center;top:4120px;color:#B9E0FF">FINAL NCAA · 1 DE ABRIL DE 1985</div>
+<div class="a mat" id="printE" style="left:140px;top:4190px;width:800px"><img src="img/score_g.png"></div>
+<div class="a panel" id="plA" style="left:140px;top:4900px;width:385px;height:330px">
+ <div class="a lab" style="left:0;width:385px;text-align:center;top:36px;color:#B9E0FF">VILLANOVA</div>
+ <div class="a bold" id="sA" style="left:0;width:385px;text-align:center;top:90px;font-size:190px">00</div>
+</div>
+<div class="a panel" id="plB" style="left:555px;top:4900px;width:385px;height:330px">
+ <div class="a lab" style="left:0;width:385px;text-align:center;top:36px">GEORGETOWN</div>
+ <div class="a bold" id="sB" style="left:0;width:385px;text-align:center;top:90px;font-size:190px;color:#8f9bb8">00</div>
+</div>
+<div class="a cred" id="credE" style="left:140px;top:5260px">marcador de Rupp Arena (2016) · foto: Acdixon, CC0, modificada</div>
+<div class="a cred" id="credE2" style="left:140px;top:5288px">placas del resultado: recreación</div>
+
+<!-- F · Jugar para no perder no es jugar -->
+<div class="a panel" id="cardF" style="left:1240px;top:4480px;width:920px;height:560px"><div class="a lab" id="labF" style="left:0;width:920px;text-align:center;top:470px">VILLANOVA 66 · GEORGETOWN 64 · 1985</div></div>
+<div class="a serif" id="l5a" style="left:1160px;width:1080px;text-align:center;top:4620px;font-size:100px"></div>
+<div class="a bold" id="l5b" style="left:1160px;width:1080px;text-align:center;top:4780px;font-size:124px;color:#8B5CF6;letter-spacing:-.03em"></div>
+
+</div>
+<canvas id="grain" width="360" height="640"></canvas>
+<div id="blk"></div>
+<script src="gsap.min.js"></script>
+<script src="words.js"></script>
+<script>
+const $=i=>document.getElementById(i), cl=x=>Math.min(1,Math.max(0,x)), P=(t,a,b)=>cl((t-a)/(b-a)), eo=x=>1-Math.pow(1-x,3), es=x=>x*x*(3-2*x);
+const W=window.WORDS, T=k=>W[k][1];
+const NS='http://www.w3.org/2000/svg', mk=(tag,at,par)=>{const e=document.createElementNS(NS,tag);for(const k in at)e.setAttribute(k,at[k]);par&&par.appendChild(e);return e};
+const L=[];
+// palabra a palabra; txt sustituye la grafía de whisper
+function line(id,ks,acc=[],txt={}){const el=$(id);for(const k of ks){const s=document.createElement('span');s.className='w'+(acc.includes(k)?' acc':'');s.textContent=txt[k]||W[k][0];el.appendChild(s);L.push([s,k==0?-1:T(k)])}}
+line('l1',[0,1,2,3],[],{3:'uno'});
+line('l1b',[4,5,6,7,8,9],[],{6:'seis',9:'campo.'});
+line('l2',[10,11,12,13,14,15],[],{15:'1985:'});
+line('l3a',[19,20,21],[],{21:'vestuario,'});
+line('l3b',[26,27],[],{26:'UNA',27:'CONSIGNA'});
+line('l4',[35,36,37,38,39],[],{35:'¿Y',39:'parte?'});
+line('l4b',[40,42,43],[],{42:'DE'});
+line('l5a',[47,48,49,50],[],{50:'perder'});
+line('l5b',[51,52,53],[],{51:'NO',52:'ES',53:'JUGAR.'});
+// ----- cámara: un solo plano (FORMATO v7) -----
+const cam={cx:540,cy:960,z:1.0}, tl=gsap.timeline({paused:true});
+const fly=(t,cx,cy,z,d=.9)=>{tl.to(cam,{cx,cy,duration:d,ease:'power2.inOut'},t);tl.to(cam,{keyframes:[{z:z*0.9,duration:d*.5,ease:'sine.out'},{z,duration:d*.5,ease:'sine.inOut'}]},t)};
+tl.set(cam,{cx:540,cy:960,z:1.0},0).to(cam,{z:1.04,cy:930,duration:2.95,ease:'sine.out'},0);
+fly(3.0,1700,960,1.0); tl.to(cam,{cy:990,z:1.03,duration:4.6,ease:'sine.inOut'},3.9);
+fly(8.6,1700,2900,1.0); tl.to(cam,{cy:2930,z:1.03,duration:4.6,ease:'sine.out'},9.5);
+fly(14.2,540,2900,1.0); tl.to(cam,{cy:2930,z:1.03,duration:1.8,ease:'sine.out'},15.1);
+fly(16.95,540,4740,1.0); tl.to(cam,{cy:4760,z:1.02,duration:1.0,ease:'sine.out'},17.85);
+fly(18.9,1700,4800,1.0); tl.to(cam,{z:.98,duration:1.5,ease:'sine.out'},19.8);   // quieta desde 21,3 hasta el fundido
+// ----- A: 28 balones (4 × 7); en «seis» se tachan seis, uno a uno -----
+const ball=(par,x,y,r)=>{const g=mk('g',{transform:`translate(${x} ${y})`},par);mk('circle',{r,fill:'#0C1323',stroke:'#B9E0FF','stroke-width':4},g);
+ mk('path',{d:`M${-r} 0 H${r} M0 ${-r} V${r} M${-r*.7} ${-r*.7} Q0 0 ${-r*.7} ${r*.7} M${r*.7} ${-r*.7} Q0 0 ${r*.7} ${r*.7}`,fill:'none',stroke:'#B9E0FF','stroke-width':2.5,opacity:.7},g);return g};
+const MISS=[3,9,12,18,22,26], X=[];
+for(let i=0;i<28;i++){const c=i%7,r=Math.floor(i/7),x=70+c*126,y=70+r*140;const g=ball($('balls'),x,y,52);
+ if(MISS.includes(i)){X.push(mk('path',{d:`M${x-40} ${y-40} L${x+40} ${y+40} M${x+40} ${y-40} L${x-40} ${y+40}`,fill:'none',stroke:'#6AA8FF','stroke-width':11,'stroke-linecap':'round',pathLength:100,'stroke-dasharray':100,'stroke-dashoffset':100},$('balls')));g.dataset.m=1}}
+const BALLS=[...$('balls').querySelectorAll('g')];
+// ----- D: diez tiros; nueve entran, uno toca el aro y sale -----
+const SH=[];for(let i=0;i<10;i++){const g=ball($('fall'),0,0,30);g.style.opacity=0;SH.push(g);
+ const bx=mk('rect',{x:95+i*72,y:640,width:56,height:56,rx:10,fill:'none',stroke:'#26335a','stroke-width':4},$('boxes'));SH[i].box=bx}
+const MISSI=6, cnt=document.createElement('div');
+// grano
+const g=$('grain').getContext('2d'),gi=g.createImageData(360,640);let sd=1;const R=()=>(sd=(sd*16807)%2147483647)/2147483647;
+function camAt(t){tl.seek(t,false);return [cam.cx,cam.cy,cam.z]}
+let t=0;
+const inn=(el,t0,dy=40,d=.5)=>{const p=eo(P(t,t0,t0+d));el.style.opacity=p;el.style.transform=`translateY(${(1-p)*dy}px)`;return p};
+const fade=(el,t0,d=.4)=>{el.style.opacity=eo(P(t,t0,t0+d))};
+const out=(el,t0,d=.25)=>{el.style.opacity=(+el.style.opacity||0)*(1-P(t,t0,t0+d))};
+const OFFS=[];const off=(ids,t0,d=.25)=>{const f=1-P(t,t0,t0+d);ids.forEach(i=>{const e=$(i);if(!OFFS.includes(e))OFFS.push(e);const v=e.style.opacity===''?1:+e.style.opacity;e.style.opacity=v*f})};
+const draw=(el,t0,d=.4)=>el.setAttribute('stroke-dashoffset',100-100*eo(P(t,t0,t0+d)));
+const num=(el,v0,v1,t0,d)=>{el.textContent=String(Math.round(v0+(v1-v0)*eo(P(t,t0,t0+d)))).padStart(2,'0')};
+window.frame=function(tt){t=tt;
+ OFFS.forEach(e=>e.style.opacity='');
+ sd=1+Math.floor(t*30)*7919;const dd=gi.data;for(let i=0;i<dd.length;i+=4){const v=R()*255;dd[i]=v*.8;dd[i+1]=v*.85;dd[i+2]=v;dd[i+3]=255}g.putImageData(gi,0,0);
+ const p0=camAt(Math.max(0,t-1/30)),p1=camAt(t),sp=Math.hypot(p1[0]-p0[0],p1[1]-p0[1]);
+ $('cam').style.transform=`translate(540px,960px) scale(${p1[2]}) translate(${-p1[0]}px,${-p1[1]}px)`;
+ $('cam').style.filter=sp>14?`blur(${Math.min(4,(sp-14)/30)}px)`:'none';
+ for(const [s,t0] of L){const p=t0<0?1:eo(P(t,t0-.04,t0+.32));s.style.opacity=p;s.style.transform=`translateX(${(1-p)*28}px)`;s.style.filter=`blur(${(1-p)*6}px)`}
+ // A · sello N.º 1 en «uno»; seis balones tachados en «seis», uno a uno; los fallados se apagan
+ const st=P(t,T(3)-.05,T(3)+.2);$('n1').style.opacity=st>0?1:0;$('n1').style.transform=`rotate(-7deg) scale(${1.25-.25*es(st)})`;
+ X.forEach((x,i)=>draw(x,T(6)+i*.13,.16));
+ BALLS.forEach(b=>{if(b.dataset.m){const k=MISS.indexOf(BALLS.indexOf(b));b.style.opacity=1-.55*P(t,T(6)+.15+k*.13,T(6)+.4+k*.13)}});
+ // apagar la escena A al empezar el viaje (nada cortado por el borde)
+ off(['l1','tA','grid','l1b','fichaA','n1','credA'],3.0);
+ // B · postal de Rupp Arena; Villanova contra Georgetown; la camiseta del rival
+ const pb=inn($('printB'),3.3,60,.6);$('printB').style.transform+=` rotate(${(1-pb)*2-1}deg)`; fade($('rotB'),3.6); fade($('credB'),3.7);
+ inn($('vA'),T(16)-.05,30,.4); fade($('vAs'),T(16)+.25); fade($('vC'),T(17),.3); inn($('vB'),T(18)-.05,30,.4); fade($('vBs'),T(18)+.25);
+ const pj=inn($('printJ'),T(18)-.1,60,.55);$('printJ').style.transform+=` rotate(${(1-pj)*2+2}deg)`; ['credJ1','credJ2','credJ3'].forEach(i=>fade($(i),T(18)+.2));
+ off(['l2','printB','rotB','credB','vA','vAs','vC','vB','vBs','printJ','credJ1','credJ2','credJ3'],8.6);
+ // C · Massimino (2009) en ficha de prensa; la consigna en la pizarra
+ inn($('mass'),8.95,50,.6); inn($('pressC'),T(22)-.15,40,.5); fade($('credC'),T(23)); fade($('credC2'),T(23));
+ $('nm1').style.opacity=P(t,T(22)-.05,T(22)+.25); $('nm2').style.opacity=P(t,T(23)-.05,T(23)+.25);
+ inn($('board'),T(27)-.1,40,.5); fade($('credC3'),T(27)+.3);
+ $('bG').style.opacity=eo(P(t,T(30)-.05,T(30)+.3)); $('bNe').style.opacity=eo(P(t,T(31),T(31)+.3));
+ $('bNP').style.opacity=eo(P(t,T(33)-.05,T(33)+.3)); draw($('bX'),T(34)+.05,.3);
+ off(['l3a','mass','pressC','credC','credC2','l3b','board','credC3'],14.2);
+ // D · re-hook: el reloj salta de 1.ª a 2.ª en «segunda»; nueve de diez entran
+ inn($('clock'),14.35,40,.45); const sw=P(t,T(38),T(38)+.3);$('p1').style.opacity=1-sw;$('p2').style.opacity=sw;$('p2').style.transform=`translateY(${(1-es(sw))*40}px)`;
+ fade($('hoop'),14.6,.4); fade($('credD'),15.3);
+ SH.forEach((b,i)=>{const t0=15.9+i*.105, q=P(t,t0,t0+.34);
+  let x=450+(i%2?-1:1)*(60+i*14)*(1-q), y=-40+272*es(q);
+  if(i==MISSI){ if(q>=1){const r=P(t,t0+.34,t0+.74);x=450+150*r;y=232-110*Math.sin(Math.PI*r*.9)+60*r} }
+  else if(q>=1){y=232+120*P(t,t0+.34,t0+.6)}
+  b.setAttribute('transform',`translate(${x} ${y})`);
+  b.style.opacity=q<=0?0:(i==MISSI?1-P(t,t0+.6,t0+.8):1-P(t,t0+.45,t0+.6));
+  const lit=i!=MISSI&&q>=1;b.box.setAttribute('fill',lit?'#6AA8FF':'none');b.box.setAttribute('stroke',i==MISSI&&q>=1?'#8f9bb8':lit?'#6AA8FF':'#26335a')});
+ off(['l4','clock','hoop','l4b','credD'],16.95);
+ // E · marcador; las placas giran a 66 y 64
+ fade($('labE'),17.3); const pe=inn($('printE'),17.2,50,.55);$('printE').style.transform+=` rotate(${(1-pe)*-1.5}deg)`;
+ inn($('plA'),17.35,30,.4); inn($('plB'),17.45,30,.4); fade($('credE'),17.9); fade($('credE2'),17.9);
+ num($('sA'),0,66,T(44)-.05,.45); num($('sB'),0,64,T(46)-.05,.45);
+ off(['labE','printE','plA','plB','credE','credE2'],18.9);
+ // F · remate: «NO ES JUGAR.» en ultravioleta (única vez); quieto hasta el fundido
+ inn($('cardF'),19.25,40,.5); fade($('labF'),19.9);
+ $('blk').style.opacity=P(t,22.6,23.1);
+};
+document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>{i.onload=r;i.onerror=r})))).then(()=>{frame(0);window.ready=true});
+</script></body></html>
