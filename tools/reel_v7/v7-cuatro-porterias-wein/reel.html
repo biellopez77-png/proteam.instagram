@@ -4,7 +4,9 @@
      «4 PORTERÍAS», el campo y el balón; las cuatro miniporterías caen en «cuatro porterías». Viajes 0,9 s power2.inOut en las
      pausas, zoom ×0,9, blur ≤ 4 px, sin destellos; cada escena se apaga al empezar el viaje (nada cortado por el borde).
      La voz acaba en 24,44 s; remate entero y quieto de ~24,6 a 25,6 s (cámara parada desde 23,9 s); fundido a negro
-     25,6–26,1 s; outro2 desde 26,1 s. -->
+     25,6–26,1 s; outro2 desde 26,1 s.
+     r2 (Marta B, 28/11): «RECREACIÓN» del campo A a la derecha (no lo pisa el stick), «PLATA OLÍMPICA» a 100 px (acaba antes de x 900),
+     «DFB · ALEMANIA» a 38 px (margen ≥ 20 px) y la foto de los niños entra con «2024». -->
 <style>
 @font-face{font-family:S;src:url(fonts/instrument-serif-latin-400-normal.woff2)}
 @font-face{font-family:SI;src:url(fonts/instrument-serif-latin-400-italic.woff2)}
@@ -55,7 +57,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#02050F}
 <div class="a press" id="pHW" style="left:1740px;top:380px;transform:rotate(2deg)"><small>ENTRENADOR</small>H. WEIN</div>
 <svg class="a" id="medal" width="300" height="420" viewBox="0 0 300 420" style="left:1800px;top:540px;overflow:visible"></svg>
 <div class="a lab" id="lbB" style="left:1745px;top:985px;font-size:19px">ESPAÑA · HOCKEY · MOSCÚ 1980</div>
-<div class="a bold" id="l2b" style="left:1225px;top:1100px;font-size:120px"></div>
+<div class="a bold" id="l2b" style="left:1225px;top:1100px;font-size:100px"></div>
 <div class="a serif" id="l3a" style="left:1225px;top:1270px;font-size:80px"></div>
 <div class="a bold" id="l3b" style="left:1225px;top:1365px;font-size:96px"></div>
 <div class="a bold" id="l3c" style="left:1225px;top:1470px;font-size:96px"></div>
@@ -94,7 +96,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#02050F}
 <div class="a mat" id="mK" style="left:110px;top:4430px;width:660px;transform:rotate(-2deg)"><img src="img/kids_g.jpg"><div class="cap" style="font-size:17px">FOTO ILUSTRATIVA · SANOK (POLONIA), 2016</div></div>
 <div class="a card" id="dfb" style="left:600px;top:4880px;width:400px;height:470px;transform:rotate(3deg)">
   <div class="a lab" style="left:30px;top:28px;color:#5d6888;font-size:16px">FICHA · RECREACIÓN</div>
-  <div class="a" style="left:30px;top:60px;font:800 44px J;letter-spacing:.02em;white-space:nowrap">DFB · ALEMANIA</div>
+  <div class="a" style="left:30px;top:60px;font:800 38px J;letter-spacing:.02em;white-space:nowrap">DFB · ALEMANIA</div>
   <div class="a" style="left:30px;top:114px;font:700 22px J;color:#3b4660;letter-spacing:.06em;white-space:nowrap">SUB-6 Y SUB-7 · 2024/25</div>
   <svg class="a" id="mini" width="340" height="190" viewBox="0 0 340 190" style="left:30px;top:156px"></svg>
   <div class="a" id="stamp" style="left:52px;top:362px;font:800 40px J;color:#636DFF;white-space:nowrap;opacity:0;border:6px solid #636DFF;border-radius:10px;padding:6px 16px;transform:rotate(-5deg)">OBLIGATORIO</div>
@@ -161,7 +163,7 @@ function ball(par,x,y,r){const g=mk('g',{transform:`translate(${x},${y})`},par);
  return g}
 function tok(host,x,y,cls){const d=document.createElement('div');d.className='tok '+cls;d.style.left=x+'px';d.style.top=y+'px';host.appendChild(d);return d}
 // A
-const FA=field($('fA'),1060); const ballA=ball(FA.svg,450,530,34); labIn($('fA'),'RECREACIÓN',44,1018);
+const FA=field($('fA'),1060); const ballA=ball(FA.svg,450,530,34); labIn($('fA'),'RECREACIÓN',740,1018);
 const sk=$('stick'); const stk=mk('g',{},sk);
 mk('path',{d:'M30 260 L330 40 Q372 10 392 46 Q404 70 372 84',fill:'none',stroke:'#E9EEF6','stroke-width':22,'stroke-linecap':'round','stroke-linejoin':'round'},stk);
 mk('path',{d:'M48 247 L120 194',fill:'none',stroke:'#636DFF','stroke-width':24,'stroke-linecap':'round'},stk);
@@ -237,7 +239,7 @@ window.frame=function(tt){t=tt;
  $('quo').style.opacity=P(t,15.0,15.4);
  // F · contador hasta 2024; foto ilustrativa; ficha DFB con sello
  {const p=eo(P(t,FL[3]+.4,FL[3]+.8));$('yr').style.opacity=p;$('yr').style.transform=`scale(${1.12-.12*p})`}
- inn($('mK'),T(49)-.25,40,.5,-2); $('credF').style.opacity=P(t,T(49)+.2,T(49)+.6);
+ inn($('mK'),T(48)+.1,40,.5,-2); $('credF').style.opacity=P(t,T(49)+.2,T(49)+.6);
  {const p=eo(P(t,T(50)-.1,T(50)+.35));$('dfb').style.opacity=p;$('dfb').style.transform=`translateY(${(1-p)*60}px) rotate(3deg)`}
  {const p=eo(P(t,T(54),T(54)+.25));$('stamp').style.opacity=p;$('stamp').style.transform=`rotate(-5deg) scale(${1.5-.5*p})`}
  // G · el campo; en «Diseña» vuelven las porterías y la zona; en «corregirá» las fichas se abren solas
