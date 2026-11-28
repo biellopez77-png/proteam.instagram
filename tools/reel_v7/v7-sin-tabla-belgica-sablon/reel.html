@@ -1,0 +1,221 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- v7 · Sin tabla hasta los catorce (Bélgica, Sablon). Un solo plano sobre la pared; cada cosa que dice la voz se anima en su palabra.
+     Base: tools/reel_v7/wooden/reel.html. Transiciones según agencia/sistema-v7/FORMATO.md: viajes 0,9 s power2.inOut, zoom ×0,9, blur ≤ 4 px, sin destellos. -->
+<style>
+@font-face{font-family:S;src:url(fonts/instrument-serif-latin-400-normal.woff2)}
+@font-face{font-family:SI;src:url(fonts/instrument-serif-latin-400-italic.woff2)}
+@font-face{font-family:J;font-weight:500;src:url(fonts/plus-jakarta-sans-latin-500-normal.woff2)}
+@font-face{font-family:J;font-weight:700;src:url(fonts/plus-jakarta-sans-latin-700-normal.woff2)}
+@font-face{font-family:J;font-weight:800;src:url(fonts/plus-jakarta-sans-latin-800-normal.woff2)}
+@font-face{font-family:J;font-weight:800;font-style:italic;src:url(fonts/plus-jakarta-sans-latin-800-italic.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#02050F}
+#cam{position:absolute;left:0;top:0;width:2600px;height:6400px;transform-origin:0 0;background:#02050F url(wall2.jpg) no-repeat}
+.a{position:absolute}
+.serif{font-family:S;color:#F4F7FB;white-space:nowrap;line-height:1}
+.bold{font-family:J;font-weight:800;color:#F4F7FB;white-space:nowrap;letter-spacing:-.02em;line-height:1}
+.acc{font-family:J;font-weight:800;font-style:italic;color:#6AA8FF}
+.uv{color:#8B5CF6}
+.w{display:inline-block;margin-right:.24em}
+.mat{background:#E9EEF6;padding:20px 20px 64px;border:6px solid #0b0f1a;box-shadow:0 30px 70px rgba(0,0,0,.6)}
+.mat img{display:block;width:100%}
+.mat b{position:absolute;left:0;right:0;bottom:14px;text-align:center;font:800 30px J;letter-spacing:.18em;color:#1b2440}
+.panel{background:#0C1323;border:1px solid #26335a;border-radius:22px;box-shadow:0 40px 90px rgba(0,0,0,.6)}
+.lab{font:800 22px J;letter-spacing:.16em;color:#8f9bb8;white-space:nowrap}
+.cred{font:500 17px J;color:#5d6888;letter-spacing:.04em;white-space:nowrap}
+.sheet{background:#EEF1F5;box-shadow:0 34px 80px rgba(0,0,0,.6);border-radius:4px}
+.sheet .hd{position:absolute;left:44px;right:44px;top:40px;font:800 30px J;letter-spacing:.12em;color:#1b2440}
+.row{position:absolute;left:44px;right:44px;height:64px;border-bottom:2px solid #c9d1de;font:700 30px J;color:#26304d}
+.row span{position:absolute;top:16px}
+.stamp{border:7px solid #6AA8FF;color:#6AA8FF;border-radius:14px;padding:16px 26px;font:800 64px J;letter-spacing:.04em;white-space:nowrap;background:rgba(2,5,15,.55)}
+.tok{position:absolute;width:26px;height:26px;border-radius:50%;background:#26335a;border:3px solid #5d6888;margin:-13px 0 0 -13px}
+.tok.on{background:#6AA8FF;border-color:#B9E0FF;box-shadow:0 0 24px rgba(106,168,255,.8)}
+.bub{position:absolute;font:800 30px J;color:#02050F;background:#B9E0FF;border-radius:20px;padding:4px 14px;white-space:nowrap;transform:translate(22px,-62px)}
+.tape{position:absolute;width:420px;height:74px;border-radius:8px;background:#0C1323;border:3px solid #6AA8FF}
+.tape i{position:absolute;top:18px;width:34px;height:34px;border-radius:50%;border:4px solid #B9E0FF}
+.tape u{position:absolute;left:96px;right:96px;top:14px;height:42px;background:#E9EEF6;border-radius:4px}
+#grain{position:absolute;inset:0;width:1080px;height:1920px;mix-blend-mode:screen;opacity:.10;pointer-events:none;image-rendering:pixelated}
+</style></head><body><div id="cam">
+
+<!-- 1 · La tabla del alevín se borra (cam 540,1000) -->
+<div class="a mat" id="pol1" style="left:520px;top:260px;width:480px;transform:rotate(5deg)"><img src="img/ninos_g.jpg" style="height:250px;object-fit:cover;object-position:50% 40%"></div>
+<div class="a sheet" id="sheet1" style="left:110px;top:420px;width:760px;height:760px">
+ <div class="hd">ALEVÍN · CLASIFICACIÓN</div>
+ <div class="row" style="top:96px;font:800 22px J;color:#6b7690;letter-spacing:.14em;border-bottom:3px solid #1b2440"><span style="left:0">EQUIPO</span><span style="left:330px">J</span><span style="left:400px">G</span><span style="left:470px">E</span><span style="left:540px">P</span><span style="left:600px">PTS</span></div>
+ <div id="rows"></div>
+</div>
+<div class="a stamp" id="stamp1" style="left:150px;top:690px;transform:rotate(-7deg)">SIN CLASIFICACIÓN</div>
+<div class="a serif" id="l1" style="left:0;width:1080px;text-align:center;top:1300px;font-size:80px"></div>
+<div class="a bold" id="l1b" style="left:0;width:1080px;text-align:center;top:1400px;font-size:66px"></div>
+
+<!-- 2 · Euro 2000 en casa: fuera en la primera fase (cam 1700,1000) -->
+<div class="a mat" id="pol2" style="left:1220px;top:330px;width:960px;transform:rotate(-2deg)"><img src="img/estadio_g.jpg" style="height:300px;object-fit:cover"><b>BRUSELAS</b></div>
+<div class="a panel" id="grp" style="left:1300px;top:860px;width:800px;height:520px">
+ <div class="a lab" style="left:44px;top:36px">EURO 2000 · GRUPO</div>
+ <div class="a" style="left:44px;top:92px;width:712px">
+  <div style="position:absolute;left:0;top:0;width:712px;height:84px;border-radius:12px;background:#0f1830;border:2px solid #26335a"></div>
+  <div style="position:absolute;left:0;top:100px;width:712px;height:84px;border-radius:12px;background:#0f1830;border:2px solid #26335a"></div>
+  <div style="position:absolute;left:0;top:200px;width:712px;height:84px;border-radius:12px;background:#0f1830;border:2px solid #26335a"></div>
+  <div style="position:absolute;left:0;top:300px;width:712px;height:84px;border-radius:12px;background:#0f1830;border:2px solid #26335a"></div>
+  <div id="bel" style="position:absolute;left:0;top:0;width:712px;height:84px;border-radius:12px;background:#16213f;border:3px solid #6AA8FF">
+   <span style="position:absolute;left:28px;top:22px;font:800 36px J;color:#F4F7FB;letter-spacing:.02em">BÉLGICA</span>
+   <span id="anf" style="position:absolute;left:230px;top:30px;font:800 24px J;color:#6AA8FF;letter-spacing:.14em">· ANFITRIONA</span>
+   <svg style="position:absolute;left:10px;top:36px" width="692" height="14"><path id="strike" d="M4 7 L688 7" stroke="#B9E0FF" stroke-width="7" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/></svg>
+  </div>
+ </div>
+</div>
+<div class="a bold" id="l2" style="left:1160px;width:1080px;text-align:center;top:1480px;font-size:96px"></div>
+<div class="a serif" id="l2s" style="left:1160px;width:1080px;text-align:center;top:1610px;font-size:62px"></div>
+
+<!-- 3 · 1.500 horas de partidos (cam 540,2650) -->
+<div class="a bold" id="cnt" style="left:0;width:1080px;text-align:center;top:1990px;font-size:210px;letter-spacing:-.04em">0</div>
+<div class="a serif" id="l3" style="left:0;width:1080px;text-align:center;top:2220px;font-size:84px"></div>
+<div class="a" id="tapes" style="left:330px;top:2330px;width:420px;height:760px"></div>
+<div class="a panel" id="ficha3" style="left:150px;top:3100px;width:780px;height:120px">
+ <div class="a lab" style="left:36px;top:26px">ESTUDIO UNIVERSITARIO</div>
+ <div class="a" style="left:36px;top:62px;font:700 28px J;color:#B9E0FF;white-space:nowrap">Lovaina · Gante · Lieja · Louvain-la-Neuve</div>
+</div>
+
+<!-- 4 · 11 contra 11 → 5 · 2×2 · 5×5 · 8×8 (cam 1700,2650) -->
+<div class="a serif" id="l4" style="left:1160px;width:1080px;text-align:center;top:1900px;font-size:70px"></div>
+<div class="a" id="big" style="left:1300px;top:2010px;width:800px;height:1120px">
+ <svg class="a" width="800" height="1120" viewBox="0 0 800 1120" style="left:0;top:0">
+  <rect x="6" y="6" width="788" height="1108" rx="10" fill="#0C1323" stroke="#B9E0FF" stroke-width="5"/>
+  <g fill="none" stroke="#B9E0FF" stroke-width="4" opacity=".75"><line x1="6" y1="560" x2="794" y2="560"/><circle cx="400" cy="560" r="96"/><rect x="200" y="6" width="400" height="170"/><rect x="200" y="944" width="400" height="170"/></g>
+ </svg>
+ <div id="toks" class="a" style="left:0;top:0;width:800px;height:1120px"></div>
+</div>
+<div class="a bold" id="l4b" style="left:1160px;width:1080px;text-align:center;top:3170px;font-size:62px"></div>
+<div class="a" id="smalls" style="left:1240px;top:2010px;width:960px;height:1300px"></div>
+
+<!-- 6 · Sin tabla hasta los 14 (cam 540,4150) -->
+<div class="a serif" id="l6" style="left:0;width:1080px;text-align:center;top:3470px;font-size:84px"></div>
+<div class="a sheet" id="sheet6" style="left:170px;top:3600px;width:740px;height:720px">
+ <div class="hd">ALEVÍN · CLASIFICACIÓN</div>
+ <div class="row" style="top:96px;font:800 22px J;color:#6b7690;letter-spacing:.14em;border-bottom:3px solid #1b2440"><span style="left:0">EQUIPO</span><span style="left:320px">J</span><span style="left:390px">G</span><span style="left:460px">E</span><span style="left:530px">P</span><span style="left:590px">PTS</span></div>
+ <div id="typed" class="a" style="left:0;width:740px;text-align:center;top:400px;font:400 54px 'Courier New',monospace;color:#1b2440;letter-spacing:.06em;white-space:nowrap"></div>
+ <svg id="pin" class="a" style="left:338px;top:-30px" width="64" height="80" viewBox="0 0 64 80"><ellipse cx="32" cy="60" rx="14" ry="5" fill="rgba(0,0,0,.35)"/><circle cx="32" cy="26" r="22" fill="#6AA8FF" stroke="#0b0f1a" stroke-width="3"/><circle cx="25" cy="19" r="6" fill="#B9E0FF"/></svg>
+</div>
+<div class="a bold" id="l6b" style="left:0;width:1080px;text-align:center;top:4420px;font-size:120px"></div>
+
+<!-- 7 · 2015, número uno (cam 1750,4150) -->
+<div class="a serif" id="l7" style="left:1210px;width:1080px;text-align:center;top:3330px;font-size:84px"></div>
+<div class="a" id="clip" style="left:1260px;top:3460px;width:980px;padding:22px 22px 18px;background:#E3E6EA;box-shadow:0 34px 80px rgba(0,0,0,.6);transform:rotate(1.5deg)">
+ <div style="font:400 44px S;color:#1b2440;border-bottom:3px solid #1b2440;padding-bottom:8px;margin-bottom:14px;white-space:nowrap">Bélgica · ranking FIFA</div>
+ <img src="img/belgica_g.jpg" style="display:block;width:936px">
+ <div style="font:500 20px J;color:#4b5570;margin-top:10px;letter-spacing:.04em">foto: Mundial 2018</div>
+</div>
+<div class="a stamp" id="stamp7" style="left:1640px;top:4120px;font-size:50px;transform:rotate(-9deg)">Nº 1 FIFA · NOV. 2015</div>
+<div class="a bold" id="l7b" style="left:1210px;width:1080px;text-align:center;top:4420px;font-size:104px"></div>
+
+<!-- 8 · Remate (cam 1100,5480) -->
+<div class="a sheet" id="sheet8" style="left:640px;top:4760px;width:380px;height:400px;transform:rotate(-3deg)">
+ <div class="hd" style="left:28px;top:26px;font-size:20px">ALEVÍN · CLASIFICACIÓN</div>
+ <div style="position:absolute;left:28px;right:28px;top:66px;border-bottom:3px solid #1b2440"></div>
+</div>
+<div class="a" id="tok8" style="left:1180px;top:4760px;width:420px;height:400px">
+ <div class="a panel" style="left:0;top:0;width:420px;height:400px"></div>
+ <div class="tok on" style="left:210px;top:220px;width:60px;height:60px;margin:-30px 0 0 -30px"></div>
+ <div class="bub" id="bub8" style="left:210px;top:220px;font-size:40px;transform:translate(40px,-96px)">0</div>
+ <div class="a lab" style="left:0;width:420px;text-align:center;top:330px">TOQUES</div>
+</div>
+<div class="a serif" id="l8" style="left:560px;width:1080px;text-align:center;top:5330px;font-size:86px"></div>
+<div class="a bold" id="l8b" style="left:560px;width:1080px;text-align:center;top:5450px;font-size:100px"></div>
+<div class="a cred" id="cred8" style="left:560px;width:1080px;text-align:center;top:6150px;white-space:normal;line-height:1.5;padding:0 80px">Fotos: Wilfredor (CC0), Antonio Zugaldia (CC BY 2.0) y Эдгар Брещанов (CC BY-SA 3.0), modificadas, vía Wikimedia Commons. Tabla, campos, fichas y cintas: recreación.</div>
+
+</div>
+<canvas id="grain" width="360" height="640"></canvas>
+<script src="gsap.min.js"></script>
+<script src="words.js"></script>
+<script>
+const $=i=>document.getElementById(i), cl=x=>Math.min(1,Math.max(0,x)), P=(t,a,b)=>cl((t-a)/(b-a)), eo=x=>1-Math.pow(1-x,3), es=x=>x*x*(3-2*x);
+const W=window.WORDS, T=k=>W[k][1];
+// texto en pantalla de cada palabra (los números, en cifra)
+const TXT={57:'El',10:'2000',21:'1.500',28:'11',30:'11',37:'2×2',40:'5×5',43:'8×8',50:'14',52:'2015,',53:'Nº',54:'1',2:'de'};
+const L=[];
+function line(id,ks,acc=[],o={}){const el=$(id);for(const k of ks){const s=document.createElement('span');s.className='w'+(acc.includes(k)?(o.uv?' acc uv':' acc'):'');let x=TXT[k]??W[k][0];if(o.up)x=x.toUpperCase();if(o.p&&o.p[k])x+=o.p[k];s.textContent=x;el.appendChild(s);L.push([s,Math.max(T(k),o.min||0)])}}
+line('l1',[0,1,2,3]); line('l1b',[4,5,6,7,8],[8],{p:{8:'.'}});
+line('l2',[9,10],[10],{up:1}); line('l2s',[11,12,13,14,15,16,17,18,19],[],{p:{19:'.'}});
+line('l3',[23,24,25],[],{p:{25:'.'}});
+line('l4',[26,27,28,29,30],[],{p:{30:','},min:11.2});
+line('l4b',[33,34,35,36],[36],{up:1});
+line('l6',[46,47],[],{min:18.75}); line('l6b',[48,49,50],[50],{up:1,p:{50:'.'}});
+line('l7',[51,52],[],{min:20.5}); line('l7b',[53,54,55,56],[54],{up:1});
+line('l8',[57,58,59,60],[],{p:{60:';'}}); line('l8b',[61,62,63],[62,63],{up:1,uv:1,p:{62:',',63:'.'}});
+// ----- cámara: un solo plano -----
+const cam={cx:540,cy:1000,z:1.0}, tl=gsap.timeline({paused:true});
+const fly=(t,cx,cy,z,d=.9)=>{tl.to(cam,{cx,cy,duration:d,ease:'power2.inOut'},t);tl.to(cam,{keyframes:[{z:z*0.9,duration:d*.5,ease:'sine.out'},{z,duration:d*.5,ease:'sine.inOut'}]},t)};
+tl.set(cam,{cx:540,cy:1000,z:1.0},0).to(cam,{z:1.05,cy:1020,duration:3.1,ease:'sine.out'},0);
+fly(3.18,1700,1000,1.0); tl.to(cam,{z:1.04,cy:1030,duration:3.6,ease:'sine.out'},4.08);
+fly(7.72,540,2650,1.0); tl.to(cam,{z:1.04,duration:2.2,ease:'sine.out'},8.62);
+fly(10.64,1700,2650,1.0); tl.to(cam,{z:1.06,duration:3.0,ease:'sine.out'},11.54);
+tl.to(cam,{z:1.0,cy:2660,duration:1.0,ease:'sine.inOut'},14.5); tl.to(cam,{z:1.03,duration:2.4,ease:'sine.out'},15.5);
+fly(18.06,540,4200,1.0); tl.to(cam,{z:1.04,duration:.9,ease:'sine.out'},18.96);
+fly(19.92,1750,4200,1.0); tl.to(cam,{z:1.04,duration:1.8,ease:'sine.out'},20.82);
+fly(22.66,1100,5480,1.0); tl.to(cam,{z:1.03,duration:1.4,ease:'sine.out'},23.56);
+// ----- 1 · filas de la tabla -----
+const ROWS=[['EQUIPO A',7,6,1,0,19],['EQUIPO B',7,5,1,1,16],['EQUIPO C',7,4,2,1,14],['EQUIPO D',7,3,2,2,11],['EQUIPO E',7,2,3,2,9],['EQUIPO F',7,2,1,4,7],['EQUIPO G',7,1,1,5,4],['EQUIPO H',7,0,1,6,1]];
+const rowEls=ROWS.map((r,i)=>{const d=document.createElement('div');d.className='row';d.style.top=(166+i*66)+'px';d.innerHTML=`<span style="left:0">${r[0]}</span>`+[330,400,470,540,600].map((x,j)=>`<span style="left:${x}px">${r[j+1]}</span>`).join('')+'<i style="position:absolute;left:-10px;top:4px;height:56px;width:0;background:#EEF1F5"></i>';$('rows').appendChild(d);return d});
+// ----- 3 · cintas -----
+const tapes=[];for(let i=0;i<9;i++){const d=document.createElement('div');d.className='tape';d.style.left=((i%2)*14-7)+'px';d.style.top=(680-i*82)+'px';d.innerHTML='<i style="left:30px"></i><i style="right:30px"></i><u></u>';$('tapes').appendChild(d);tapes.push(d)}
+// ----- 4 · 22 fichas -----
+const R=(()=>{let s=7;return()=>(s=(s*16807)%2147483647)/2147483647})();
+const big=[];for(let side=0;side<2;side++){const ys=side?[1040,880,720,600]:[80,240,400,520];const xs=[[400],[130,300,500,670],[160,330,470,640],[250,550]];for(let r=0;r<4;r++)for(const x of xs[r]){big.push([x,ys[r]])}}
+const toks=big.map(([x,y],i)=>{const d=document.createElement('div');d.className='tok';d.style.left=x+'px';d.style.top=y+'px';$('toks').appendChild(d);return d});
+const LIT=17; toks[LIT].className='tok on';
+const bub=document.createElement('div');bub.className='bub';bub.style.left=big[LIT][0]+'px';bub.style.top=big[LIT][1]+'px';$('toks').appendChild(bub);
+// ----- 5 · campos pequeños en escalera -----
+const SM=[{x:20,y:20,w:360,h:250,n:2,lab:'2×2',k:37},{x:20,y:360,w:520,h:350,n:5,lab:'5×5',k:40},{x:20,y:800,w:700,h:460,n:8,lab:'8×8',k:43}];
+const smEls=SM.map(s=>{const d=document.createElement('div');d.className='a';d.style.cssText=`left:${s.x}px;top:${s.y}px;width:${s.w+260}px;height:${s.h}px`;
+ let h=`<svg class="a" width="${s.w}" height="${s.h}" style="left:0;top:0"><rect x="4" y="4" width="${s.w-8}" height="${s.h-8}" rx="8" fill="#0C1323" stroke="#B9E0FF" stroke-width="4"/><line x1="${s.w/2}" y1="4" x2="${s.w/2}" y2="${s.h-4}" stroke="#B9E0FF" stroke-width="3" opacity=".7"/><rect x="0" y="${s.h/2-s.h*.14}" width="12" height="${s.h*.28}" fill="#B9E0FF"/><rect x="${s.w-12}" y="${s.h/2-s.h*.14}" width="12" height="${s.h*.28}" fill="#B9E0FF"/></svg>`;
+ const pts=[];for(let side=0;side<2;side++)for(let j=0;j<s.n;j++){const cols=s.n<=2?1:2;const c=j%cols,r=Math.floor(j/cols),rows=Math.ceil(s.n/cols);const x=side?s.w*(.58+.3*(c+.5)/cols):s.w*(.12+.3*(c+.5)/cols);const y=s.h*(.12+.76*(r+.5)/rows);pts.push([x,y])}
+ pts.forEach(([x,y],i)=>{h+=`<div class="tok${i==0?' on':''}" style="left:${x}px;top:${y}px"></div>`});
+ h+=`<div class="bub" style="left:${pts[0][0]}px;top:${pts[0][1]}px">0</div>`;
+ h+=`<div class="a bold" style="left:${s.w+40}px;top:${s.h/2-48}px;font-size:96px"><span class="acc">${s.lab}</span></div>`;
+ d.innerHTML=h;$('smalls').appendChild(d);return d});
+// grano
+const g=$('grain').getContext('2d'),gi=g.createImageData(360,640);let sd=1;const RR=()=>(sd=(sd*16807)%2147483647)/2147483647;
+function camAt(t){tl.seek(t,false);return [cam.cx,cam.cy,cam.z]}
+let t=0;
+const inn=(el,t0,dy=40,d=.5,rot='')=>{const p=eo(P(t,t0,t0+d));el.style.opacity=p;el.style.transform=`translateY(${(1-p)*dy}px) ${rot}`;return p};
+window.frame=function(tt){t=tt;
+ sd=1+Math.floor(t*30)*7919;const dd=gi.data;for(let i=0;i<dd.length;i+=4){const v=RR()*255;dd[i]=v*.8;dd[i+1]=v*.85;dd[i+2]=v;dd[i+3]=255}g.putImageData(gi,0,0);
+ const p0=camAt(Math.max(0,t-1/30)),p1=camAt(t),sp=Math.hypot(p1[0]-p0[0],p1[1]-p0[1]);
+ $('cam').style.transform=`translate(540px,960px) scale(${p1[2]}) translate(${-p1[0]}px,${-p1[1]}px)`;
+ $('cam').style.filter=sp>14?`blur(${Math.min(4,(sp-14)/30)}px)`:'none';
+ for(const [s,t0] of L){const p=eo(P(t,t0-.04,t0+.32));s.style.opacity=p;s.style.transform=`translateX(${(1-p)*28}px)`;s.style.filter=`blur(${(1-p)*6}px)`}
+ // 1 · la tabla ya está en el primer fotograma; en «dejó de publicar» las filas se borran de arriba abajo
+ rowEls.forEach((r,i)=>{const t0=T(1)+.05+i*.26;const q=es(P(t,t0,t0+.3));r.style.clipPath=`inset(0 0 0 ${q*100}%)`});
+ const ps=P(t,T(5),T(5)+.22);$('stamp1').style.opacity=ps>0?1:0;$('stamp1').style.transform=`rotate(-7deg) scale(${1.25-.25*eo(ps)})`;
+ // 2
+ inn($('pol2'),3.7,50,.6,'rotate(-2deg)'); inn($('grp'),T(9)-.1,40,.5);
+ const mv=es(P(t,T(15),T(15)+.55));$('bel').style.top=(mv*200)+'px';
+ $('anf').style.opacity=P(t,T(13)-.1,T(13)+.2);
+ $('strike').setAttribute('stroke-dashoffset',100-100*eo(P(t,T(19),T(19)+.35)));
+ // 3 · cintas que se apilan y contador hasta 1.500
+ inn($('ficha3'),8.4,30,.5);
+ tapes.forEach((d,i)=>{const t0=T(20)+i*.16;const q=eo(P(t,t0,t0+.25));d.style.opacity=q;d.style.transform=`translateY(${(1-q)*-60}px)`});
+ const cq=es(P(t,T(21),T(23)+.25));$('cnt').textContent=Math.round(cq*1500).toLocaleString('es-ES').replace(/ |,/g,'.');$('cnt').style.opacity=P(t,8.3,8.6);
+ if(cq>=1&&$('cnt').textContent.indexOf('.')<0)$('cnt').textContent='1.500';
+ // 4 · once contra once: una ficha encendida y su contador se queda en 2
+ const bin=inn($('big'),11.0,40,.55); const out5=es(P(t,T(37)-.25,T(37)+.15));
+ $('big').style.opacity=bin*(1-out5);
+ const n4=t>=T(36)?2:t>=T(34)?1:0;bub.textContent=n4;bub.style.opacity=P(t,T(33)-.2,T(33));
+ toks.forEach((d,i)=>{d.style.opacity=eo(P(t,11.0+i*.03,11.3+i*.03))});
+ $('l4').style.opacity=1-out5; $('l4b').style.opacity=1-out5;
+ // 5 · escalera de campos pequeños: la ficha toca y toca
+ smEls.forEach((d,i)=>{const s=SM[i];const q=eo(P(t,T(s.k)-.08,T(s.k)+.32));d.style.opacity=q;d.style.transform=`translateY(${(1-q)*36}px) scale(${.94+.06*q})`;
+  const n=Math.max(0,Math.floor((Math.min(t,25.0)-T(s.k)-.2)/.32)+1);d.querySelector('.bub').textContent=q>0?n:0});
+ // 6
+ inn($('sheet6'),18.7,40,.55); const pin=P(t,T(47)-.05,T(47)+.2);$('pin').style.transform=`translateY(${(1-eo(pin))*-40}px)`;$('pin').style.opacity=pin;
+ const TY='HASTA SUB-14';const nt=Math.floor(cl((t-T(48))/.55)*TY.length);$('typed').textContent=TY.slice(0,nt);
+ // 7
+ inn($('clip'),20.55,50,.6,'rotate(1.5deg)');
+ const s7=P(t,T(54)-.05,T(54)+.2);$('stamp7').style.opacity=s7>0?1:0;$('stamp7').style.transform=`rotate(-9deg) scale(${1.3-.3*eo(s7)})`;
+ // 8 · la tabla en blanco a un lado; el jugador, al otro, sigue tocando (se para a 25 s: remate quieto)
+ inn($('sheet8'),23.0,40,.6,'rotate(-3deg)'); inn($('tok8'),23.15,40,.6);
+ $('bub8').textContent=Math.max(0,Math.floor((Math.min(t,25.0)-23.2)/.3)+1);
+ $('cred8').style.opacity=P(t,24.0,24.4);
+};
+document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>{i.onload=r;i.onerror=r})))).then(()=>{frame(0);window.ready=true});
+</script></body></html>
