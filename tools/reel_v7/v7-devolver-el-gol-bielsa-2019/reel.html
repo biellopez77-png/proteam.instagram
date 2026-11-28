@@ -1,0 +1,274 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- v7 · «Devolver el gol» (Bielsa, Leeds–Aston Villa, 28/04/2019). Base: v7-alero-base-nelson-pressey / wooden.
+     Un solo plano sobre la pared; cada cosa que dice la voz se anima en su palabra. Gancho: el primer fotograma ya tiene
+     «DEJAR MARCAR», la pizarra con las once fichas blancas y a Bielsa; en «apartarse» las fichas se abren y dejan el pasillo.
+     Viajes 0,9 s power2.inOut en las pausas, zoom ×0,9, blur ≤ 4 px, sin destellos; cada escena se apaga al empezar su viaje.
+     La voz acaba en 24,90 s; remate «SI VALE» entero y quieto de ~25,0 a 26,1 s (cámara parada desde 24,85 s);
+     fundido a negro 26,1–26,6 s; outro2 desde 26,6 s. -->
+<style>
+@font-face{font-family:S;src:url(fonts/instrument-serif-latin-400-normal.woff2)}
+@font-face{font-family:SI;src:url(fonts/instrument-serif-latin-400-italic.woff2)}
+@font-face{font-family:J;font-weight:500;src:url(fonts/plus-jakarta-sans-latin-500-normal.woff2)}
+@font-face{font-family:J;font-weight:700;src:url(fonts/plus-jakarta-sans-latin-700-normal.woff2)}
+@font-face{font-family:J;font-weight:800;src:url(fonts/plus-jakarta-sans-latin-800-normal.woff2)}
+@font-face{font-family:J;font-weight:800;font-style:italic;src:url(fonts/plus-jakarta-sans-latin-800-italic.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#02050F}
+#cam{position:absolute;left:0;top:0;width:2600px;height:6400px;transform-origin:0 0;background:url(wall2.jpg)}
+.a{position:absolute}
+.sc{position:absolute;left:0;top:0}
+.serif{font-family:S;color:#F4F7FB;white-space:nowrap;line-height:1}
+.bold{font-family:J;font-weight:800;color:#F4F7FB;white-space:nowrap;letter-spacing:-.02em;line-height:1}
+.acc{font-family:J;font-weight:800;font-style:italic;color:#6AA8FF}
+.w{display:inline-block;margin-right:.24em}
+.mat{background:#E9EEF6;padding:16px 16px 54px;border:5px solid #0b0f1a;box-shadow:0 30px 70px rgba(0,0,0,.6)}
+.mat img{display:block;width:100%}
+.mat .cap{position:absolute;left:20px;bottom:15px;font:700 19px J;color:#3b4660;letter-spacing:.08em;white-space:nowrap}
+.panel{background:#0C1323;border:1px solid #26335a;border-radius:22px;box-shadow:0 40px 90px rgba(0,0,0,.6)}
+.press{background:#E9EEF6;border-radius:6px;padding:14px 22px;box-shadow:0 20px 40px rgba(0,0,0,.5);font:800 34px J;color:#0b0f1a;letter-spacing:.06em;white-space:nowrap}
+.press small{display:block;font:700 18px J;color:#5d6888;letter-spacing:.14em;margin-bottom:6px}
+.lab{font:800 22px J;letter-spacing:.16em;color:#8f9bb8;white-space:nowrap}
+.cred{font:500 18px J;color:#7d88a6;letter-spacing:.04em;white-space:nowrap}
+.card{background:#E9EEF6;border-radius:8px;box-shadow:0 40px 80px rgba(0,0,0,.65);color:#0b0f1a}
+.sb{background:#070b16;border:3px solid #26335a;border-radius:18px;box-shadow:0 30px 70px rgba(0,0,0,.6)}
+.sb .tm{position:absolute;font:800 34px J;color:#B9E0FF;letter-spacing:.12em;white-space:nowrap}
+.pl{position:absolute;background:#0f1830;border:2px solid #26335a;border-radius:10px;color:#F4F7FB;font:800 J;text-align:center;perspective:600px}
+.pl b{position:absolute;inset:0;display:block;font-family:J;font-weight:800;color:#F4F7FB;backface-visibility:hidden;transform-origin:50% 50%}
+#grain{position:absolute;inset:0;width:1080px;height:1920px;mix-blend-mode:screen;opacity:.10;pointer-events:none;image-rendering:pixelated}
+#black{position:absolute;inset:0;background:#000;opacity:0}
+</style></head><body><div id="cam">
+
+<!-- A · GANCHO · Bielsa mandó a sus jugadores apartarse y dejar marcar al rival -->
+<div class="sc" id="sA">
+<div class="a bold" style="left:90px;top:120px;font-size:112px">DEJAR <span class="acc">MARCAR</span></div>
+<div class="a panel" id="fA" style="left:90px;top:290px;width:900px;height:760px"></div>
+<img class="a" id="bA" src="img/bielsa_g.png" style="-webkit-mask-image:linear-gradient(#000 62%,transparent 92%);left:40px;top:1060px;width:420px;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))">
+<div class="a press" id="pA" style="left:500px;top:1110px;transform:rotate(2deg)"><small>ENTRENADOR</small>M. BIELSA</div>
+<div class="a serif" id="l1" style="left:504px;top:1270px;font-size:92px"></div>
+<div class="a cred" id="credA" style="left:504px;top:1400px">Foto: Newell's Old Boys · CC BY 3.0</div>
+</div>
+
+<!-- B · Leeds contra Aston Villa, abril de 2019 -->
+<div class="sc" id="sB">
+<div class="a bold" id="l2a" style="left:1230px;top:150px;font-size:120px"></div>
+<div class="a serif" id="l2b" style="left:1236px;top:292px;font-size:72px"></div>
+<div class="a bold" id="l2c" style="left:1230px;top:380px;font-size:108px"></div>
+<div class="a mat" id="mE" style="left:1240px;top:560px;width:800px"><img src="img/elland_g.jpg" style="height:445px;object-fit:cover"><div class="cap">ELLAND ROAD · LEEDS</div></div>
+<div class="a cred" id="credB" style="left:1244px;top:1100px">Foto: Lufc83 (2022) · CC BY-SA 4.0</div>
+<div class="a card" id="cal" style="left:1580px;top:1150px;width:420px;height:290px">
+  <div class="a" id="calH" style="left:0;top:0;width:420px;height:78px;background:#636DFF;border-radius:8px 8px 0 0;font:800 40px J;color:#F4F7FB;letter-spacing:.2em;text-align:center;padding-top:18px">ABRIL</div>
+  <div class="a" id="calY" style="left:0;width:420px;text-align:center;top:100px;font:800 140px J;letter-spacing:-.03em;color:#0b0f1a">2019</div>
+</div>
+</div>
+
+<!-- C · Un delantero del Villa estaba en el suelo, lesionado. Leeds siguió y marcó -->
+<div class="sc" id="sC">
+<div class="a serif" id="l3a" style="left:94px;top:2030px;font-size:74px"></div>
+<div class="a bold" id="l3b" style="left:90px;top:2120px;font-size:112px"></div>
+<div class="a panel" id="fC" style="left:90px;top:2270px;width:900px;height:760px"></div>
+<div class="a sb" id="sbC" style="left:190px;top:3080px;width:700px;height:190px">
+  <div class="tm" style="left:36px;top:76px">LEEDS</div>
+  <div class="pl" id="pc1" style="left:220px;top:28px;width:110px;height:134px"><b id="pc1a" style="font-size:100px;line-height:134px">0</b></div>
+  <div class="tm" style="left:338px;top:62px;font-size:50px;color:#5d6888">·</div>
+  <div class="pl" style="left:370px;top:28px;width:110px;height:134px"><b style="font-size:100px;line-height:134px">0</b></div>
+  <div class="tm" style="left:510px;top:76px">VILLA</div>
+</div>
+</div>
+
+<!-- D · RE-HOOK · Pero Bielsa quiso devolverlo -->
+<div class="sc" id="sD">
+<div class="a serif" id="l4a" style="left:1232px;top:2010px;font-size:82px"></div>
+<div class="a bold" id="l4b" style="left:1228px;top:2112px;font-size:118px"></div>
+<div class="a sb" id="sbD" style="left:1220px;top:2320px;width:960px;height:300px">
+  <div class="tm" style="left:40px;top:128px;font-size:40px">LEEDS</div>
+  <div class="pl" style="left:236px;top:40px;width:170px;height:220px"><b style="font-size:170px;line-height:220px">1</b></div>
+  <div class="tm" style="left:420px;top:100px;font-size:70px;color:#5d6888">·</div>
+  <div class="pl" id="pd2" style="left:470px;top:40px;width:170px;height:220px">
+    <b id="pd2b" style="font-size:170px;line-height:220px;color:#6AA8FF;opacity:0">1</b>
+    <b id="pd2f" style="font-size:170px;line-height:220px;background:#0f1830;border-radius:10px">0</b></div>
+  <div class="tm" style="left:676px;top:128px;font-size:40px">VILLA</div>
+</div>
+<div class="a lab" id="rD" style="left:1226px;top:2640px;font-size:17px;color:#5d6888">MARCADOR · RECREACIÓN</div>
+<div class="a press" id="pD" style="left:1240px;top:2800px;transform:rotate(-2deg)"><small>ENTRENADOR</small>M. BIELSA</div>
+<img class="a" id="bD" src="img/bielsa_g.png" style="-webkit-mask-image:linear-gradient(#000 62%,transparent 92%);left:1690px;top:2700px;width:480px;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))">
+<div class="a cred" id="credD" style="left:1244px;top:2950px">Foto: Newell's Old Boys · CC BY 3.0</div>
+</div>
+
+<!-- E · Adomah salió del centro hasta la portería vacía. Solo Jansson intentó pararle -->
+<div class="sc" id="sE">
+<div class="a bold" id="l5" style="left:90px;top:3950px;font-size:106px"></div>
+<div class="a panel" id="fE" style="left:90px;top:4100px;width:900px;height:640px"></div>
+<img class="a" id="aE" src="img/adomah_g.png" style="left:100px;top:4770px;height:540px;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))">
+<div class="a press" id="pE" style="left:330px;top:4800px;transform:rotate(-2deg);font-size:30px"><small>ASTON VILLA</small>A. ADOMAH</div>
+<div class="a bold" id="l5b" style="left:334px;top:4990px;font-size:96px"></div>
+<div class="a bold" id="l5c" style="left:334px;top:5096px;font-size:96px"></div>
+<div class="a mat" id="mJ" style="left:650px;top:4790px;width:330px"><img src="img/jansson_g.jpg"><div class="cap" style="font-size:16px">PONTUS JANSSON</div></div>
+<div class="a cred" id="credE" style="left:104px;top:5330px">Fotos: Ben Sutherland · CC0 · Jakob Persson · CC BY 2.0</div>
+</div>
+
+<!-- F · Ese empate les cerró el ascenso directo... -->
+<div class="sc" id="sF">
+<div class="a serif" id="l6a" style="left:1232px;top:3990px;font-size:82px"></div>
+<div class="a panel" id="fF" style="left:1250px;top:4110px;width:900px;height:780px"></div>
+<div class="a bold" id="l6b" style="left:1228px;top:4950px;font-size:112px"></div>
+<div class="a bold" id="l6c" style="left:1228px;top:5072px;font-size:112px"></div>
+</div>
+
+<!-- G · REMATE · El árbitro da el gol. Tú decides si vale. -->
+<div class="sc" id="sG">
+<div class="a serif" id="l7a" style="left:560px;width:1080px;text-align:center;top:4740px;font-size:86px"></div>
+<div class="a bold" id="l7b" style="left:560px;width:1080px;text-align:center;top:4850px;font-size:190px"></div>
+<svg class="a" id="wh" width="190" height="130" viewBox="0 0 190 130" style="left:1400px;top:4900px;overflow:visible"></svg>
+<div class="a serif" id="l7c" style="left:560px;width:1080px;text-align:center;top:5120px;font-size:104px"></div>
+<div class="a bold" id="l7d" style="left:560px;width:1080px;text-align:center;top:5240px;font-size:172px"></div>
+</div>
+
+</div>
+<canvas id="grain" width="360" height="640"></canvas>
+<div id="black"></div>
+<script src="gsap.min.js"></script>
+<script src="words.js"></script>
+<script>
+const $=i=>document.getElementById(i), cl=x=>Math.min(1,Math.max(0,x)), P=(t,a,b)=>cl((t-a)/(b-a)), eo=x=>1-Math.pow(1-x,3), es=x=>x*x*(3-2*x), lerp=(a,b,k)=>a+(b-a)*k;
+const W=window.WORDS, T=k=>W[k][1], E=k=>W[k][2], OUT=26.1;
+const L=[];
+function line(id,ks,acc=[],txt={}){const el=$(id);for(const k of ks){const s=document.createElement('span');s.className='w'+(acc.includes(k)?' acc':'');s.textContent=txt[k]!==undefined?txt[k]:W[k][0];el.appendChild(s);L.push([s,T(k),id])}}
+line('l1',[9,10],[],{10:'rival.'});
+line('l2a',[11],[],{11:'LEEDS'}); line('l2b',[12]); line('l2c',[13,14],[14],{13:'ASTON',14:'VILLA'});
+line('l3a',[18,19,20,21]); line('l3b',[23,24,25],[25],{23:'EN',24:'EL',25:'SUELO'});
+line('l4a',[31,32,33]); line('l4b',[34],[34],{34:'DEVOLVERLO'});
+line('l5',[41,42],[42],{41:'PUERTA',42:'VACÍA'}); line('l5b',[43],[],{43:'SOLO'}); line('l5c',[44],[44],{44:'UNO'});
+line('l6a',[47,48,49,50]); line('l6b',[52],[],{52:'ASCENSO'}); line('l6c',[53],[53],{53:'DIRECTO'});
+line('l7a',[54,55,56,57]); line('l7b',[58],[],{58:'GOL.'}); line('l7c',[59,60]); line('l7d',[61,62],[],{61:'SI',62:'VALE.'});
+for(const s of $('l7d').children)s.style.color='#8B5CF6';
+// ----- cámara: un solo plano -----
+const cam={cx:540,cy:960,z:1.0}, tl=gsap.timeline({paused:true});
+const fly=(t,cx,cy,z,d=.9)=>{tl.to(cam,{cx,cy,duration:d,ease:'power2.inOut'},t);tl.to(cam,{keyframes:[{z:z*0.9,duration:d*.5,ease:'sine.out'},{z,duration:d*.5,ease:'sine.inOut'}]},t)};
+const FL=[3.6,7.0,12.45,14.45,19.2,21.95];
+tl.set(cam,{cx:540,cy:960,z:1.0},0).to(cam,{z:1.03,cy:950,duration:3.5,ease:'sine.out'},0);
+fly(FL[0],1700,960,1.0); tl.to(cam,{z:1.03,duration:2.4,ease:'sine.out'},FL[0]+.9);
+fly(FL[1],540,2880,1.0); tl.to(cam,{z:1.03,cy:2890,duration:4.4,ease:'sine.inOut'},FL[1]+.9);
+fly(FL[2],1700,2880,1.0); tl.to(cam,{z:1.04,duration:1.0,ease:'sine.out'},FL[2]+.9);
+fly(FL[3],540,4800,1.0); tl.to(cam,{z:1.03,duration:3.7,ease:'sine.out'},FL[3]+.9);
+fly(FL[4],1700,4800,1.0); tl.to(cam,{z:1.03,duration:1.75,ease:'sine.out'},FL[4]+.9);
+fly(FL[5],1100,5440,1.0); tl.to(cam,{z:1.03,duration:2.0,ease:'sine.inOut'},FL[5]+.9);   // quieta desde 24,85 s
+// ----- dibujos -----
+const NS='http://www.w3.org/2000/svg', mk=(tag,at,par)=>{const e=document.createElementNS(NS,tag);for(const k in at)e.setAttribute(k,at[k]);par.appendChild(e);return e};
+const labIn=(host,txt,x,y)=>{const lb=document.createElement('div');lb.className='a lab';lb.style.cssText=`left:${x}px;top:${y}px;font-size:17px;color:#5d6888`;lb.textContent=txt;host.appendChild(lb);return lb};
+// campo en planta (vertical): portería arriba; con medio campo abajo si mid
+function pitch(host,w,h,y1,mid){const svg=mk('svg',{width:w,height:h,viewBox:`0 0 ${w} ${h}`,style:'position:absolute;left:0;top:0;overflow:visible'},host);
+ const x0=60,x1=w-60,y0=90,cx=w/2,st={fill:'none',stroke:'#B9E0FF','stroke-width':4,opacity:.7};
+ mk('path',Object.assign({d:`M${x0} ${y1} V${y0} H${x1} V${y1}`},st),svg);
+ mk('rect',Object.assign({x:cx-220,y:y0,width:440,height:200},st),svg);
+ mk('rect',Object.assign({x:cx-110,y:y0,width:220,height:70},st),svg);
+ mk('path',Object.assign({d:`M${cx-80} ${y0+200} A100 100 0 0 0 ${cx+80} ${y0+200}`},st),svg);
+ if(mid){mk('path',Object.assign({d:`M${x0} ${y1} H${x1}`},st),svg);mk('path',Object.assign({d:`M${cx-95} ${y1} A95 95 0 0 1 ${cx+95} ${y1}`},st),svg);mk('circle',{cx,cy:y1,r:6,fill:'#B9E0FF',opacity:.7},svg)}
+ const net=mk('g',{},svg); mk('rect',{x:cx-62,y:y0-44,width:124,height:44,fill:'none',stroke:'#E9EEF6','stroke-width':5},net);
+ for(let i=1;i<6;i++)mk('path',{d:`M${cx-62+i*20.6} ${y0-44} V${y0}`,stroke:'#E9EEF6','stroke-width':1.5,opacity:.5},net);
+ for(let i=1;i<3;i++)mk('path',{d:`M${cx-62} ${y0-44+i*14.6} H${cx+62}`,stroke:'#E9EEF6','stroke-width':1.5,opacity:.5},net);
+ return {svg,net,cx,y0}}
+function tok(svg,x,y,blue){const g=mk('g',{transform:`translate(${x} ${y})`},svg);
+ const c=mk('circle',{r:28,fill:blue?'#636DFF':'#E9EEF6',stroke:blue?'#B9E0FF':'#8f9bb8','stroke-width':5},g);
+ return {g,c,x,y}}
+const mv=(k,x,y,s=1)=>k.g.setAttribute('transform',`translate(${x} ${y}) scale(${s})`);
+function ball(svg,x,y,r=13){const g=mk('g',{transform:`translate(${x} ${y})`},svg);
+ mk('circle',{r,fill:'#F4F7FB',stroke:'#0b0f1a','stroke-width':2.5},g);
+ mk('path',{d:`M0 ${-r*.45} L${r*.43} ${-r*.14} L${r*.27} ${r*.36} L${-r*.27} ${r*.36} L${-r*.43} ${-r*.14} Z`,fill:'#0b0f1a'},g);
+ return g}
+const arrowHead=(svg,col)=>mk('path',{d:'M-18 -12 L4 0 L-18 12',fill:'none',stroke:col,'stroke-width':7,'stroke-linecap':'round','stroke-linejoin':'round',opacity:0},svg);
+function drawPath(p,head,k){const n=p.getTotalLength();if(!p.dataset.dash){p.style.strokeDasharray=n;}p.style.strokeDashoffset=n*(1-k);
+ if(head){const a=p.getPointAtLength(n*k),b=p.getPointAtLength(Math.max(0,n*k-6));head.setAttribute('transform',`translate(${a.x} ${a.y}) rotate(${Math.atan2(a.y-b.y,a.x-b.x)*180/Math.PI})`);head.setAttribute('opacity',k>.05?1:0)}}
+// A · pizarra del gancho: once fichas blancas delante de su portería
+const PA=pitch($('fA'),900,760,740,false); labIn($('fA'),'PIZARRA · RECREACIÓN',40,716);
+const corr=mk('path',{d:'M450 640 L450 120',fill:'none',stroke:'#6AA8FF','stroke-width':7,'stroke-linecap':'round','stroke-dasharray':'2 22'},PA.svg);
+const hCorr=arrowHead(PA.svg,'#6AA8FF');
+const A0=[[450,140],[260,260],[380,250],[520,250],[640,260],[250,400],[380,390],[520,390],[650,400],[390,530],[510,530]];
+const AT=A0.map(([x,y])=>tok(PA.svg,x,y,false));
+const AX=A0.map(([x,y],i)=>i==0?[300,150]:[x<450?Math.max(110,x-190):Math.min(790,x+190),y]);
+const rivA=tok(PA.svg,450,660,true); const bAl=ball(PA.svg,486,672,13);
+// C · el delantero en el suelo; Leeds sigue y marca
+const PC=pitch($('fC'),900,760,740,false); labIn($('fC'),'JUGADA · RECREACIÓN',40,716);
+const sil=mk('g',{transform:'translate(330 470)'},PC.svg);
+mk('circle',{cx:0,cy:-96,r:22,fill:'#636DFF'},sil); mk('rect',{x:-20,y:-70,width:40,height:78,rx:16,fill:'#636DFF'},sil);
+mk('path',{d:'M-10 6 L-18 70 M10 6 L18 70',stroke:'#636DFF','stroke-width':16,'stroke-linecap':'round'},sil);
+mk('path',{d:'M-20 -58 L-40 -6 M20 -58 L40 -6',stroke:'#636DFF','stroke-width':13,'stroke-linecap':'round'},sil);
+const crossC=mk('g',{transform:'translate(400 400)',opacity:0},PC.svg); mk('rect',{x:-26,y:-26,width:52,height:52,rx:10,fill:'#E9EEF6'},crossC); mk('path',{d:'M0 -15 V15 M-15 0 H15',stroke:'#636DFF','stroke-width':8},crossC);
+const C_others=[[220,330,false],[640,300,false],[560,470,true],[720,560,true],[200,600,false]].map(([x,y,b])=>tok(PC.svg,x,y,b));
+const sc=tok(PC.svg,660,640,false); const bC=ball(PC.svg,694,652,13);
+const ripple=mk('g',{opacity:0},PC.svg); for(let i=0;i<3;i++)mk('path',{d:`M${380+i*0} ${30-i*12} Q450 ${10-i*14} ${520} ${30-i*12}`,fill:'none',stroke:'#6AA8FF','stroke-width':4},ripple);
+// E · Adomah sale del centro hasta la portería vacía; solo Jansson intenta pararle
+const PE=pitch($('fE'),900,640,600,true); labIn($('fE'),'JUGADA · RECREACIÓN',40,604);
+const lineE=mk('path',{d:'M450 600 L450 96',fill:'none',stroke:'#6AA8FF','stroke-width':6,'stroke-linecap':'round','stroke-dasharray':'2 20'},PE.svg);
+const E0=[[150,160],[140,300],[220,420],[150,520],[290,560],[750,170],[770,420],[660,540],[740,300],[610,560],[290,140]];
+const ET=E0.map(([x,y])=>tok(PE.svg,x,y,false)); const jT=ET[8];
+const adE=tok(PE.svg,450,600,true); const bE=ball(PE.svg,450,568,12);
+const chip=mk('g',{opacity:0,transform:'translate(700 40)'},PE.svg); mk('rect',{x:0,y:0,width:150,height:60,rx:12,fill:'#070b16',stroke:'#636DFF','stroke-width':3},chip);
+const chT=mk('text',{x:75,y:42,'text-anchor':'middle','font-family':'J','font-weight':800,'font-size':34,fill:'#F4F7FB'},chip); chT.textContent='1 · 1';
+// F · el ascenso directo: la flecha sube hacia la puerta; la puerta se cierra
+const sF=mk('svg',{width:900,height:780,viewBox:'0 0 900 780',style:'position:absolute;left:0;top:0;overflow:visible'},$('fF')); labIn($('fF'),'RECREACIÓN',40,736);
+const doorF=mk('rect',{x:560,y:150,width:250,height:470,fill:'#02050F',stroke:'#B9E0FF','stroke-width':6,rx:6},sF);
+const light=mk('rect',{x:566,y:156,width:238,height:458,fill:'#6AA8FF',opacity:.18},sF);
+const leaf=mk('g',{},sF); const leafR=mk('rect',{x:0,y:0,width:238,height:458,fill:'#1a2440',stroke:'#636DFF','stroke-width':4},leaf); const knob=mk('circle',{cx:30,cy:240,r:9,fill:'#B9E0FF'},leaf);
+const arF=mk('path',{d:'M130 690 Q170 330 540 330',fill:'none',stroke:'#6AA8FF','stroke-width':9,'stroke-linecap':'round'},sF); const hF=arrowHead(sF,'#6AA8FF');
+const tF=mk('text',{x:120,y:110,'font-family':'J','font-weight':800,'font-size':36,fill:'#B9E0FF','letter-spacing':5,opacity:0},sF); tF.textContent='↑ ASCENSO DIRECTO';
+// G · silbato
+const wh=$('wh'); mk('path',{d:'M20 50 H120 Q170 50 170 92 Q170 128 128 128 Q92 128 86 96 H20 Z',fill:'#E9EEF6',stroke:'#0b0f1a','stroke-width':4},wh);
+mk('circle',{cx:128,cy:92,r:18,fill:'#0b0f1a'},wh); mk('rect',{x:6,y:46,width:22,height:34,rx:6,fill:'#B9E0FF'},wh);
+const whl=mk('g',{opacity:0},wh); for(const [x1,y1,x2,y2] of [[-10,40,-40,20],[-14,64,-50,64],[-10,88,-40,108]])mk('path',{d:`M${x1} ${y1} L${x2} ${y2}`,stroke:'#6AA8FF','stroke-width':6,'stroke-linecap':'round'},whl);
+// grano
+const g=$('grain').getContext('2d'),gi=g.createImageData(360,640);let sd=1;const R=()=>(sd=(sd*16807)%2147483647)/2147483647;
+function camAt(t){tl.seek(t,false);return [cam.cx,cam.cy,cam.z]}
+let t=0;
+const inn=(el,t0,dy=40,d=.5,rot=0,dx=0)=>{const p=eo(P(t,t0,t0+d));el.style.opacity=p;el.style.transform=`translate(${(1-p)*dx}px,${(1-p)*dy}px) rotate(${rot}deg)`;return p};
+const off=(id,t0)=>{$(id).style.opacity=1-P(t,t0,t0+.4)};
+window.frame=function(tt){t=tt;
+ sd=1+Math.floor(t*30)*7919;const dd=gi.data;for(let i=0;i<dd.length;i+=4){const v=R()*255;dd[i]=v*.8;dd[i+1]=v*.85;dd[i+2]=v;dd[i+3]=255}g.putImageData(gi,0,0);
+ const p0=camAt(Math.max(0,t-1/30)),p1=camAt(t),sp=Math.hypot(p1[0]-p0[0],p1[1]-p0[1]);
+ $('cam').style.transform=`translate(540px,960px) scale(${p1[2]}) translate(${-p1[0]}px,${-p1[1]}px)`;
+ $('cam').style.filter=sp>14?`blur(${Math.min(4,(sp-14)/30)}px)`:'none';
+ for(const [s,t0] of L){const p=eo(P(t,t0-.04,t0+.32));s.style.opacity=p;s.style.transform=`translateX(${(1-p)*28}px)`;s.style.filter=`blur(${(1-p)*6}px)`}
+ off('sA',FL[0]); off('sB',FL[1]); off('sC',FL[2]); off('sD',FL[3]); off('sE',FL[4]); off('sF',FL[5]);
+ // A · en «apartarse» las fichas se abren; en «dejar marcar» se dibuja el pasillo; el rival con el balón en «rival»
+ {const k=es(P(t,T(5)-.05,E(5)+.2));AT.forEach((o,i)=>mv(o,lerp(A0[i][0],AX[i][0],k),lerp(A0[i][1],AX[i][1],k)))}
+ {const k=es(P(t,T(7),E(8)));const y=640-520*k;corr.setAttribute('d',`M450 640 L450 ${y}`);corr.setAttribute('opacity',k>0?1:0);hCorr.setAttribute('transform',`translate(450 ${y-6}) rotate(-90)`);hCorr.setAttribute('opacity',k>.05?1:0)}
+ {const p=eo(P(t,T(10)-.1,T(10)+.3));rivA.g.setAttribute('opacity',p);bAl.setAttribute('opacity',p)}
+ $('credA').style.opacity=P(t,.6,1.0);
+ // B · polaroid de Elland Road y calendario
+ inn($('mE'),FL[0]+.05,50,.6,-2); $('credB').style.opacity=P(t,FL[0]+.9,FL[0]+1.3);
+ inn($('cal'),T(15)-.12,40,.45,3); $('calY').style.opacity=P(t,T(17)-.05,T(17)+.25);
+ // C · el delantero cae en «suelo»; cruz en «lesionado»; Leeds sigue en «siguió» y marca en «marcó»
+ inn($('fC'),FL[1]+.05,30,.6);
+ {const k=es(P(t,T(25)-.1,T(25)+.4));sil.setAttribute('transform',`translate(${330-30*k} ${470+60*k}) rotate(${-88*k})`);sil.setAttribute('opacity',P(t,T(18)-.1,T(18)+.2))}
+ crossC.setAttribute('opacity',Math.sin(Math.PI*P(t,T(26),T(26)+.8))>0?Math.sin(Math.PI*P(t,T(26),T(26)+.8)):0);
+ {const k=es(P(t,T(28)-.05,E(29)));const x=lerp(660,520,k),y=lerp(640,250,k);mv(sc,x,y);
+  const kb=es(P(t,T(30),T(30)+.35));bC.setAttribute('transform',`translate(${lerp(x+34,450,kb)} ${lerp(y+12,64,kb)})`);
+  const r=P(t,T(30)+.3,T(30)+.9);ripple.setAttribute('opacity',r>0&&r<1?Math.sin(Math.PI*r):0);PC.net.setAttribute('transform',`translate(0 ${r>0&&r<1?-4*Math.sin(r*Math.PI*4):0})`)}
+ inn($('sbC'),T(27)-.1,30,.4);
+ {const k=P(t,T(30),T(30)+.3);$('pc1a').textContent=k>=.5?'1':'0';$('pc1a').style.transform=`rotateX(${k<.5?k*180:(1-k)*180}deg)`;$('pc1a').style.color=k>=1?'#6AA8FF':'#F4F7FB'}
+ // D · re-hook: el marcador; en «Bielsa» vuelve su ficha; en «devolverlo» la placa del Villa se queda girando a medio camino
+ inn($('sbD'),FL[2]+.05,30,.6); $('rD').style.opacity=P(t,FL[2]+.6,FL[2]+.9);
+ {const p=eo(P(t,T(32)-.1,T(32)+.45));$('bD').style.opacity=p;$('bD').style.transform=`translateX(${(1-p)*160}px)`}
+ inn($('pD'),T(32)+.05,20,.4,-2); $('credD').style.opacity=P(t,T(32)+.3,T(32)+.7);
+ {const k=es(P(t,T(34),T(34)+.5)), h=t>T(34)+.5?6*Math.sin((t-T(34)-.5)*5):0;const a=-72*k+h;
+  $('pd2f').style.transform=`rotateX(${a}deg)`;$('pd2b').style.opacity=.55*k;$('pd2').style.borderColor=k>.5?'#8f9bb8':'#26335a'}
+ // E · la línea de puntos del centro a la portería vacía; Adomah la recorre; «1 · 1» en «vacía»; Jansson en «Jansson»
+ inn($('fE'),FL[3]+.05,30,.6);
+ {const k=es(P(t,T(36),E(42)));const y=lerp(600,110,k);lineE.setAttribute('d',`M450 600 L450 ${y}`);lineE.setAttribute('opacity',k>0?1:0);mv(adE,450,y);bE.setAttribute('transform',`translate(${450} ${y-34})`);
+  adE.g.setAttribute('opacity',P(t,T(36)-.2,T(36)));bE.setAttribute('opacity',P(t,T(36)-.2,T(36)))}
+ {const p=eo(P(t,T(42),T(42)+.35));chip.setAttribute('opacity',p)}
+ {const k=es(P(t,T(44),T(44)+.7));mv(jT,lerp(740,510,k),lerp(300,250,k),1+.1*Math.sin(Math.PI*k));jT.c.setAttribute('stroke',k>0?'#6AA8FF':'#8f9bb8');jT.c.setAttribute('stroke-width',k>0?8:5)}
+ {const p=eo(P(t,T(35)-.1,T(35)+.45));$('aE').style.opacity=p;$('aE').style.transform=`translateY(${(1-p)*60}px)`}
+ inn($('pE'),T(35)+.1,20,.4,-2); $('credE').style.opacity=P(t,T(36),T(36)+.4);
+ inn($('mJ'),T(44)-.1,-50,.5,2,60);
+ // F · la flecha del ascenso sube hacia la puerta; en «cerró» la puerta se cierra y la flecha se queda fuera
+ inn($('fF'),FL[4]+.05,30,.6);
+ {const k=es(P(t,T(48)-.05,T(48)+.6));drawPath(arF,hF,k)}
+ tF.setAttribute('opacity',P(t,T(48),T(48)+.3));
+ {const k=es(P(t,T(50)-.05,T(50)+.55));const wdt=lerp(.14,1,k);leaf.setAttribute('transform',`translate(${804-238*wdt} 156) scale(${wdt} 1)`);light.setAttribute('opacity',.18*(1-k));
+  arF.setAttribute('stroke',k>.6?'#5d6888':'#6AA8FF');hF.setAttribute('stroke',k>.6?'#5d6888':'#6AA8FF');tF.setAttribute('fill',k>.6?'#5d6888':'#B9E0FF')}
+ // G · silbato en «árbitro»; «GOL.» en «gol»; «SI VALE.» en ultravioleta (única vez)
+ {const p=eo(P(t,T(55)-.05,T(55)+.4));wh.style.opacity=p;wh.style.transform=`translateY(${(1-p)*30}px) rotate(${(1-p)*-8}deg)`;whl.setAttribute('opacity',Math.sin(Math.PI*P(t,T(58),T(58)+.6)))}
+ $('black').style.opacity=P(t,OUT,OUT+.5);
+};
+document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>{i.onload=r;i.onerror=r})))).then(()=>{frame(0);window.ready=true});
+</script></body></html>
