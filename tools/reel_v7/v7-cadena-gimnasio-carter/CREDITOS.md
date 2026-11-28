@@ -19,3 +19,12 @@ Música y efectos (Epidemic Sound, vía Higgsfield): «Musical, Loop, Calm Piano
 
 Vídeo final: https://d2ol7oe51mr4n9.cloudfront.net/user_3M2z7lIyzIPYtjNHcxRWFNk6wi7/f519f727-285f-4779-ba3b-a106db5b6e42.mp4 (26,4 s: historia hasta 22,9 s, 0,58 s después de la voz, con fundido de 0,5 s desde 22,40 s al cierre común tools/reel_v6/outro/outro2.mp4, sin app). Comprobado con whisper small: se oye la voz entera y «Dale like y síguenos para más vídeos como este».
 Caption: la del guion; el bloque de fuentes y los hashtags van antes para que termine con «¿Te ha servido? Dale like y síguenos para más vídeos como este.».
+
+## r2 · Marta B (02) · 28/11/2026 (tras la crítica de Andrés, 75/100)
+- Gancho: el fotograma 0 ya lleva el «13 – 0» y la cadena con candado dibujados sobre la ficha del instituto (foto visible desde el primer fotograma), con «Richmond,» pequeño encima. Voz sin cambios (no hay «## Revisión viral» en el guion).
+- Remate: el contrato vuelve en una escena nueva a la derecha del 13–0 (viaje corto en horizontal, ya no se cruza la pared); cámara parada desde 22,17 s; «SE CUMPLE» entero y quieto hasta 23,30 s (1,0 s después de «cumple»), fundido a NEGRO 23,30–23,80 y outro2 desde negro (con 0,3 s de entrada desde negro). Ningún fotograma con logo ni «¿Te ha servido?» sobre el contrato.
+- Las 45 fichas entran con el final del viaje (11,30–12,1 s); el marcador entra a 3,95 s.
+- Pie de créditos a 18 px, quieto desde 21,3 s hasta el negro (2 s).
+- Mezcla: mix.py con OUT = 23,80 (mismos archivos de Epidemic de la r1, corrección interna antes de publicar): voz −19,0, música −33,0, sfx −37,6; final −16,9 LUFS, −0,9 dBTP. Whisper small: voz entera y «Dale like y síguenos para más vídeos como este» («Dale» hacia 24,1 s, 1,8 s después de «cumple»).
+- Caption: igual que la r1 sin el hashtag #ProTeam (Fase 1).
+- Vídeo final r2: https://d2ol7oe51mr4n9.cloudfront.net/user_3M2z7lIyzIPYtjNHcxRWFNk6wi7/391efad6-7866-415b-a6c8-0719efb4f79a.mp4 (27,8 s). El de la r1 queda en files_old de la cola.

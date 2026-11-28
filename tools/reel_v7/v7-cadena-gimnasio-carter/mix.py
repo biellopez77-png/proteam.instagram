@@ -1,10 +1,10 @@
 """Mezcla v7 · La cadena del gimnasio (Ken Carter, Richmond High, 1999) (se ejecuta en el sandbox de Higgsfield, donde están los mp3 de Epidemic Sound).
 Música real (Epidemic: «Musical, Loop, Calm Piano, Dreamy, Intro» 01 → 02 → 03 → 04, misma serie, encadenadas con fundidos de 1,4 s;
 distinta de la del último v7, que usó «Soft Piano, Strings, Calm, Intro, Logo») + SFX reales bajos + voz (ElevenLabs, Mateo).
-Base: tools/reel_v7/v7-bar-hallgrimsson-islandia/mix.py.
+Base: tools/reel_v7/v7-bar-hallgrimsson-islandia/mix.py. r2 (28/11): cierre desde negro a 23,80 s.
 python3 mix.py voz.mp3 outro2.mp4 sting.mp3 out.wav   (necesita words.json; sting = Epidemic «Musical, Loop, Logo, Calm, Piano 01»)"""
 import sys, json, subprocess, numpy as np
-SR = 48000; OUT = 22.40; DUR = OUT + 4.0   # la voz acaba en 22,32 s; el vídeo sigue hasta 22,90 y a 22,40 empieza el fundido de 0,5 s al cierre (outro2.mp4, 4,0 s)
+SR = 48000; OUT = 23.80; DUR = OUT + 4.0   # r2: «cumple» acaba a 22,28 s; remate quieto hasta 23,30, negro 23,30–23,80 y el cierre (outro2.mp4, 4,0 s) desde negro a 23,80 → «Dale» ≈ 24,1 s (1,8 s después de «cumple»)
 W = json.load(open('words.json')); T = lambda k: W[k][1]; E = lambda k: W[k][2]
 def ld(f, ch=2):
     r = subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ac', str(ch), '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout
@@ -32,7 +32,7 @@ for f in [3.30, 5.32, 11.08, 18.08, 20.37]: put(sfx, WH, f - .05, .07, dur=1.3, 
 for f in [9.2, 15.06]: put(sfx, WH, f, .035, dur=1.0, fi=.05, fo=.4)                             # bajadas cortas
 put(sfx, SL, .05, .06)                                       # foto del instituto
 put(sfx, PG, T(2) - .1, .06)                                 # hoja de calendario
-put(sfx, SL, 3.75, .045)                                     # pizarra
+put(sfx, SL, 3.95, .045)                                     # pizarra
 put(sfx, CK, T(8) - .08, .06, dur=1.0, fi=.02, fo=.2)        # trece marcas de tiza
 put(sfx, C1, T(9) + .02, .05)                                # el 0
 put(sfx, SL, 5.95, .05); put(sfx, SL, 6.15, .04)             # Carter y la puerta
@@ -40,7 +40,7 @@ put(sfx, CH, T(14) - .1, .08, dur=1.4, fi=.03, fo=.4)        # cadena y candado
 put(sfx, TA, T(21) - .05, .05, dur=1.0, fo=.3)               # cinta del cartel
 put(sfx, MK, T(23) - .02, .05, dur=E(27) - T(23) + .1, fi=.02, fo=.15)   # rotulador: OS ESPERO EN LA BIBLIOTECA
 put(sfx, BK, T(27) + .05, .07)                               # libros
-for i in range(5): put(sfx, PC, T(31) - .1 + i * .09, .035)  # 45 fichas
+for i in range(5): put(sfx, PC, 11.30 + i * .12, .035)        # 45 fichas (entran con el final del viaje)
 for i in range(4): put(sfx, PC, T(33) + i * .28, .022)       # se apagan
 put(sfx, SL, T(36) - .1, .05)                                # contrato
 put(sfx, PN, T(37) - .02, .05, off=.75, dur=.55, fi=.02, fo=.15)      # firma
