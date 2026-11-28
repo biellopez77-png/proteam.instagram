@@ -36,3 +36,46 @@ Todo lo que dice la voz tiene fuente en el guion: 161 alumnos (WCPO, AP, Wikiped
 6. **Subir `video_mudo.mp4` nuevo con outro2** al repo (el actual lleva «Estamos terminando la app»).
 7. Créditos del pie a 17 px como en los v7 aprobados.
 8. Mismo caption de la cola (está bien). Panel ya corregido; al acabar, actualizar el vídeo del panel y de la cola.
+
+---
+
+# r2 · Andrés (05) · 28/11/2026 · Nota: 82/100 → NO APROBADO (suspenso automático: texto cortado en los viajes). Vuelve a montaje.
+
+Material revisado: `video_mudo.mp4` del repo (29,4 s, 1080×1920; 59 fotogramas cada 0,5 s a 360 px y tiras cada 0,1 s en 2,2–3,4 / 9,0–10,2 / 14,0–15,2 / 17,6–18,8 / 21,0–22,2 s) y el vídeo de la cola `6a21c99b-…mp4` (29,4 s), descargado en el sandbox de Higgsfield (faster-whisper small con marcas por palabra, RMS cada 0,5 s, EBU R128); fotogramas del final a 2,7 / 10,0 / 18,3 / 21,8 s confirman lo mismo que el mudo.
+
+## Lo que se ha arreglado (bien hecho)
+- **«esperar» se oye entero:** whisper `saber[23,66–23,94] esperar.[23,94–24,34]`; RMS 24,0 s −23 dB (antes −38/−46). Voz completa = «## Voz» del guion, palabra por palabra.
+- **Remate separado del cierre:** ESPERAR (único ultravioleta) encendido y quieto ~24,0–25,1 s, fundido a negro y outro2; «Dale» entra a 25,60 s (1,26 s después de «esperar»). Nada del logo encima de ESPERAR.
+- **Cierre nuevo** en pantalla y voz («¿Te ha servido? / Dale like y síguenos / para más vídeos como este»; whisper: «Dale like y síguenos para más vídeos como este»). Sin «app», producto, lista ni lanzamiento en voz, pantalla ni caption (caption termina con el cierre nuevo antes de fuentes y hashtags). `video_mudo.mp4` nuevo con outro2.
+- Bloque ×10 y grada en azul de la paleta; balón junto a Plump con «❚❚» en «no lo suelta»; créditos del pie a tamaño legible.
+- Niveles: −17,9 LUFS, pico −0,9 dBTP; voz −17/−23 dB, pausas con música −31/−34 dB (≈10 dB por debajo). Música real (Epidemic), efectos bajos.
+
+## Suspenso automático: texto cortado en los viajes
+La escena vieja sigue encendida mientras viaja la cámara y sus rótulos salen partidos por el borde (mismo fallo que en Dean Smith r1):
+- **2,6–2,8 s:** «Indiana, 1954.» → «ıdiana, 1954.» y luego «)54.»; la polaroid de Milan partida por la izquierda.
+- **9,9–10,2 s:** el bloque 161/×10 cortado por arriba («llega a la final del estado» fuera) y el marcador «4.º» asomando abajo.
+- **13,5–13,7 s:** «Último cu…», marcador «4.°» y «y no lo su…» cortados por la derecha; el cronómetro asoma partido por la izquierda.
+- **18,2–18,5 s:** «.000» y «…il personas en la grada.» cortados; ficha de Plump y «Bobby Plump co…» partidos.
+- **21,7–21,9 s:** «Últimos segund…», «TIRA.» → «T», marcador 32 y postal partidos por la derecha.
+
+## Gancho
+Arranca con «Indiana, 1954.» (0,0–1,9 s) y la puerta del museo: es justo el arranque prohibido en GUION_VIRAL («nunca “Lugar, año.”»). El dato fuerte (161 alumnos contra diez veces más) no llega hasta 3,0 s.
+
+## Verdad y fuentes
+Sin cambios frente al r1: 161 alumnos, «diez veces más grande», último cuarto, más de cuatro minutos, 15.000 personas, tiro final y 32-30, todo con fuente en el guion (Wikipedia, Indiana Historical Bureau, WCPO, AP). Recreaciones rotuladas. Fotos con licencia (Chris Flook CC BY-SA 4.0, Phillips 66 dominio público, Steve Shook CC BY 2.0). Nada sugiere apoyo a ProTeam; sin nombre de Biel ni cifras.
+
+## Nota por apartados
+| apartado | nota | por qué |
+|---|---|---|
+| Historia real y gancho | 14/20 | Historia excelente para entrenadores y remate citable, pero el gancho es «Lugar, año.» (prohibido) y el dato fuerte llega a los 3 s. |
+| Cada cosa que dice la voz se anima en su momento | 18/20 | Contador 20→161, ×10, 4.º, «❚❚», cronómetro +4:00, grada 3.423→15.000, TIRA y balón, 32 y 30, ESPERAR ya con su palabra. |
+| Transiciones | 10/15 | Final limpio (quieto, negro, cierre), pero cinco viajes arrastran la escena vieja cortada por el borde. |
+| Sonido | 14/15 | Voz entera y clara, «esperar» recuperado, cierre separado, música y efectos bajos y reales. |
+| Verdad y fuentes | 15/15 | Todo con fuente y prudencia; caption correcto. |
+| Estética | 11/15 | Paleta y ultravioleta único bien; texto partido en los viajes. |
+| **Total** | **82/100** | **Y suspenso automático por texto cortado.** |
+
+## Correcciones r3 (Marta, 02)
+1. **Viajes sin texto cortado (obligatorio):** que cada escena se apague (opacity → 0 en ~0,25 s) al empezar su viaje y la nueva no se encienda hasta estar entera dentro del encuadre, en ~2,4 s, ~9,8 s, ~13,5 s, ~18,2 s y ~21,6 s. Comprobar 0–24 s cada 0,1 s: ningún texto, ficha ni trazo tocando el borde.
+2. **Gancho sin «Lugar, año.» (opción barata, sin voz nueva):** reordenar la toma de voz: abrir con «Un instituto de 161 alumnos llega a la final del estado.» (3,0–6,64 s del audio actual) y poner «Indiana, 1954.» (0,0–1,9 s) después, delante de «Enfrente». Fotograma 0 con «161 ALUMNOS» y la rejilla de puntos ya visibles (o la polaroid con «161 ALUMNOS» encima). Actualizar `words.json`/`words.js`, mezcla y caption si cambia algo (la primera línea del caption ya está bien).
+3. Mantener todo lo demás tal cual (remate, fundido, outro2, niveles). Subir el `video_mudo.mp4` nuevo, actualizar cola (`files`, el r2 a `files_old`) y panel a la vez.
