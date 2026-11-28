@@ -1,0 +1,12 @@
+{
+ "numero": "Nº 00",
+ "seccion": "Siete minutos",
+ "formato": "story",
+ "laminas": [
+  {"tipo": "pregunta", "foto": "EQUIPO_BANQUILLO_SELECCION_FRANCIA_FOTO_001", "pos": "50% 50%",
+   "cap": "En el vestuario", "big": "¿EL SÁBADO\nJUEGO?", "bigLines": 2,
+   "serif": "Te lo pregunta el nueve.\n¿Qué le dices?", "size": 160, "serifSize": 96, "lh": 1.0},
+  {"tipo": "encuesta", "pre": "Encuesta", "big": "TU ÚLTIMO\nDEL BANCO", "bigLines": 2, "serif": "¿jugó más de diez\nminutos el sábado?",
+   "foto": "OBJETO_GENERAL_FOTO_001", "size": 160, "serifSize": 104}
+ ]
+}

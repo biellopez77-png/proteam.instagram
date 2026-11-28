@@ -1,0 +1,98 @@
+{
+ "numero": "Nº 00",
+ "seccion": "Siete minutos",
+ "formato": "carrusel",
+ "laminas": [
+  {
+   "tipo": "palabra",
+   "palabra": "SIETE",
+   "foto": "OBJETO_GENERAL_FOTO_001",
+   "fig": "Fig. 1 — Minuto 53 de 60",
+   "hora": "Balonmano juvenil. Escena de ejemplo.",
+   "serif": "Es lo que le dejas al que no ha jugado.",
+   "size": 330,
+   "left": 30,
+   "serifSize": 76
+  },
+  {
+   "tipo": "dentro",
+   "palabra": "53′",
+   "foto": "EQUIPO_BANQUILLO_SELECCION_FRANCIA_FOTO_001",
+   "serif": "minutos sentado.",
+   "cap": "Con el peto puesto. Vais ganando de ocho.\nEl nueve mira cómo juegan los demás.",
+   "size": 420,
+   "top": 300,
+   "serifSize": 104,
+   "bgpos": "50% 60%"
+  },
+  {
+   "tipo": "portada",
+   "l1": "NADIE",
+   "serif": "lo",
+   "l2": "DECIDIÓ.",
+   "fotos": [
+    "ENTRENADOR_BANQUILLO_AGACHADO_FOTO_001",
+    "STAFF_TRABAJO_FOTO_001",
+    "INSTALACION_PABELLON_PARTIDO_FOTO_001"
+   ],
+   "cap": "Vas ganando, no tocas lo que funciona.\nY el reloj corre.",
+   "size": 150
+  },
+  {
+   "tipo": "frase",
+   "foto": "INSTALACION_PABELLON_PARTIDO_FOTO_001",
+   "pos": "50% 40%",
+   "pre": "Al que no sale no lo ve nadie desde el banquillo.",
+   "serif": "Tampoco tú.",
+   "uv": true,
+   "size": 170,
+   "uvW": 560,
+   "uvTop": 1080
+  },
+  {
+   "tipo": "figuras",
+   "letras": "10′ · 0 · 1º",
+   "figs": [
+    {
+     "foto": "STAFF_TRABAJO_FOTO_007",
+     "lab": "Fig. 2 — Antes del partido: minutos\nmínimos junto a cada dorsal."
+    },
+    {
+     "foto": "ENTRENADOR_TIEMPO_MUERTO_FOTO_001",
+     "lab": "Fig. 3 — Descanso: rodea\nal que siga en cero."
+    },
+    {
+     "foto": "JUGADOR_LANZAMIENTO_FOTO_002",
+     "lab": "Fig. 4 — Ese entra\nel primero."
+    }
+   ],
+   "size": 200,
+   "left": 40
+  },
+  {
+   "tipo": "final",
+   "cap": "Para llevarte",
+   "serif": "Junto a cada dorsal,",
+   "big": "UN MÍNIMO.",
+   "bigLines": 1,
+   "size": 160,
+   "lista": [
+    "Antes del partido, escribe en la convocatoria los minutos mínimos de cada uno.",
+    "En el descanso, rodea al que siga en cero.",
+    "Ese entra el primero en la segunda parte."
+   ],
+   "firma": "en el 53 ya no hay tiempo."
+  },
+  {
+   "tipo": "cierre",
+   "foto": "EQUIPO_BANQUILLO_SELECCION_FRANCIA_FOTO_001",
+   "pos": "50% 50%",
+   "pre": "Fin de la página",
+   "serif": "¿Te ha servido?",
+   "big": "DALE LIKE",
+   "resto": "y síguenos para más contenido\ncomo este.",
+   "size": 200,
+   "serifSize": 120
+  }
+ ]
+}
