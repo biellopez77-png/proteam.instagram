@@ -1,0 +1,12 @@
+{
+ "numero": "Nº 00",
+ "seccion": "Los tres empiezan en tu área",
+ "formato": "story",
+ "laminas": [
+  {"tipo": "pregunta", "foto": "OBJETO_GUANTES_CONO_FOTO_001", "pos": "50% 45%",
+   "cap": "Una pregunta", "big": "¿DÓNDE\nLA PIERDES?", "bigLines": 2,
+   "serif": "antes de mirar\nel marcador.", "size": 150, "serifSize": 96, "lh": 1.0},
+  {"tipo": "encuesta", "pre": "Encuesta", "big": "TU PORTERO:", "serif": "¿saca en corto\no en largo?",
+   "foto": "INSTALACION_CAMPO_ENTRENAMIENTO_FOTO_001", "size": 160, "serifSize": 110}
+ ]
+}
