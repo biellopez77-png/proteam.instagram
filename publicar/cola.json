@@ -1420,7 +1420,10 @@
    "when": "2026-12-06T13:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-06T13:30:00+01:00",
+   "metricoolId": 446231567
   },
   "added": "2026-11-25T02:12:00+01:00",
   "nota": "v7 historia con fotos (guion de Dani B, agencia/fabrica-v7/guiones/v7-sexto-hombre-auerbach.md); montaje Marta B; r2 (correcciones de Andrés 27/11) Marta A; tools/reel_v7/v7-sexto-hombre-auerbach/. 27,1 s (21,5 s de historia + cierre común). r4 (28/11, Marta A): rótulo del banquillo entero y solo con el banco; escenas 1 y 3 apagadas al empezar el viaje; mismo audio del r3.",
@@ -1444,7 +1447,10 @@
    "when": "2026-12-06T20:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-06T20:30:00+01:00",
+   "metricoolId": 446231586
   },
   "added": "2026-11-25T02:35:00+01:00",
   "nota": "v7 historia con fotos (guion de Dani A, agencia/fabrica-v7/guiones/v7-sistema-lobanovski.md); montaje Marta A; tools/reel_v7/v7-sistema-lobanovski/ (28,1 s: 22,4 s de historia + cierre común). Remontaje r2 (27/11) con las correcciones de la crítica de Andrés (EQUIPO > SUMA, remate centrado, contador, rótulo de trofeos, cámara en la pausa, márgenes, créditos); audio de la versión auditada, sin cambios. Remontaje r3 (27/11, Marta A) tras la crítica r2 (74/100): «once» entero, remate quieto 0,8 s, fundido a negro de 0,5 s y outro2 (27,7 s). Pendiente de nueva auditoría de Andrés (05).",
@@ -1467,7 +1473,10 @@
    "when": "2026-12-07T13:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-07T13:30:00+01:00",
+   "metricoolId": 446231601
   },
   "added": "2026-11-25T03:10:56+01:00",
   "nota": "v7 historia con fotos (Rinus Michels). Guion: agencia/fabrica-v7/guiones/v7-general-michels.md (Dani A). Montaje: Marta B (02). Créditos: tools/reel_v7/v7-general-michels/CREDITOS.md",
@@ -1676,7 +1685,10 @@
    "when": "2026-12-07T20:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-07T20:30:00+01:00",
+   "metricoolId": 446231616
   },
   "added": "2026-11-27T06:10:00+01:00",
   "nota": "v7 historia con fotos (Milan 1954). Remontaje de Marta B (02) el 27/11 tras la crítica de Andrés (75/100): «esperar» se oye entero, ESPERAR quieto hasta 25,15 s y fundido a outro2 (su voz a 25,6 s), azul en ×10 y grada, balón pegado a Plump, gancho sin pantalla vacía, créditos a 17 px. Pendiente de auditoría de Andrés.",
@@ -1700,7 +1712,10 @@
    "when": "2026-12-08T13:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-08T13:30:00+01:00",
+   "metricoolId": 446231635
   },
   "added": "2026-11-27T06:36:00+01:00",
   "nota": "v7 historia con fotos (McLendon, Durham 1944). r2 de Marta B (02) tras la crítica 84/100: «JUNTOS» quieto 1,1 s, fundido de 0,5 s a outro2, foto 1 sin el cartel, marcador proporcional, pies a 17 px, aire entre «Sus» y «Eagles». 28,6 s. Créditos en tools/reel_v7/v7-partido-secreto-mclendon/CREDITOS.md. Pendiente de auditoría de Andrés.",
@@ -1724,7 +1739,10 @@
    "when": "2026-12-08T20:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-08T20:30:00+01:00",
+   "metricoolId": 446231655
   },
   "added": "2026-11-27T07:08:00+01:00",
   "nota": "v7 historia con fotos (Jimmy Hogan; Hungría 6-3 en Wembley, 1953). r2 (Marta A, 27/11) tras la crítica 84/100: «CON BALÓN.» entero y quieto hasta 23,95 s (1,1 s tras «balón.»), fundido a negro 23,95–24,45 y cierre outro2 desde 24,45 (voz del cierre a 24,72 s); créditos fuera de pantalla (siguen en el caption). 28,5 s. Pendiente de auditoría de Andrés.",
@@ -1748,7 +1766,10 @@
    "when": "2026-12-09T13:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-09T13:30:00+01:00",
+   "metricoolId": 446231679
   },
   "added": "2026-11-27T08:14:00+01:00",
   "nota": "v7 historia con fotos (Ferguson y la camiseta gris en The Dell, 1996). Guion: agencia/fabrica-v7/guiones/v7-camiseta-gris-ferguson.md (Dani A). Montaje: Marta B (02). Créditos: tools/reel_v7/v7-camiseta-gris-ferguson/CREDITOS.md · r2 (27/11, Marta B): «VERLO.» entero y quieto hasta 24,9 s, fundido a negro de 0,5 s, outro2 a 25,4 s (voz «Dale like» a 25,38 s, 1,5 s después de «verlo»); jersey de Ferguson difuminado; 29,4 s, −16,9 LUFS.",
@@ -1772,7 +1793,10 @@
    "when": "2026-12-09T20:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-09T20:30:00+01:00",
+   "metricoolId": 446231700
   },
   "added": "2026-11-27T08:52:00+01:00",
   "nota": "v7 historia con fotos (la derrota del Dream Team en San Diego, 1992; versión de Krzyzewski). Guion: agencia/fabrica-v7/guiones/v7-derrota-dream-team-1992.md (Dani B). Montaje: Marta A (02). Créditos: tools/reel_v7/v7-derrota-dream-team-1992/CREDITOS.md · r2 (28/11, Marta A): remate quieto ≥1 s, fundido a negro y outro2; alejamiento a toda la pared; Hill sin PHOENIX 33; créditos 17 px.",
@@ -1796,7 +1820,10 @@
    "when": "2026-12-10T13:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-10T13:30:00+01:00",
+   "metricoolId": 446232282
   },
   "added": "2026-11-27T09:14:00+01:00",
   "nota": "v7 historia con fotos (Princeton 43-41 UCLA, NCAA 1996; Pete Carril y la puerta de atrás). Guion: agencia/fabrica-v7/guiones/v7-puerta-de-atras-carril.md (Dani B). Montaje: Marta B (02). r2 (28/11, crítica de Andrés 81/100): remate quieto 24,5–25,5 s, fundido a negro 25,5–26,0 s y outro2 desde 26,0 s; marcador a la vez y en proporción; pies a 17 px; viaje inicial −6 dB; true peak −2,1 dBTP. 30,0 s. Créditos: tools/reel_v7/v7-puerta-de-atras-carril/CREDITOS.md.",
@@ -1820,7 +1847,10 @@
    "when": "2026-12-10T20:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-10T20:30:00+01:00",
+   "metricoolId": 446232301
   },
   "added": "2026-11-27T09:36:00+01:00",
   "nota": "v7 historia con fotos (Nottingham Forest de Brian Clough: ascenso de 1977, Liga de 1978 y Copas de Europa de 1979 y 1980). Guion: agencia/fabrica-v7/guiones/v7-techo-forest-clough.md (Dani A). Montaje: Marta A (02). 28,8 s (24,3 s de historia con remate quieto + 0,5 s de negro + cierre outro2). Créditos: tools/reel_v7/v7-techo-forest-clough/CREDITOS.md. r2 (28/11, Marta A) tras la crítica 76/100: gancho con «1977.» desde el primer fotograma, remate quieto ≥1 s, fundido a negro y outro2 sin solape, checks bajo las letras, sin pie de créditos en pantalla.",
@@ -1843,7 +1873,10 @@
    "when": "2026-12-11T13:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-11T13:30:00+01:00",
+   "metricoolId": 446232321
   },
   "added": "2026-11-27T10:08:00+01:00",
   "nota": "v7 historia con fotos (Doc Rivers y el «Ubuntu» de los Celtics 2007-08: de 24-58 a 66-16 y título). Guion: agencia/fabrica-v7/guiones/v7-ubuntu-rivers-2008.md (Dani B). Montaje: Marta B (02). 29,0 s (24,95 s de historia + cierre nuevo sin app, outro2). Créditos: tools/reel_v7/v7-ubuntu-rivers-2008/CREDITOS.md.",
@@ -1862,7 +1895,10 @@
    "when": "2026-12-11T20:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-11T20:30:00+01:00",
+   "metricoolId": 446232342
   },
   "added": "2026-11-27T10:45:00+01:00",
   "nota": "v7 historia con fotos (Guy Roux y el Auxerre: de Regional a campeón, 44 años en el banquillo). Guion: agencia/fabrica-v7/guiones/v7-cuarenta-y-cuatro-roux.md (Dani A). Montaje: Marta A (02). 26,4 s (22,4 s de historia + cierre sin app, outro2). Foto de Cantona cambiada por la de Georges Biard (Cannes 2009): la del guion era una foto de una revista. Créditos: tools/reel_v7/v7-cuarenta-y-cuatro-roux/CREDITOS.md. · r2 (28/11, Marta A, crítica de Andrés 78/100): gancho desde el fotograma 0 (estadio, ficha AUXERRE · 1961, escalera con la ficha en REGIONAL y sello «44 AÑOS · MISMO BANQUILLO» que se apaga antes de «Lo cogió»), tercio inferior lleno, «44 AÑOS» en «Cuarenta», créditos a 21 px, remate quieto hasta 22,9 s y fundido a negro de 0,5 s antes de outro2. 27,4 s. Voz, música, fotos, datos y caption sin cambios.",
@@ -1884,7 +1920,10 @@
    "when": "2026-12-12T13:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-12T13:30:00+01:00",
+   "metricoolId": 446232360
   },
   "added": "2026-11-28T10:50:00+01:00",
   "nota": "v7 historia con fotos (Herb Brooks: 10-3 de la URSS en el Madison Square Garden el 9/2/1980; 4-3 en Lake Placid 13 días después). r2 tras la crítica de Andrés (76/100): gancho nuevo en voz y fotograma 0 («Perdieron 10 a 3 contra la URSS. Trece días después, les ganaron.», marcador 3-10 y «10 A 3» ya encendidos), remate «LO QUE HACES DESPUÉS, SÍ.» quieto 1 s y fundido a negro antes de outro2. Guion: agencia/fabrica-v7/guiones/v7-diez-a-tres-brooks-1980.md (Dani B; voz r2 de Andrés). Montaje: Marta A (02). 31,9 s (27,9 s de historia + cierre outro2). Créditos: tools/reel_v7/v7-diez-a-tres-brooks-1980/CREDITOS.md.",
@@ -1903,7 +1942,10 @@
    "when": "2026-12-12T18:00:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-12T18:00:00+01:00",
+   "metricoolId": 446232379
   },
   "added": "2026-11-27T11:12:00Z",
   "nota": "v7 «Salid y disfrutad» r2 (28/11, tras la crítica 76/100 de Andrés). Guion: agencia/fabrica-v7/guiones/v7-salid-y-disfrutad-cruyff.md (Dani A). Montaje: Marta B (02). Voz nueva con las mismas 53 palabras: abre con las dos finales perdidas y «Wembley, 1992» pasa a la segunda frase. 27,9 s (23,9 s de historia con «DISFRUTAR.» quieto 1,1 s, fundido a negro y cierre outro2). Créditos: tools/reel_v7/v7-salid-y-disfrutad-cruyff/CREDITOS.md.",
@@ -1923,7 +1965,10 @@
    "when": "2026-12-12T20:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-12T20:30:00+01:00",
+   "metricoolId": 446232390
   },
   "added": "2026-11-27T11:42:00Z",
   "nota": "v7 «Quien conoce el plan» (Heimir Hallgrímsson y el bar de antes de los partidos de Islandia; Inglaterra 1-2 Islandia, Eurocopa 2016). Guion: agencia/fabrica-v7/guiones/v7-bar-hallgrimsson-islandia.md (Dani A). Montaje: Marta A (02). 28,1 s (24,6 s de historia + cierre outro2, sin app). Créditos: tools/reel_v7/v7-bar-hallgrimsson-islandia/CREDITOS.md. r2 (Marta B, 28/11): fotograma 0 con polaroid y −2:00; nada cortado en los viajes; mapa de Islandia reconocible; remate quieto hasta 25,1 s, fundido a negro y outro2 desde negro («Dale» ≈ 1,4 s tras «defiende»). 29,1 s; −16,7 LUFS, −1,7 dBTP.",
@@ -1946,7 +1991,10 @@
    "when": "2026-12-13T13:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-13T13:30:00+01:00",
+   "metricoolId": 446232412
   },
   "added": "2026-11-28T11:50:00Z",
   "nota": "v7 «Los once de casa» r2 (Marta A, 02, 28/11) tras la crítica 80/100: gancho delante («Los once nacieron a menos de cincuenta kilómetros de su estadio»), mapa en el fotograma 0, escudo difuminado, remate quieto ≥ 1 s, fundido a negro y outro2. 26,5 s. Auditoría pendiente (Andrés, 05).",
@@ -1965,7 +2013,10 @@
    "when": "2026-12-13T18:00:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-13T18:00:00+01:00",
+   "metricoolId": 446233151
   },
   "added": "2026-11-27T13:16:00Z",
   "nota": "v7 «La cadena del gimnasio» (Ken Carter, Richmond High, enero de 1999: 13-0, cadena en el gimnasio, 15 de 45 sin cumplir el contrato, dos partidos y el invicto). Guion: agencia/fabrica-v7/guiones/v7-cadena-gimnasio-carter.md (Dani B). Montaje: Marta B (02). 27,8 s (r2, 28/11: 23,8 s de historia con remate quieto y fundido a negro + cierre outro2). Créditos: tools/reel_v7/v7-cadena-gimnasio-carter/CREDITOS.md.",
@@ -1988,7 +2039,10 @@
    "when": "2026-12-13T20:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-13T20:30:00+01:00",
+   "metricoolId": 446233174
   },
   "added": "2026-11-27T13:45:00Z",
   "nota": "v7 «La libreta de Swindon» (Charles Reep, contable de la RAF, Swindon–Bristol Rovers, marzo de 1950: libreta en el descanso, más de dos mil partidos). Guion: agencia/fabrica-v7/guiones/v7-libreta-reep-1950.md (Dani A). Montaje: Marta A (02). 26,7 s (23,15 s de historia + cierre outro2, sin app). Créditos: tools/reel_v7/v7-libreta-reep-1950/CREDITOS.md. · r2 (28/11, Marta B): voz nueva que abre con «En la grada, un contable de la RAF se desespera.» y «Swindon, 1950.» en la segunda frase; fotograma 0 con la grada y la ficha CONTABLE · RAF enteras; remate quieto 0,9 s tras «no» con cámara parada, fundido a negro 0,5 s y outro2 desde negro («Dale» 1,46 s después de «no»); sin «HOY»; créditos en pantalla a 17 px y pie final fuera; pila de libretas desde «Acabó». 27,4 s, −16,5 LUFS, −1,6 dBTP.",
@@ -2010,7 +2064,10 @@
    "when": "2026-12-14T13:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-14T13:30:00+01:00",
+   "metricoolId": 446233190
   },
   "added": "2026-11-27T14:05:00Z",
   "nota": "v7 «Da igual lo bueno que seas» (Geno Auriemma, UConn femenino: más de cien partidos seguidos sin perder, sentó a Breanna Stewart; el lenguaje corporal decide quién juega). Guion: agencia/fabrica-v7/guiones/v7-lenguaje-corporal-auriemma.md (Dani B). Montaje: Marta B (02). 25,4 s (21,9 s de historia + cierre outro2, sin app). Créditos: tools/reel_v7/v7-lenguaje-corporal-auriemma/CREDITOS.md.",
@@ -2029,7 +2086,10 @@
    "when": "2026-12-14T18:00:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-14T18:00:00+01:00",
+   "metricoolId": 446233211
   },
   "added": "2026-11-27T14:45:00Z",
   "nota": "v7 «La voz del míster» (Luis Enrique, Las Rozas, sept. 2022: andamio, walkie-talkie y un altavoz en cada chaleco; corrige a Koke, Morata y Gavi sin gritar). Guion: agencia/fabrica-v7/guiones/v7-walkie-luis-enrique-2022.md (Dani A). Montaje: Marta A (02). 26,0 s (22,0 s de historia + cierre outro2, sin app). Créditos: tools/reel_v7/v7-walkie-luis-enrique-2022/CREDITOS.md.",
@@ -2048,7 +2108,10 @@
    "when": "2026-12-14T20:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-14T20:30:00+01:00",
+   "metricoolId": 446233233
   },
   "added": "2026-11-27T15:58:00Z",
   "nota": "v7 «Las reglas para Jordan» (Chuck Daly, Detroit, 1988). Montaje Marta A: 27,4 s (voz 22,8 s + outro2). Guion Dani B. Vídeo mudo en tools/reel_v7/v7-reglas-jordan-daly-1988/video_mudo.mp4.",
@@ -2067,7 +2130,10 @@
    "when": "2026-12-15T13:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-15T13:30:00+01:00",
+   "metricoolId": 446233255
   },
   "added": "2026-11-27T16:12:00Z",
   "nota": "v7 «La carta al vecino» (Villas-Boas escribe a Bobby Robson con 16 años; con 33 gana la Europa League al Braga de Domingos). Guion: agencia/fabrica-v7/guiones/v7-carta-villas-boas-robson.md (Dani A). Montaje: Marta B (02). 25,7 s (21,6 s de historia + cierre outro2, sin app). Créditos: tools/reel_v7/v7-carta-villas-boas-robson/CREDITOS.md.",
@@ -2086,7 +2152,10 @@
    "when": "2026-12-15T18:00:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-15T18:00:00+01:00",
+   "metricoolId": 446233267
   },
   "added": "2026-11-27T16:45:00Z",
   "nota": "v7 «Estoy cansado» (Dean Smith, North Carolina: levantaban la mano para pedir el cambio, sin castigo, volvían listos y el banquillo aplaudía). Guion: agencia/fabrica-v7/guiones/v7-senal-cansado-dean-smith.md (Dani B). Montaje: Marta A (02). 24,9 s (20,9 s de historia + cierre outro2, sin app). Créditos: tools/reel_v7/v7-senal-cansado-dean-smith/CREDITOS.md.",
@@ -2105,7 +2174,10 @@
    "when": "2026-12-15T20:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-15T20:30:00+01:00",
+   "metricoolId": 446233282
   },
   "added": "2026-11-27T17:50:00Z",
   "nota": "v7 «Señor Cinco a Cero» (Hiddink y Corea: dos 5-0 en 2001, todos por su nombre, juegan los jóvenes, semifinales en 2002). Guion: agencia/fabrica-v7/guiones/v7-senor-cinco-a-cero-hiddink.md (Dani A). Montaje: Marta A (02). 26,0 s (22,0 s de historia + cierre outro2, sin app). Créditos: tools/reel_v7/v7-senor-cinco-a-cero-hiddink/CREDITOS.md.",
@@ -2124,7 +2196,10 @@
    "when": "2026-12-16T13:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-16T13:30:00+01:00",
+   "metricoolId": 446233837
   },
   "added": "2026-11-27T19:52:00Z",
   "nota": "v7 «La raqueta de Wootten» (DeMatha contra Power Memorial, 1965: 71 sin perder, Alcindor 2,18, entrenar contra una raqueta en alto, 46-43). Guion: agencia/fabrica-v7/guiones/v7-raqueta-wootten-1965.md (Dani B). Montaje: Marta A (02). 29,4 s (25,4 s de historia + cierre outro2, sin app). Créditos: tools/reel_v7/v7-raqueta-wootten-1965/CREDITOS.md.",
@@ -2143,7 +2218,10 @@
    "when": "2026-12-16T18:00:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-16T18:00:00+01:00",
+   "metricoolId": 446233859
   },
   "added": "2026-11-27T20:45:00Z",
   "nota": "v7 «Sin mover a nadie» (Nagelsmann: retirada a los 20 por la rodilla, ojeador de rivales con Tuchel, Hoffenheim con 28, Videowall de 6×3 m en 2017). Guion: agencia/fabrica-v7/guiones/v7-pantalla-nagelsmann-2017.md (Dani A). Montaje: Marta A (02). 24,7 s (21,2 s de historia + cierre outro2, sin app). Créditos: tools/reel_v7/v7-pantalla-nagelsmann-2017/CREDITOS.md.",
@@ -2162,7 +2240,10 @@
    "when": "2026-12-16T20:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-16T20:30:00+01:00",
+   "metricoolId": 446233875
   },
   "added": "2026-11-27T20:22:00Z",
   "cierre": "outro2"
@@ -2180,7 +2261,10 @@
    "when": "2026-12-17T13:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-17T13:30:00+01:00",
+   "metricoolId": 446233892
   },
   "added": "2026-11-27T21:10:00Z",
   "nota": "v7 «Cansados de mi voz» (Steve Kerr deja a sus jugadores dirigir los tiempos muertos, 12/2/2018). Montaje: Marta B (02). 25,1 s con el cierre común outro2. Fotos de Kerr, Green e Iguodala: Keith Allison (CC BY-SA 2.0); corro de 2013: Matthew Addie (CC BY 2.0).",
@@ -2199,7 +2283,10 @@
    "when": "2026-12-17T18:00:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-17T18:00:00+01:00",
+   "metricoolId": 446233916
   },
   "added": "2026-11-27T22:50:00Z",
   "nota": "v7 «Siete minutos a oscuras» (Guardiola, vídeo de Gladiator antes de la final de Roma 2009). Montaje: Marta A (02).",
@@ -2218,7 +2305,10 @@
    "when": "2026-12-17T20:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-17T20:30:00+01:00",
+   "metricoolId": 446233942
   },
   "added": "2026-11-27T23:15:00Z",
   "nota": "v7 «Siete segundos» (D'Antoni y los Suns 2004-05). Montaje: Marta B (02). Gancho en el primer fotograma (reloj de posesión). 28,7 s con outro2. Pendiente de auditoría de Andrés (05).",
@@ -2237,7 +2327,10 @@
    "when": "2026-12-18T13:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-18T13:30:00+01:00",
+   "metricoolId": 446233968
   },
   "added": "2026-11-27T23:52:00Z",
   "nota": "v7 «El salto perdido» (McGuire manda a Kearns al salto contra Chamberlain, final NCAA 1957). Montaje: Marta A (02). Gancho en el primer fotograma (Chamberlain sobre su columna de altura). 32,3 s con outro2. Pendiente de auditoría de Andrés (05).",
@@ -2256,7 +2349,10 @@
    "when": "2026-12-18T18:00:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-18T18:00:00+01:00",
+   "metricoolId": 446233990
   },
   "added": "2026-11-28T00:20:00Z",
   "nota": "v7 «Las cintas de Pelé» (Wiel Coerver, Feyenoord 1974 → libro de 1983). Montaje: Marta B (02). Gancho en el primer fotograma (foto con la copa + «COPA DE LA UEFA»). 27,9 s con outro2. Pendiente de auditoría de Andrés (05).",
@@ -2275,7 +2371,10 @@
    "when": "2026-12-18T20:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-18T20:30:00+01:00",
+   "metricoolId": 446234666
   },
   "added": "2026-11-28T00:40:00Z",
   "nota": "v7 «El primer minuto» (Lefty Driesell, Maryland, 15/10/1971, origen de la Midnight Madness). Guion de Dani B (01), montaje Marta A (02). 29,7 s (voz 24,6 s + fundido + outro2). Pendiente de auditoría de Andrés.",
@@ -2294,7 +2393,10 @@
    "when": "2026-12-19T13:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-19T13:30:00+01:00",
+   "metricoolId": 446234689
   },
   "added": "2026-11-28T01:25:00Z",
   "nota": "v7 «Portero hasta los quince» (Hakeem Olajuwon: portero de fútbol y balonmano hasta los 15). Guion v6 de Dani B (01) montado en formato v7 por Marta B (02); voz de 102 palabras tal cual el guion. 42,0 s (voz 36,5 s + remate quieto 1 s + fundido + outro2). Pendiente de auditoría de Andrés.",
@@ -2313,7 +2415,10 @@
    "when": "2026-12-19T18:00:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-19T18:00:00+01:00",
+   "metricoolId": 446234710
   },
   "added": "2026-11-28T02:14:00Z",
   "nota": "v7 «La jaula del primer control» (Footbonaut del Dortmund, 2012). Guion agencia/fabrica-v7/guiones/v7-jaula-footbonaut-dortmund-2012.md (Dani A). Montaje Marta B (02), 28/11: 27,2 s (voz 21,6 s + remate quieto + fundido a negro + outro2). Pendiente de auditoría de Andrés.",
@@ -2332,7 +2437,10 @@
    "when": "2026-12-19T20:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-19T20:30:00+01:00",
+   "metricoolId": 446234739
   },
   "added": "2026-11-28T03:17:00Z",
   "cierre": "outro2"
@@ -2350,7 +2458,10 @@
    "when": "2026-12-20T13:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-20T13:30:00+01:00",
+   "metricoolId": 446234766
   },
   "added": "2026-11-28T03:40:00Z",
   "cierre": "outro2"
@@ -2368,7 +2479,10 @@
    "when": "2026-12-20T18:00:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-20T18:00:00+01:00",
+   "metricoolId": 446234779
   },
   "added": "2026-11-28T04:12:00Z",
   "cierre": "outro2"
@@ -2386,7 +2500,10 @@
    "when": "2026-12-20T20:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-20T20:30:00+01:00",
+   "metricoolId": 446234798
   },
   "added": "2026-11-28T04:50:00Z",
   "cierre": "outro2"
@@ -2404,7 +2521,10 @@
    "when": "2026-12-21T13:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-21T13:30:00+01:00",
+   "metricoolId": 446234813
   },
   "added": "2026-11-28T05:46:00Z",
   "cierre": "outro2"
@@ -2422,7 +2542,10 @@
    "when": "2026-12-21T18:00:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-21T18:00:00+01:00",
+   "metricoolId": 446235584
   },
   "added": "2026-11-28T06:12:00Z",
   "nota": "v7 «La comba de Mikan» (Ray Meyer pone a Mikan a saltar a la comba, bailar y repetir bajo el aro; DePaul, 1942). Montaje: Marta B (02). Gancho en el primer fotograma («Era TORPE,» + silueta junto a la regla). 29,8 s con outro2. Pendiente de auditoría de Andrés (05).",
@@ -2441,7 +2564,10 @@
    "when": "2026-12-21T20:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-21T20:30:00+01:00",
+   "metricoolId": 446235600
   },
   "added": "2026-11-28T07:15:00Z",
   "cierre": "outro2"
@@ -2459,7 +2585,10 @@
    "when": "2026-12-22T13:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-22T13:30:00+01:00",
+   "metricoolId": 446235615
   },
   "added": "2026-11-28T08:20:00Z",
   "nota": "v7 «Alinea el momento» (Mundial de 1966: Greaves se lesiona, entra Hurst y Ramsey lo mantiene en la final; tres goles). Montaje: Marta B (02). Gancho en el primer fotograma («1966.» + balón de la final). 30,8 s con outro2. Pendiente de auditoría de Andrés (05).",
@@ -2478,7 +2607,10 @@
    "when": "2026-12-22T18:00:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-22T18:00:00+01:00",
+   "metricoolId": 446235638
   },
   "added": "2026-11-28T08:50:00Z",
   "nota": "v7 «Bajo la alfombra» (Tony Bennett, Virginia tras UMBC 2018). Montaje Marta A: 30,1 s (25,3 s de voz a 1,1× + cierre outro2). Pendiente de auditoría de Andrés.",
@@ -2497,7 +2629,10 @@
    "when": "2026-12-22T20:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-22T20:30:00+01:00",
+   "metricoolId": 446235660
   },
   "added": "2026-11-28T09:35:00Z",
   "nota": "v7 «Cinco a la vez» (Arseneault, Grinnell, desde 1993). Montaje Marta B: 30,2 s (25,05 s de voz a 1,12× + 1,0 s quieto + fundido a negro 0,5 s + cierre outro2). Pendiente de auditoría de Andrés.",
@@ -2516,7 +2651,10 @@
    "when": "2026-12-23T13:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-23T13:30:00+01:00",
+   "metricoolId": 446235678
   },
   "added": "2026-11-28T10:12:00Z",
   "nota": "v7 «Dortmund y Bayern, misma casa» (Alemania, Campo Bahia, Mundial 2014). Montaje Marta B: 28,6 s (23,08 s de voz + 1,0 s quieto + fundido a negro 0,5 s + cierre outro2). Pendiente de auditoría de Andrés.",
@@ -2535,7 +2673,10 @@
    "when": "2026-12-23T18:00:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-23T18:00:00+01:00",
+   "metricoolId": 446235709
   },
   "added": "2026-11-28T11:52:00Z",
   "nota": "v7 «Las estrellas barren» (All Blacks: McCaw y Carter barren su vestuario). Montaje Marta A: 30,0 s (24,46 s de voz + 1,04 s quieto + fundido a negro 0,5 s + cierre outro2). Pendiente de auditoría de Andrés.",
@@ -2554,7 +2695,10 @@
    "when": "2026-12-23T20:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-23T20:30:00+01:00",
+   "metricoolId": 446235725
   },
   "added": "2026-11-28T11:20:00Z",
   "cierre": "outro2"
@@ -2572,7 +2716,10 @@
    "when": "2026-12-24T13:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-24T13:30:00+01:00",
+   "metricoolId": 446236340
   },
   "added": "2026-11-28T12:55:00Z",
   "cierre": "outro2"
@@ -2590,7 +2737,10 @@
    "when": "2026-12-24T18:00:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-24T18:00:00+01:00",
+   "metricoolId": 446236360
   },
   "added": "2026-11-28T13:16:00Z",
   "cierre": "outro2"
@@ -2608,7 +2758,10 @@
    "when": "2026-12-24T20:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-24T20:30:00+01:00",
+   "metricoolId": 446236372
   },
   "added": "2026-11-28T13:58:00Z",
   "cierre": "outro2"
@@ -2626,7 +2779,10 @@
    "when": "2026-12-25T13:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-25T13:30:00+01:00",
+   "metricoolId": 446236384
   },
   "added": "2026-11-28T14:30:00Z",
   "cierre": "outro2"
@@ -2644,7 +2800,10 @@
    "when": "2026-12-25T18:00:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-25T18:00:00+01:00",
+   "metricoolId": 446236406
   },
   "added": "2026-11-28T15:45:00Z",
   "score": "88 (suspenso automático: texto solapado)",
@@ -2667,7 +2826,10 @@
    "when": "2026-12-25T20:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-25T20:30:00+01:00",
+   "metricoolId": 446236421
   },
   "added": "2026-11-28T16:50:00Z",
   "cierre": "outro2"
@@ -2685,7 +2847,10 @@
    "when": "2026-12-26T13:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-26T13:30:00+01:00",
+   "metricoolId": 446236439
   },
   "added": "2026-11-28T17:19:02Z",
   "cierre": "outro2"
@@ -2703,7 +2868,10 @@
    "when": "2026-12-26T18:00:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-26T18:00:00+01:00",
+   "metricoolId": 446237029
   },
   "added": "2026-11-28T17:45:11Z",
   "cierre": "outro2"
@@ -2721,7 +2889,10 @@
    "when": "2026-12-26T20:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-26T20:30:00+01:00",
+   "metricoolId": 446237043
   },
   "added": "2026-11-28T18:46:13Z",
   "cierre": "outro2"
@@ -2739,7 +2910,10 @@
    "when": "2026-12-27T13:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-27T13:30:00+01:00",
+   "metricoolId": 446237073
   },
   "added": "2026-11-28T19:20:00Z",
   "cierre": "outro2"
@@ -2757,7 +2931,10 @@
    "when": "2026-12-27T18:00:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-27T18:00:00+01:00",
+   "metricoolId": 446237091
   },
   "added": "2026-11-28T20:15:00Z",
   "nota": "v7 «Jugar para ganar» (Massimino, Villanova 1985). Montaje Marta B: 27,1 s (21,84 s de voz a 1,06× + remate quieto + fundido a negro 0,5 s + cierre outro2). Pendiente de auditoría de Andrés.",
@@ -2776,7 +2953,10 @@
    "when": "2026-12-27T20:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-27T20:30:00+01:00",
+   "metricoolId": 446237111
   },
   "added": "2026-11-28T20:40:00Z",
   "nota": "v7 «El recogepelotas» (Anfield 2019). Montaje Marta A: 30,1 s (24,79 s de voz a 1,08× + remate quieto + fundido a negro 0,5 s + cierre outro2). Pendiente de auditoría de Andrés.",
@@ -2795,7 +2975,10 @@
    "when": "2026-12-28T13:30:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-28T13:30:00+01:00",
+   "metricoolId": 446237121
   },
   "added": "2026-11-28T21:46:00Z",
   "nota": "v7 «El cuarto de vídeo» (Spoelstra, Miami Heat). Montaje Marta A: 31,1 s (26,4 s de voz + remate quieto + fundido a negro 0,5 s + cierre outro2). Fotos: Keith Allison (CC BY-SA 2.0), Lacy Atkins (CC BY 4.0), Marta Sand (CC BY 2.0). Pendiente de auditoría de Andrés.",
@@ -2814,7 +2997,10 @@
    "when": "2026-12-28T18:00:00+01:00"
   },
   "tiktok": {
-   "status": "pendiente"
+   "status": "programada",
+   "via": "metricool",
+   "when": "2026-12-28T18:00:00+01:00",
+   "metricoolId": 446237149
   },
   "added": "2026-11-28T22:20:00Z",
   "nota": "v7 «Cuatro partidos sin marcar» (Rossi y Bearzot, Mundial de 1982). Montaje Marta B: 31,1 s (26,5 s de voz + remate quieto + fundido a negro 0,5 s + cierre outro2). Fotos: El Gráfico (dominio público, PD-AR-Photo) y Presidenza della Repubblica (atribución). Pendiente de auditoría de Andrés. No publicar en días seguidos con v7-alinea-el-momento-ramsey-1966.",
