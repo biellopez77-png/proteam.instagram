@@ -964,8 +964,10 @@
   "caption": "Si algo se repite tres veces antes del minuto quince, ya no es casualidad.\n\n(Escena de ejemplo.)\n\n¿Qué se te repitió el sábado antes del quince?\n\n¿Te ha servido? Dale like y síguenos para más vídeos como este.\n\n#entrenadores #fútbolbase #baloncesto #balonmano",
   "state": "aprobada",
   "ig": {
-   "status": "pendiente",
-   "when": "2026-12-02T13:30:00+01:00"
+   "status": "publicada",
+   "when": "2026-12-02T13:30:00+01:00",
+   "ref": "17880472296650799",
+   "at": "2026-12-02T18:21:22.877629+01:00"
   },
   "tiktok": {
    "status": "programada",
